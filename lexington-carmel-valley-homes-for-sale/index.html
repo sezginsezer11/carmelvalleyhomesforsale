@@ -618,7 +618,7 @@
     .school-list li{padding:11px 0}
 
 
-    .cmp-track{gap:10px;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px}
+    .cmp-track{gap:10px;margin:0 -18px;padding:2px 18px 6px;scroll-padding:0 18px}
     .cmp-card{flex-basis:62%}
     .cmp-body{padding:10px 12px 12px}
     .cmp-card h3{font-size:15px}
@@ -711,6 +711,7 @@
     .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
   }
 </style>
+<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=2">
 </head>
 <body>
 
@@ -719,11 +720,11 @@
   <div class="wrap">
     <a href="/" class="brand">
       <span class="b-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5h4v5"/></svg></span>
-      <span class="b-text"><span class="b-name">Carmel Valley Homes</span><span class="b-sub">Single-family &middot; San Diego 92130</span></span>
+      <span class="b-text"><span class="b-name">Carmel Valley Homes</span><span class="b-sub">Sez Sezer &middot; Keller Williams</span></span>
     </a>
     <nav class="primary-nav" id="pnav" aria-label="Main menu">
       <div class="dd"><div class="dd-top"><a href="/">Homes for Sale</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd1" aria-label="Show homes for sale pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd1"><a href="/" class="dd-all">All single-family homes</a><a href="/carmel-country-highlands-homes-for-sale/">Carmel Country Highlands</a><a href="/del-mar-mesa-homes-for-sale/">Del Mar Mesa</a><a href="/north-of-del-mar-heights-road-homes-for-sale/">North of Del Mar Heights Road</a><a href="/pacific-highlands-ranch-homes-for-sale/">Pacific Highlands Ranch</a><a href="/south-of-del-mar-heights-road-homes-for-sale/">South of Del Mar Heights Road</a><a href="/torrey-highlands-homes-for-sale/">Torrey Highlands</a><a href="/torrey-hills-homes-for-sale/">Torrey Hills</a><a href="/carmel-valley-luxury-homes-for-sale/">Luxury homes $3M+</a></div></div>
-      <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/" aria-current="page">Lexington</a></div></div>
+      <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/" aria-current="page">Lexington</a><a href="/palacio-del-mar-carmel-valley/">Palacio Del Mar</a></div></div>
       <div class="dd"><div class="dd-top"><a href="/carmel-valley-schools/">Homes by School</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd3" aria-label="Show homes by school pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd3"><a href="/carmel-valley-schools/" class="dd-all">Schools map</a><a href="/sage-canyon-elementary-homes-for-sale/">Sage Canyon Elementary area</a><a href="/pacific-sky-elementary-homes-for-sale/">Pacific Sky Elementary area</a><a href="/ocean-air-elementary-homes-for-sale/">Ocean Air Elementary area</a><a href="/ashley-falls-elementary-homes-for-sale/">Ashley Falls Elementary area</a><a href="/sycamore-ridge-elementary-homes-for-sale/">Sycamore Ridge Elementary area</a><a href="/torrey-hills-elementary-homes-for-sale/">Torrey Hills Elementary area</a></div></div>
       <a href="#contact" class="nav-cta">Contact</a>
       <div class="nav-group">
@@ -747,15 +748,6 @@
   </div>
 </header>
 
-<!-- ============ LIVE LISTINGS (inline embed) — first thing on the page ============ -->
-<section class="listings" id="listings" style="padding-top:12px;padding-bottom:16px">
-  <div class="wrap">
-    <div class="rs-embed" style="max-width:1100px;margin:0 auto">
-      <iframe data-src="https://sezsezer.realscout.com/homesearch/map?ptype=SFR&amp;geo_type=zipcode&amp;geo_id=92130&amp;for_sale=1&amp;for_rent=0" title="Lexington Homes for Sale Listings"></iframe>
-    </div>
-  </div>
-</section>
-
 <!-- ============ BREADCRUMB ============ -->
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <div class="wrap">
@@ -775,8 +767,8 @@
     <h1>Lexington Homes for Sale</h1>
     <p>265 single-family homes built 1998&ndash;2003 in Carmel Country Highlands, in the Sage Canyon Elementary area. Live listings, real sold prices and what to know before you buy.</p>
     <div class="hero-ctas">
-      <a href="#glance" class="btn btn-solid">See Prices by Size</a>
-      <a href="tel:+18584366585" class="btn btn-outline">Talk to Sez</a>
+      <a href="#listings" class="btn btn-solid">Search homes</a>
+      <a href="#glance" class="btn btn-outline">Prices by home size</a>
     </div>
   </div>
   </div>
@@ -794,6 +786,16 @@
     <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 3.5"/></svg><div class="num">8 days</div><div class="lbl">Days on market, 12 mo</div></div>
     <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg><div class="num">Confirm</div><div class="lbl">HOA</div></div>
     <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M8 8l8 8"/></svg><div class="num">Check tax bill</div><div class="lbl">Mello-Roos</div></div>
+  </div>
+</section>
+
+<!-- ============ LIVE LISTINGS (inline embed) — right after the headline and quick facts ============ -->
+<section class="listings" id="listings" style="padding-top:20px;padding-bottom:16px">
+  <div class="wrap">
+    <div class="listings-head"><h2 class="listings-title">For sale now in Lexington</h2><span class="listings-tag">Live MLS</span></div>
+    <div class="rs-embed" style="max-width:1100px;margin:0 auto">
+      <iframe data-src="https://sezsezer.realscout.com/homesearch/map?ptype=SFR&amp;geo_type=zipcode&amp;geo_id=92130&amp;for_sale=1&amp;for_rent=0" title="Lexington Homes for Sale Listings"></iframe>
+    </div>
   </div>
 </section>
 
@@ -956,7 +958,7 @@
       </div>
     </div>
     
-    <p class="data-stamp" id="g-stamp">Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Nov 27, 2026.</p>
+    <p class="data-stamp" id="g-stamp">Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Nov 30, 2026.</p>
   </div>
 </section>
 
@@ -1067,7 +1069,7 @@
       <h2>Lexington Prices &amp; Sales</h2>
       <p class="data-stamp" id="px-stamp"></p>
     </div>
-    <p class="px-summary">In the last 12 months, 10 Lexington homes sold, at a median of $3,325,000 ($811/sq ft). They sold for between $3,100,825 and $3,700,000. The most recent sale was a 6-bedroom, 4,454 sq ft home that closed at $3,500,000 on Oct 30, 2026. <span class="data-stamp">MLS closed sales as of Nov 27, 2026.</span></p>
+    <p class="px-summary">In the last 12 months, 10 Lexington homes sold, at a median of $3,325,000 ($811/sq ft). They sold for between $3,100,825 and $3,700,000. The most recent sale was a 6-bedroom, 4,454 sq ft home that closed at $3,500,000 on Oct 30, 2026. <span class="data-stamp">MLS closed sales as of Nov 30, 2026.</span></p>
     <div class="px-tabs btn-tabs px-wide" role="tablist" aria-label="Lexington price and sales views">
       <button type="button" role="tab" id="tab-overview" aria-controls="px-overview" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Overview</button>
       <button type="button" role="tab" id="tab-sold" aria-controls="px-sold" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg>Recent Sales</button>
@@ -1915,5 +1917,6 @@
   document.addEventListener('click',function(e){if(!e.target.closest('#pnav .dd'))shut(null);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut(null);});})();
 </script>
+<script id="theme-js">(function(){var h=document.querySelector(".masthead");if(!h)return;function f(){h.classList.toggle("scrolled",window.scrollY>8);}f();window.addEventListener("scroll",f,{passive:true});})();</script>
 </body>
 </html>

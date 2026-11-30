@@ -1,6 +1,6 @@
 # South of Del Mar Heights Road Homes for Sale | Carmel Valley, San Diego 92130
 
-> South of Del Mar Heights Road single-family homes in Carmel Valley: 12-month median $2.35M, 25 neighborhoods, sold prices, schools and a map.
+> South of Del Mar Heights Road single-family homes in Carmel Valley: 12-month median $2.34M, 25 neighborhoods, sold prices, schools and a map.
 
 Source page: https://carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/
 
@@ -10,10 +10,10 @@ Source page: https://carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-
 
 The original heart of Carmel Valley: mature trees, parks and walking paths, with homes from the late 1980s and 1990s close to Del Mar Highlands Town Center.
 
-- **Median sale, last 12 mo:** $2.35M
-- **Sold, last 12 mo:** 44
+- **Median sale, last 12 mo:** $2.34M
+- **Sold, last 12 mo:** 45
 - **Neighborhoods:** 25
-- **On market, last 12 mo:** 8 days
+- **On market, last 12 mo:** 9 days
 
 ## South of Del Mar Heights Road neighborhoods on the map
 
@@ -29,7 +29,7 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| Cantamar — 227 homes · built 1989–1994 | 8 | $2.13M–$3.28M |
+| Cantamar — 227 homes · built 1989–1994 | 9 | $2M–$3.28M |
 | Sonoma — 219 homes · built 1990–1997 | 6 | $2.65M–$3.33M |
 | San Remo — 289 homes · built 1987–1991 | 5 | $1.9M–$2.29M |
 | Del Mar Place — 241 homes · built 1987–2002 | 3 | $2.1M–$3.13M |
@@ -67,7 +67,7 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 
 **$1.9M–$2.6M**
 
-23 sales · about $919/sq ft · last sold $2.1M, Nov 2026
+24 sales · about $919/sq ft · last sold $2M, Nov 2026
 
 ### 3,000–4,000 sq ft
 
@@ -81,7 +81,7 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 
 6 sales · about $799/sq ft · last sold $3.44M, Sep 2026
 
-44 single-family sales inside South of Del Mar Heights Road, last 12 months, as of November 27, 2026.
+45 single-family sales inside South of Del Mar Heights Road, last 12 months, as of November 30, 2026.
 
 ## Elementary schools
 
@@ -96,6 +96,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 | Address | Bd / Ba | Price | Closed |
 |---|---|---|---|
+| 12645 Intermezzo Way — Cantamar | 3 / 3 | $1,995,000 | Nov 13, 2026 |
 | 4505 Falcon Ridge Court — Del Mar Place | 3 / 3 | $2,100,000 | Nov 2, 2026 |
 | 12661 MONTEREY CYPRESS — Del Mar Place | 5 / 4 | $3,125,000 | Oct 30, 2026 |
 | 3935 San Gregorio — Creek Park | 3 / 3 | $2,025,000 | Sep 25, 2026 |
@@ -105,13 +106,12 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 | 4953 McGill Way — Sonoma | 5 / 5 | $2,650,000 | Sep 4, 2026 |
 | 12797 Jordan Ridge Ct — Estates | 5 / 3 | $2,570,000 | Sep 4, 2026 |
 | 12699 Brubaker Ct — Palisades | 4 / 3 | $2,250,000 | Sep 2, 2026 |
-| 12462 Mona Lisa Street — Cantamar | 3 / 3 | $2,125,000 | Aug 24, 2026 |
 
 ## South of Del Mar Heights Road Homes: Common Questions
 
 ### How much does a house in South of Del Mar Heights Road cost?
 
-In the last 12 months, 44 single-family homes in South of Del Mar Heights Road sold at a median of $2,347,500 (about $892 per sq ft), below the Carmel Valley median of $2,625,000. They sold for between $1,490,000 and $3,835,000.
+In the last 12 months, 45 single-family homes in South of Del Mar Heights Road sold at a median of $2,335,000 (about $892 per sq ft), below the Carmel Valley median of $2,608,400. They sold for between $1,490,000 and $3,835,000.
 
 ### Which neighborhoods are in South of Del Mar Heights Road?
 
@@ -127,7 +127,7 @@ Elementary school depends on the street: Ashley Falls Elementary (40% of recent 
 
 ### How fast do homes sell in South of Del Mar Heights Road?
 
-Over the last 12 months, the median home sold in 8 days on market.
+Over the last 12 months, the median home sold in 9 days on market.
 
 ## Looking in South of Del Mar Heights Road?
 

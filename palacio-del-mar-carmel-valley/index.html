@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta name="robots" content="noindex">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Palacio Del Mar Carmel Valley: Prices &amp; HOA | Sez Sezer</title>
@@ -619,7 +618,7 @@
     .school-list li{padding:11px 0}
 
 
-    .cmp-track{gap:10px;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px}
+    .cmp-track{gap:10px;margin:0 -18px;padding:2px 18px 6px;scroll-padding:0 18px}
     .cmp-card{flex-basis:62%}
     .cmp-body{padding:10px 12px 12px}
     .cmp-card h3{font-size:15px}
@@ -679,6 +678,13 @@
 
 <link rel="stylesheet" href="/assets/rs-embed.css?v=3">
 <script src="/assets/rs-embed.js?v=3" defer></script>
+<style id="bn-style">
+  @media(max-width:760px){
+    .bottom-nav a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+      gap:2px;padding:5px 1px;color:var(--label,#5b6470);font:600 9.5px/1.1 var(--sans,system-ui);text-align:center;white-space:nowrap}
+    .bottom-nav .is-here{color:var(--lake,#0b5c8c)}
+  }
+</style>
 <style id="tn-style">
   .primary-nav .dd{position:relative;display:flex;align-items:center}
   .dd-top{display:flex;align-items:center}
@@ -705,6 +711,7 @@
     .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
   }
 </style>
+<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=2">
 </head>
 <body>
 
@@ -713,11 +720,11 @@
   <div class="wrap">
     <a href="/" class="brand">
       <span class="b-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5h4v5"/></svg></span>
-      <span class="b-text"><span class="b-name">Carmel Valley Homes</span><span class="b-sub">Single-family &middot; San Diego 92130</span></span>
+      <span class="b-text"><span class="b-name">Carmel Valley Homes</span><span class="b-sub">Sez Sezer &middot; Keller Williams</span></span>
     </a>
     <nav class="primary-nav" id="pnav" aria-label="Main menu">
       <div class="dd"><div class="dd-top"><a href="/">Homes for Sale</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd1" aria-label="Show homes for sale pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd1"><a href="/" class="dd-all">All single-family homes</a><a href="/carmel-country-highlands-homes-for-sale/">Carmel Country Highlands</a><a href="/del-mar-mesa-homes-for-sale/">Del Mar Mesa</a><a href="/north-of-del-mar-heights-road-homes-for-sale/">North of Del Mar Heights Road</a><a href="/pacific-highlands-ranch-homes-for-sale/">Pacific Highlands Ranch</a><a href="/south-of-del-mar-heights-road-homes-for-sale/">South of Del Mar Heights Road</a><a href="/torrey-highlands-homes-for-sale/">Torrey Highlands</a><a href="/torrey-hills-homes-for-sale/">Torrey Hills</a><a href="/carmel-valley-luxury-homes-for-sale/">Luxury homes $3M+</a></div></div>
-      <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/">Lexington</a></div></div>
+      <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/">Lexington</a><a href="/palacio-del-mar-carmel-valley/" aria-current="page">Palacio Del Mar</a></div></div>
       <div class="dd"><div class="dd-top"><a href="/carmel-valley-schools/">Homes by School</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd3" aria-label="Show homes by school pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd3"><a href="/carmel-valley-schools/" class="dd-all">Schools map</a><a href="/sage-canyon-elementary-homes-for-sale/">Sage Canyon Elementary area</a><a href="/pacific-sky-elementary-homes-for-sale/">Pacific Sky Elementary area</a><a href="/ocean-air-elementary-homes-for-sale/">Ocean Air Elementary area</a><a href="/ashley-falls-elementary-homes-for-sale/">Ashley Falls Elementary area</a><a href="/sycamore-ridge-elementary-homes-for-sale/">Sycamore Ridge Elementary area</a><a href="/torrey-hills-elementary-homes-for-sale/">Torrey Hills Elementary area</a></div></div>
       <a href="#contact" class="nav-cta">Contact</a>
       <div class="nav-group">
@@ -741,15 +748,6 @@
   </div>
 </header>
 
-<!-- ============ LIVE LISTINGS (inline embed) — first thing on the page ============ -->
-<section class="listings" id="listings" style="padding-top:12px;padding-bottom:16px">
-  <div class="wrap">
-    <div class="rs-embed" style="max-width:1100px;margin:0 auto">
-      <iframe data-src="https://sezsezer.realscout.com/homesearch/map?ptype=SFR&amp;geo_type=zipcode&amp;geo_id=92130&amp;for_sale=1&amp;for_rent=0" title="Palacio Del Mar Homes for Sale Listings"></iframe>
-    </div>
-  </div>
-</section>
-
 <!-- ============ BREADCRUMB ============ -->
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <div class="wrap">
@@ -769,8 +767,8 @@
     <h1>Palacio Del Mar in Del Mar Mesa, Carmel Valley</h1>
     <p>422 single-family homes built 1989&ndash;2020 in Del Mar Mesa, in the Sage Canyon Elementary area. Live listings, real sold prices and what to know before you buy.</p>
     <div class="hero-ctas">
-      <a href="#glance" class="btn btn-solid">See Prices by Size</a>
-      <a href="tel:+18584366585" class="btn btn-outline">Talk to Sez</a>
+      <a href="#listings" class="btn btn-solid">Search homes</a>
+      <a href="#glance" class="btn btn-outline">Prices by home size</a>
     </div>
   </div>
   </div>
@@ -788,6 +786,16 @@
     <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 3.5"/></svg><div class="num">11 days</div><div class="lbl">Days on market, 12 mo</div></div>
     <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg><div class="num">$484&ndash;$505/mo</div><div class="lbl">HOA</div></div>
     <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M8 8l8 8"/></svg><div class="num">Some homes</div><div class="lbl">Mello-Roos</div></div>
+  </div>
+</section>
+
+<!-- ============ LIVE LISTINGS (inline embed) — right after the headline and quick facts ============ -->
+<section class="listings" id="listings" style="padding-top:20px;padding-bottom:16px">
+  <div class="wrap">
+    <div class="listings-head"><h2 class="listings-title">For sale now in Palacio Del Mar</h2><span class="listings-tag">Live MLS</span></div>
+    <div class="rs-embed" style="max-width:1100px;margin:0 auto">
+      <iframe data-src="https://sezsezer.realscout.com/homesearch/map?ptype=SFR&amp;geo_type=zipcode&amp;geo_id=92130&amp;for_sale=1&amp;for_rent=0" title="Palacio Del Mar Homes for Sale Listings"></iframe>
+    </div>
   </div>
 </section>
 
@@ -935,13 +943,6 @@
         <p class="tier-note">4 most recent sales, last 2 years</p>
       </div>
       <div class="glance-card tier">
-        <div class="gc-head"><h3>About 2,350 sq ft</h3><div class="gc-count">2,350&ndash;2,356 sq ft &middot; usually 4 bed</div></div>
-        <div class="glance-row"><span class="gr-lbl">Sold for</span><span class="gr-val">$2M&ndash;$2.2M</span></div>
-        <div class="glance-row"><span class="gr-lbl">Per sq ft</span><span class="gr-val">about $903</span></div>
-        <ul class="tier-sales" aria-label="Most recent sales, About 2,350 sq ft"><li><span class="ts-p">$2,050,000</span><span class="ts-m">2,356 sq ft &middot; 4 bd &middot; Apr 2024</span></li><li><span class="ts-p">$2,200,000</span><span class="ts-m">2,350 sq ft &middot; 4 bd &middot; Apr 2022</span></li></ul>
-        <p class="tier-note">2 most recent sales, last 5 years</p>
-      </div>
-      <div class="glance-card tier">
         <div class="gc-head"><h3>About 2,500 sq ft</h3><div class="gc-count">2,475&ndash;2,673 sq ft &middot; usually 5 bed</div></div>
         <div class="glance-row"><span class="gr-lbl">Sold for</span><span class="gr-val">$2M&ndash;$2.3M</span></div>
         <div class="glance-row"><span class="gr-lbl">Per sq ft</span><span class="gr-val">about $885</span></div>
@@ -954,6 +955,13 @@
         <div class="glance-row"><span class="gr-lbl">Per sq ft</span><span class="gr-val">about $797</span></div>
         <ul class="tier-sales" aria-label="Most recent sales, About 2,850 sq ft"><li><span class="ts-p">$2,340,151</span><span class="ts-m">2,935 sq ft &middot; 5 bd &middot; Oct 2026</span></li><li><span class="ts-p">$2,302,517</span><span class="ts-m">2,935 sq ft &middot; 6 bd &middot; Dec 2025</span></li><li><span class="ts-p">$2,300,000</span><span class="ts-m">2,834 sq ft &middot; 4 bd &middot; Jul 2025</span></li></ul>
         <p class="tier-note">3 most recent sales, last 2 years</p>
+      </div>
+      <div class="glance-card tier">
+        <div class="gc-head"><h3>About 3,050 sq ft</h3><div class="gc-count">2,991&ndash;3,103 sq ft &middot; usually 4 bed</div></div>
+        <div class="glance-row"><span class="gr-lbl">Sold for</span><span class="gr-val">$2.4M&ndash;$2.5M</span></div>
+        <div class="glance-row"><span class="gr-lbl">Per sq ft</span><span class="gr-val">about $831</span></div>
+        <ul class="tier-sales" aria-label="Most recent sales, About 3,050 sq ft"><li><span class="ts-p">$2,425,000</span><span class="ts-m">2,991 sq ft &middot; 5 bd &middot; Nov 2026</span></li><li><span class="ts-p">$2,550,000</span><span class="ts-m">2,998 sq ft &middot; 6 bd &middot; Oct 2024</span></li></ul>
+        <p class="tier-note">2 most recent sales, last 5 years</p>
       </div>
       <div class="glance-card tier">
         <div class="gc-head"><h3>About 3,300 sq ft</h3><div class="gc-count">3,210&ndash;3,293 sq ft &middot; usually 6 bed</div></div>
@@ -971,7 +979,7 @@
       </div>
     </div>
     
-    <p class="data-stamp" id="g-stamp">Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Nov 27, 2026.</p>
+    <p class="data-stamp" id="g-stamp">Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Nov 30, 2026.</p>
   </div>
 </section>
 
@@ -1098,7 +1106,7 @@
       <h2>Palacio Del Mar Prices &amp; Sales</h2>
       <p class="data-stamp" id="px-stamp"></p>
     </div>
-    <p class="px-summary">In the last 12 months, 9 Palacio Del Mar homes sold, at a median of $2,180,000 ($958/sq ft). They sold for between $1,980,000 and $2,340,151. The most recent sale was a 5-bedroom, 2,935 sq ft home that closed at $2,340,151 on Oct 13, 2026. <span class="data-stamp">MLS closed sales as of Nov 27, 2026.</span></p>
+    <p class="px-summary">In the last 12 months, 10 Palacio Del Mar homes sold, at a median of $2,230,000 ($943/sq ft). They sold for between $1,980,000 and $2,425,000. The most recent sale was a 5-bedroom, 2,991 sq ft home that closed at $2,425,000 on Nov 9, 2026. <span class="data-stamp">MLS closed sales as of Nov 30, 2026.</span></p>
     <div class="px-tabs btn-tabs px-wide" role="tablist" aria-label="Palacio Del Mar price and sales views">
       <button type="button" role="tab" id="tab-overview" aria-controls="px-overview" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Overview</button>
       <button type="button" role="tab" id="tab-sold" aria-controls="px-sold" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg>Recent Sales</button>
@@ -1117,7 +1125,7 @@
     <div class="px-panel" role="tabpanel" id="px-sold" aria-labelledby="tab-sold" hidden>
       <p class="px-intro">The most recent closed sales, grouped by bedroom count.</p>
       <div id="soldWrap">
-        <div id="soldState"><div class="sold-group"><div class="sold-group-head"><h3>3 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">5135 Caminito Exquisito</td><td class="num">3 / 2</td><td class="num">1,992</td><td class="num">1991</td><td class="price">$1,980,000</td><td class="num">May 8, 2026</td></tr><tr><td class="addr">4935 Caminito Exquisito</td><td class="num">3 / 3</td><td class="num">2,200</td><td class="num">1989</td><td class="price">$1,925,000</td><td class="num">Mar 13, 2023</td></tr><tr><td class="addr">12361 Caminito Esmero</td><td class="num">3 / 2</td><td class="num">1,942</td><td class="num">1989</td><td class="price">$1,425,000</td><td class="num">Jul 6, 2021</td></tr><tr><td class="addr">5256 Caminito Vista Lujo</td><td class="num">3 / 2</td><td class="num">1,720</td><td class="num">1995</td><td class="price">$1,137,200</td><td class="num">Oct 22, 2020</td></tr><tr><td class="addr">4944 Caminito Vista Lujo</td><td class="num">3 / 2</td><td class="num">1,942</td><td class="num">1989</td><td class="price">$1,035,000</td><td class="num">Sep 18, 2019</td></tr><tr><td class="addr">12321 Caminito Esmero</td><td class="num">3 / 2</td><td class="num">1,942</td><td class="num">1989</td><td class="price">$1,150,000</td><td class="num">Nov 26, 2018</td></tr><tr><td class="addr">5024 Caminito Vista Lujo</td><td class="num">3 / 2</td><td class="num">1,942</td><td class="num">1991</td><td class="price">$1,140,000</td><td class="num">Aug 8, 2018</td></tr><tr><td class="addr">4835 Ruette De Mer</td><td class="num">3 / 2</td><td class="num">1,912</td><td class="num">1997</td><td class="price">$1,022,000</td><td class="num">Apr 6, 2018</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>4 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">5529 Caminito Mundano</td><td class="num">4 / 3</td><td class="num">2,478</td><td class="num">1995</td><td class="price">$2,325,000</td><td class="num">Sep 18, 2026</td></tr><tr><td class="addr">12436 Caminito Valioso</td><td class="num">4 / 3</td><td class="num">1,912</td><td class="num">1994</td><td class="price">$2,110,000</td><td class="num">Sep 8, 2026</td></tr><tr><td class="addr">5365 Caminito Exquisito</td><td class="num">4 / 3</td><td class="num">1,912</td><td class="num">1997</td><td class="price">$2,180,000</td><td class="num">Jun 10, 2026</td></tr><tr><td class="addr">5017 Ruette De Mer</td><td class="num">4 / 3</td><td class="num">1,946</td><td class="num">1997</td><td class="price">$2,125,000</td><td class="num">Feb 26, 2026</td></tr><tr><td class="addr">12627 Caminito Destello</td><td class="num">4 / 3</td><td class="num">2,087</td><td class="num">1996</td><td class="price">$2,022,600</td><td class="num">Aug 15, 2025</td></tr><tr><td class="addr">4954 Caminito Vista Lujo</td><td class="num">4 / 3</td><td class="num">2,834</td><td class="num">1989</td><td class="price">$2,300,000</td><td class="num">Jul 23, 2025</td></tr><tr><td class="addr">4990 Caminito Exquisito</td><td class="num">4 / 3</td><td class="num">3,057</td><td class="num">1991</td><td class="price">$2,370,000</td><td class="num">Jul 22, 2024</td></tr><tr><td class="addr">5115 Ruette De Mer</td><td class="num">4 / 3</td><td class="num">2,356</td><td class="num">1998</td><td class="price">$2,050,000</td><td class="num">Apr 22, 2024</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>5 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">5355 Caminito Exquisito</td><td class="num">5 / 4</td><td class="num">2,935</td><td class="num">1997</td><td class="price">$2,340,151</td><td class="num">Oct 13, 2026</td></tr><tr><td class="addr">12425 Caminito Valioso</td><td class="num">5 / 3</td><td class="num">2,475</td><td class="num">1995</td><td class="price">$2,280,000</td><td class="num">Apr 27, 2026</td></tr><tr><td class="addr">4889 Ruette De Mer</td><td class="num">5 / 3</td><td class="num">2,475</td><td class="num">1997</td><td class="price">$2,100,000</td><td class="num">Apr 16, 2026</td></tr><tr><td class="addr">5350 Caminito Exquisito</td><td class="num">5 / 3</td><td class="num">2,475</td><td class="num">1997</td><td class="price">$2,050,000</td><td class="num">May 21, 2025</td></tr><tr><td class="addr">5147 Ruette de Mer</td><td class="num">5 / 4</td><td class="num">3,439</td><td class="num">1998</td><td class="price">$2,200,000</td><td class="num">Mar 17, 2025</td></tr><tr><td class="addr">12675 Caminito Radiante</td><td class="num">5 / 4</td><td class="num">3,432</td><td class="num">1999</td><td class="price">$2,360,000</td><td class="num">Jan 12, 2024</td></tr><tr><td class="addr">5235 Caminito Exquisito</td><td class="num">5 / 3</td><td class="num">2,475</td><td class="num">1996</td><td class="price">$1,980,000</td><td class="num">Nov 20, 2023</td></tr><tr><td class="addr">13706 Skyglitter Trl</td><td class="num">5 / 6</td><td class="num">4,922</td><td class="num">2019</td><td class="price">$5,927,500</td><td class="num">Sep 21, 2023</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>6 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">5155 Ruette De Mer</td><td class="num">6 / 4</td><td class="num">2,935</td><td class="num">1998</td><td class="price">$2,302,517</td><td class="num">Dec 24, 2025</td></tr><tr><td class="addr">5049 Ruette De Mer</td><td class="num">6 / 3</td><td class="num">3,291</td><td class="num">1998</td><td class="price">$2,262,550</td><td class="num">Nov 5, 2025</td></tr><tr><td class="addr">5091 Ruette De Mer</td><td class="num">6 / 4</td><td class="num">3,439</td><td class="num">1996</td><td class="price">$2,280,000</td><td class="num">Oct 6, 2025</td></tr><tr><td class="addr">5224 Caminito Exquisito</td><td class="num">6 / 5</td><td class="num">2,998</td><td class="num">1995</td><td class="price">$2,550,000</td><td class="num">Oct 31, 2024</td></tr><tr><td class="addr">5548 Caminito Vista Lujo</td><td class="num">6 / 4</td><td class="num">2,935</td><td class="num">1996</td><td class="price">$2,450,000</td><td class="num">May 7, 2024</td></tr><tr><td class="addr">5535 Caminito Vello</td><td class="num">6 / 4</td><td class="num">3,210</td><td class="num">1996</td><td class="price">$1,828,000</td><td class="num">Apr 9, 2021</td></tr><tr><td class="addr">5236 Caminito Vista Lujo</td><td class="num">6 / 4</td><td class="num">3,050</td><td class="num">1994</td><td class="price">$1,595,000</td><td class="num">Jan 28, 2021</td></tr><tr><td class="addr">5498 Caminito Vista Lujo</td><td class="num">6 / 4</td><td class="num">3,001</td><td class="num">1995</td><td class="price">$1,350,000</td><td class="num">Mar 24, 2020</td></tr></tbody></table></div></div></div>
+        <div id="soldState"><div class="sold-group"><div class="sold-group-head"><h3>3 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">5135 Caminito Exquisito</td><td class="num">3 / 2</td><td class="num">1,992</td><td class="num">1991</td><td class="price">$1,980,000</td><td class="num">May 8, 2026</td></tr><tr><td class="addr">4935 Caminito Exquisito</td><td class="num">3 / 3</td><td class="num">2,200</td><td class="num">1989</td><td class="price">$1,925,000</td><td class="num">Mar 13, 2023</td></tr><tr><td class="addr">12361 Caminito Esmero</td><td class="num">3 / 2</td><td class="num">1,942</td><td class="num">1989</td><td class="price">$1,425,000</td><td class="num">Jul 6, 2021</td></tr><tr><td class="addr">5256 Caminito Vista Lujo</td><td class="num">3 / 2</td><td class="num">1,720</td><td class="num">1995</td><td class="price">$1,137,200</td><td class="num">Oct 22, 2020</td></tr><tr><td class="addr">4944 Caminito Vista Lujo</td><td class="num">3 / 2</td><td class="num">1,942</td><td class="num">1989</td><td class="price">$1,035,000</td><td class="num">Sep 18, 2019</td></tr><tr><td class="addr">12321 Caminito Esmero</td><td class="num">3 / 2</td><td class="num">1,942</td><td class="num">1989</td><td class="price">$1,150,000</td><td class="num">Nov 26, 2018</td></tr><tr><td class="addr">5024 Caminito Vista Lujo</td><td class="num">3 / 2</td><td class="num">1,942</td><td class="num">1991</td><td class="price">$1,140,000</td><td class="num">Aug 8, 2018</td></tr><tr><td class="addr">4835 Ruette De Mer</td><td class="num">3 / 2</td><td class="num">1,912</td><td class="num">1997</td><td class="price">$1,022,000</td><td class="num">Apr 6, 2018</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>4 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">5529 Caminito Mundano</td><td class="num">4 / 3</td><td class="num">2,478</td><td class="num">1995</td><td class="price">$2,325,000</td><td class="num">Sep 18, 2026</td></tr><tr><td class="addr">12436 Caminito Valioso</td><td class="num">4 / 3</td><td class="num">1,912</td><td class="num">1994</td><td class="price">$2,110,000</td><td class="num">Sep 8, 2026</td></tr><tr><td class="addr">5365 Caminito Exquisito</td><td class="num">4 / 3</td><td class="num">1,912</td><td class="num">1997</td><td class="price">$2,180,000</td><td class="num">Jun 10, 2026</td></tr><tr><td class="addr">5017 Ruette De Mer</td><td class="num">4 / 3</td><td class="num">1,946</td><td class="num">1997</td><td class="price">$2,125,000</td><td class="num">Feb 26, 2026</td></tr><tr><td class="addr">12627 Caminito Destello</td><td class="num">4 / 3</td><td class="num">2,087</td><td class="num">1996</td><td class="price">$2,022,600</td><td class="num">Aug 15, 2025</td></tr><tr><td class="addr">4954 Caminito Vista Lujo</td><td class="num">4 / 3</td><td class="num">2,834</td><td class="num">1989</td><td class="price">$2,300,000</td><td class="num">Jul 23, 2025</td></tr><tr><td class="addr">4990 Caminito Exquisito</td><td class="num">4 / 3</td><td class="num">3,057</td><td class="num">1991</td><td class="price">$2,370,000</td><td class="num">Jul 22, 2024</td></tr><tr><td class="addr">5115 Ruette De Mer</td><td class="num">4 / 3</td><td class="num">2,356</td><td class="num">1998</td><td class="price">$2,050,000</td><td class="num">Apr 22, 2024</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>5 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">5227 Ruette De Mer</td><td class="num">5 / 4</td><td class="num">2,991</td><td class="num">1998</td><td class="price">$2,425,000</td><td class="num">Nov 9, 2026</td></tr><tr><td class="addr">5355 Caminito Exquisito</td><td class="num">5 / 4</td><td class="num">2,935</td><td class="num">1997</td><td class="price">$2,340,151</td><td class="num">Oct 13, 2026</td></tr><tr><td class="addr">12425 Caminito Valioso</td><td class="num">5 / 3</td><td class="num">2,475</td><td class="num">1995</td><td class="price">$2,280,000</td><td class="num">Apr 27, 2026</td></tr><tr><td class="addr">4889 Ruette De Mer</td><td class="num">5 / 3</td><td class="num">2,475</td><td class="num">1997</td><td class="price">$2,100,000</td><td class="num">Apr 16, 2026</td></tr><tr><td class="addr">5350 Caminito Exquisito</td><td class="num">5 / 3</td><td class="num">2,475</td><td class="num">1997</td><td class="price">$2,050,000</td><td class="num">May 21, 2025</td></tr><tr><td class="addr">5147 Ruette de Mer</td><td class="num">5 / 4</td><td class="num">3,439</td><td class="num">1998</td><td class="price">$2,200,000</td><td class="num">Mar 17, 2025</td></tr><tr><td class="addr">12675 Caminito Radiante</td><td class="num">5 / 4</td><td class="num">3,432</td><td class="num">1999</td><td class="price">$2,360,000</td><td class="num">Jan 12, 2024</td></tr><tr><td class="addr">5235 Caminito Exquisito</td><td class="num">5 / 3</td><td class="num">2,475</td><td class="num">1996</td><td class="price">$1,980,000</td><td class="num">Nov 20, 2023</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>6 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">5155 Ruette De Mer</td><td class="num">6 / 4</td><td class="num">2,935</td><td class="num">1998</td><td class="price">$2,302,517</td><td class="num">Dec 24, 2025</td></tr><tr><td class="addr">5049 Ruette De Mer</td><td class="num">6 / 3</td><td class="num">3,291</td><td class="num">1998</td><td class="price">$2,262,550</td><td class="num">Nov 5, 2025</td></tr><tr><td class="addr">5091 Ruette De Mer</td><td class="num">6 / 4</td><td class="num">3,439</td><td class="num">1996</td><td class="price">$2,280,000</td><td class="num">Oct 6, 2025</td></tr><tr><td class="addr">5224 Caminito Exquisito</td><td class="num">6 / 5</td><td class="num">2,998</td><td class="num">1995</td><td class="price">$2,550,000</td><td class="num">Oct 31, 2024</td></tr><tr><td class="addr">5548 Caminito Vista Lujo</td><td class="num">6 / 4</td><td class="num">2,935</td><td class="num">1996</td><td class="price">$2,450,000</td><td class="num">May 7, 2024</td></tr><tr><td class="addr">5535 Caminito Vello</td><td class="num">6 / 4</td><td class="num">3,210</td><td class="num">1996</td><td class="price">$1,828,000</td><td class="num">Apr 9, 2021</td></tr><tr><td class="addr">5236 Caminito Vista Lujo</td><td class="num">6 / 4</td><td class="num">3,050</td><td class="num">1994</td><td class="price">$1,595,000</td><td class="num">Jan 28, 2021</td></tr><tr><td class="addr">5498 Caminito Vista Lujo</td><td class="num">6 / 4</td><td class="num">3,001</td><td class="num">1995</td><td class="price">$1,350,000</td><td class="num">Mar 24, 2020</td></tr></tbody></table></div></div></div>
       </div>
       <p class="sold-note" id="soldNote" style="display:none"></p>
     </div>
@@ -1518,9 +1526,9 @@
       <h2>What's Your Palacio Del Mar Home Worth?</h2>
     </div>
     <div class="seller-grid">
-      <div class="seller-tile"><div class="sv" id="sv-median">$2,180,000</div><div class="sl">Median sale price, last 12 months</div></div>
-      <div class="seller-tile"><div class="sv" id="sv-psf">$958</div><div class="sl">Average price per sq ft, last 12 months</div></div>
-      <div class="seller-tile"><div class="sv" id="sv-count">9 sales</div><div class="sl">Closed in the last 12 months</div></div>
+      <div class="seller-tile"><div class="sv" id="sv-median">$2,230,000</div><div class="sl">Median sale price, last 12 months</div></div>
+      <div class="seller-tile"><div class="sv" id="sv-psf">$943</div><div class="sl">Average price per sq ft, last 12 months</div></div>
+      <div class="seller-tile"><div class="sv" id="sv-count">10 sales</div><div class="sl">Closed in the last 12 months</div></div>
     </div>
     <p class="seller-copy">Your home's value depends on its size, lot, floor plan, view and updates, not just the community median. I track every Palacio Del Mar sale and can tell you what yours would likely sell for today, with the comps to back it up.</p>
     <div class="seller-cta">
@@ -1598,7 +1606,7 @@
       </details>
       <details>
         <summary>How big are homes in Palacio Del Mar, and what do they sell for?</summary>
-        <p>Homes here come in a few floor-plan sizes: about 1,950 sq ft ($2M to $2.2M); about 2,350 sq ft ($2M to $2.2M); about 2,500 sq ft ($2M to $2.3M); about 2,850 sq ft ($2.3M to $2.3M); about 3,300 sq ft ($2.3M); about 3,450 sq ft ($2.2M to $2.3M). These ranges use the most recent sales of each size; see the size cards on this page.</p>
+        <p>Homes here come in a few floor-plan sizes: about 1,950 sq ft ($2M to $2.2M); about 2,500 sq ft ($2M to $2.3M); about 2,850 sq ft ($2.3M to $2.3M); about 3,050 sq ft ($2.4M to $2.5M); about 3,300 sq ft ($2.3M); about 3,450 sq ft ($2.2M to $2.3M). These ranges use the most recent sales of each size; see the size cards on this page.</p>
       </details>
     </div>
   </div>
@@ -1806,7 +1814,7 @@
       "name": "How big are homes in Palacio Del Mar, and what do they sell for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Homes here come in a few floor-plan sizes: about 1,950 sq ft ($2M to $2.2M); about 2,350 sq ft ($2M to $2.2M); about 2,500 sq ft ($2M to $2.3M); about 2,850 sq ft ($2.3M to $2.3M); about 3,300 sq ft ($2.3M); about 3,450 sq ft ($2.2M to $2.3M). These ranges use the most recent sales of each size; see the size cards on this page."
+        "text": "Homes here come in a few floor-plan sizes: about 1,950 sq ft ($2M to $2.2M); about 2,500 sq ft ($2M to $2.3M); about 2,850 sq ft ($2.3M to $2.3M); about 3,050 sq ft ($2.4M to $2.5M); about 3,300 sq ft ($2.3M); about 3,450 sq ft ($2.2M to $2.3M). These ranges use the most recent sales of each size; see the size cards on this page."
       }
     }
   ]
@@ -1814,12 +1822,11 @@
 </script>
 
 <!-- ============ MOBILE BOTTOM NAV ============ -->
-<nav class="bottom-nav" aria-label="Jump to section">
-  <a href="#expand-map"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>Find Homes</a>
-  <a href="#glance"><svg viewBox="0 0 24 24"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-8h6v8"/></svg>Home Types</a>
-  <a href="#location"><svg viewBox="0 0 24 24"><path d="M12 21s7-7.1 7-12a7 7 0 0 0-14 0c0 4.9 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Location</a>
-  <a href="#similar"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Similar</a>
-  <a href="#faq"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.8-2.5 2-2.5 4"/><circle cx="12" cy="16.5" r=".6"/></svg>FAQ</a>
+<nav class="bottom-nav" aria-label="Site menu">
+  <a href="#expand-map"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5"/><circle cx="16" cy="16" r="3.2"/><path d="m18.4 18.4 2.6 2.6"/></svg>Homes for sale</a>
+  <a href="/carmel-valley-neighborhoods/"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Neighborhoods</a>
+  <a href="/carmel-valley-schools/"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>Schools</a>
+  <a href="#sold-data"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Home prices</a>
   <a href="#" class="bn-menu" onclick="event.preventDefault();window.__showMasthead&&window.__showMasthead();document.getElementById('pnav').classList.toggle('open')"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</a>
 </nav>
 <script>
@@ -1928,6 +1935,13 @@
   window.__showMasthead = function(){ setHidden(false); };
 })();
 </script>
+<script id="bn-script">
+(function(){var n=document.getElementById('pnav');if(!n)return;
+  function shut(){n.classList.remove('open');}
+  document.addEventListener('click',function(e){if(!n.classList.contains('open'))return;
+    if(e.target.closest('.bn-menu'))return;if(n.contains(e.target)&&!e.target.closest('a'))return;shut();},true);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});})();
+</script>
 <script id="tn-script">
 (function(){var dds=document.querySelectorAll('#pnav .dd');
   function shut(x){dds.forEach(function(d){if(d!==x){d.classList.remove('open');d.querySelector('.dd-btn').setAttribute('aria-expanded','false');}});}
@@ -1938,5 +1952,6 @@
   document.addEventListener('click',function(e){if(!e.target.closest('#pnav .dd'))shut(null);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut(null);});})();
 </script>
+<script id="theme-js">(function(){var h=document.querySelector(".masthead");if(!h)return;function f(){h.classList.toggle("scrolled",window.scrollY>8);}f();window.addEventListener("scroll",f,{passive:true});})();</script>
 </body>
 </html>

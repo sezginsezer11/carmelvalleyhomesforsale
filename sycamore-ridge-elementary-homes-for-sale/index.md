@@ -1,12 +1,12 @@
 # Homes for Sale in the Sycamore Ridge Elementary Area | Carmel Valley 92130
 
-> Carmel Valley houses in the Sycamore Ridge Elementary attendance area: 12-month median $2.77M, neighborhoods in the boundary, sold prices and a map.
+> Carmel Valley houses in the Sycamore Ridge Elementary attendance area: 12-month median $3.04M, neighborhoods in the boundary, sold prices and a map.
 
 Source page: https://carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/
 
 ## Sycamore Ridge Elementary Homes for Sale Del Mar Union School District
 
-13 neighborhoods · 691+ homes · median $2.77M
+13 neighborhoods · 691+ homes · median $3.04M
 
 ## Sycamore Ridge neighborhoods
 
@@ -26,9 +26,9 @@ The single-family neighborhoods inside the Sycamore Ridge Elementary attendance 
 
 Dashed line: the Sycamore Ridge Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
 
-- **Median sale, last 12 mo:** $2.77M
-- **Sold, last 12 mo:** 8
-- **Per sq ft, last 12 mo:** $843
+- **Median sale, last 12 mo:** $3.04M
+- **Sold, last 12 mo:** 9
+- **Per sq ft, last 12 mo:** $857
 - **On market, last 12 mo:** 6 days
 
 ## Carmel Valley houses for sale now
@@ -42,10 +42,10 @@ This search shows all of 92130. Ask me which listings are inside the Sycamore Ri
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
 | Bordeaux | 2 | $2.18M–$2.49M |
+| Paso Fino | 2 | $3.79M–$4M |
 | Arabella | 1 | $1.88M |
 | Bougainvillea | 1 | $3.95M |
 | Hunt Club | 1 | $3.04M |
-| Paso Fino | 1 | $3.79M |
 | Soleil at Bordeaux | 1 | $2.34M |
 | Triple Crown | 1 | $3.08M |
 
@@ -61,16 +61,17 @@ From where homes sold in the last 12 months.
 
 ### 4,000–5,000 sq ft
 
-**$3.04M–$3.95M**
+**$3.04M–$4M**
 
-3 sales · about $702/sq ft · last sold $3.04M, Jun 2026
+4 sales · about $793/sq ft · last sold $4M, Nov 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of November 27, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of November 30, 2026.
 
 ## Recently sold in the Sycamore Ridge area
 
 | Address | Bd / Ba | Sq ft | Price | Closed |
 |---|---|---|---|---|
+| 6442 Mesa Norte Drive — Paso Fino | 4 / 4 | 4,258 | $4,000,000 | Nov 13, 2026 |
 | 6539 Mesa Norte Dr. — Paso Fino | 4 / 4 | 3,788 | $3,785,875 | Sep 1, 2026 |
 | 5535 Porter Creek Road — Bordeaux | 5 / 3 | 2,724 | $2,490,000 | Jul 31, 2026 |
 | 5544 Mill Creek Rd — Bordeaux | 4 / 3 | 2,627 | $2,180,000 | Jul 29, 2026 |
@@ -80,7 +81,6 @@ What single-family homes inside the boundary sold for in the last 12 months. As 
 | 5492 Coach Ln — Triple Crown | 5 / 4 | 4,936 | $3,080,000 | Apr 21, 2026 |
 | 5457 White Oak Lane — Soleil at Bordeaux | 5 / 3 | 2,726 | $2,335,000 | Apr 16, 2026 |
 | 13120 Chambord Way — Soleil at Bordeaux | 4 / 3 | 2,673 | $2,120,000 | Nov 20, 2025 |
-| 6938 The Preserve Ter — The Preserve | 5 / 8 | 6,832 | $6,150,000 | Nov 6, 2025 |
 
 ## School path
 
@@ -108,11 +108,11 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 ### How much does a house in the Sycamore Ridge Elementary area cost?
 
-In the last 12 months, 8 single-family homes in the Sycamore Ridge Elementary attendance area sold at a median of $2,765,000 (about $843 per sq ft), versus $2,625,000 for all Carmel Valley houses. They sold for between $1,880,000 and $3,950,000.
+In the last 12 months, 9 single-family homes in the Sycamore Ridge Elementary attendance area sold at a median of $3,040,000 (about $857 per sq ft), versus $2,608,400 for all Carmel Valley houses. They sold for between $1,880,000 and $4,000,000.
 
 ### Which neighborhoods are in the Sycamore Ridge Elementary area?
 
-Based on where homes have sold, the area includes Soleil at Bordeaux, Wild Horse, Bordeaux, Bougainvillea, Hunt Club, The Preserve, Arabella, Triple Crown, and more. Soleil at Bordeaux has had the most sales. Boundaries can split a neighborhood, so check the exact address.
+Based on where homes have sold, the area includes Soleil at Bordeaux, Wild Horse, Bordeaux, Bougainvillea, Hunt Club, The Preserve, Paso Fino, Arabella, and more. Soleil at Bordeaux has had the most sales. Boundaries can split a neighborhood, so check the exact address.
 
 ### What middle and high school go with Sycamore Ridge Elementary?
 

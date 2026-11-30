@@ -1,6 +1,6 @@
 # Torrey Hills Homes for Sale | Carmel Valley, San Diego 92130
 
-> Torrey Hills single-family homes in Carmel Valley: 12-month median $2.56M, 17 neighborhoods, sold prices, schools and a map.
+> Torrey Hills single-family homes in Carmel Valley: 12-month median $2.53M, 17 neighborhoods, sold prices, schools and a map.
 
 Source page: https://carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/
 
@@ -10,10 +10,10 @@ Source page: https://carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/
 
 A self-contained valley south of the SR-56 with its own parks and shopping, and homes from the late 1990s and 2000s.
 
-- **Median sale, last 12 mo:** $2.56M
-- **Sold, last 12 mo:** 25
+- **Median sale, last 12 mo:** $2.53M
+- **Sold, last 12 mo:** 26
 - **Neighborhoods:** 17
-- **On market, last 12 mo:** 10 days
+- **On market, last 12 mo:** 12 days
 
 ## Torrey Hills neighborhoods on the map
 
@@ -29,7 +29,7 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| Sands — 107 homes · built 1999–2000 | 4 | $1.84M–$2.22M |
+| Sands — 107 homes · built 1999–2000 | 5 | $1.84M–$2.22M |
 | Torrey View — 121 homes · built 1997–1999 | 3 | $1.95M–$2.6M |
 | Torrey Woods Estates — 93 homes · built 2001–2003 | 2 | $2.75M–$2.84M |
 | Sansonnet — 183 homes · built 2000 | 2 | $2.56M–$2.96M |
@@ -53,7 +53,7 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 
 **$1.84M–$3.54M**
 
-14 sales · about $917/sq ft · last sold $3.54M, Nov 2026
+15 sales · about $897/sq ft · last sold $1.87M, Nov 2026
 
 ### 3,000–4,000 sq ft
 
@@ -61,7 +61,7 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 
 9 sales · about $804/sq ft · last sold $2.97M, Oct 2026
 
-25 single-family sales inside Torrey Hills, last 12 months, as of November 27, 2026.
+26 single-family sales inside Torrey Hills, last 12 months, as of November 30, 2026.
 
 ## Elementary schools
 
@@ -74,6 +74,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 | Address | Bd / Ba | Price | Closed |
 |---|---|---|---|
+| 4168 Calle Isabelino — Sands | 3 / 3 | $1,865,000 | Nov 16, 2026 |
 | 11670 Tierra del Sur | 4 / 5 | $3,540,000 | Nov 2, 2026 |
 | 4058 Lago Di Grata Cir. — Monte Claire | 4 / 5 | $2,970,000 | Oct 23, 2026 |
 | 4318 Philbrook Sq — Torrey Woods Estates | 5 / 5 | $2,745,000 | Sep 21, 2026 |
@@ -83,17 +84,16 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 | 4654 Vereda Mar Del Sol — St. Augustine | 4 / 3 | $2,495,000 | Aug 18, 2026 |
 | 3709 Torrey View Court — Torrey View | 4 / 4 | $2,440,000 | Aug 13, 2026 |
 | 4200 Shorepointe Way — Sansonnet | 4 / 4 | $2,960,000 | Jul 6, 2026 |
-| 4443 Shorepointe Way — Sansonnet | 5 / 4 | $2,560,000 | Jun 12, 2026 |
 
 ## Torrey Hills Homes: Common Questions
 
 ### How much does a house in Torrey Hills cost?
 
-In the last 12 months, 25 single-family homes in Torrey Hills sold at a median of $2,560,000 (about $868 per sq ft), below the Carmel Valley median of $2,625,000. They sold for between $1,600,667 and $4,800,000.
+In the last 12 months, 26 single-family homes in Torrey Hills sold at a median of $2,527,500 (about $864 per sq ft), below the Carmel Valley median of $2,608,400. They sold for between $1,600,667 and $4,800,000.
 
 ### Which neighborhoods are in Torrey Hills?
 
-Torrey Hills has 17 single-family neighborhoods, including Sands, Torrey View, Torrey Woods Estates, Sansonnet, Monte Claire, Gables. Among those with at least three sales in the last 12 months, Sands had the lowest median ($1.92M) and Torrey View the highest ($2.44M).
+Torrey Hills has 17 single-family neighborhoods, including Sands, Torrey View, Torrey Woods Estates, Sansonnet, Monte Claire, Gables. Among those with at least three sales in the last 12 months, Sands had the lowest median ($1.87M) and Torrey View the highest ($2.44M).
 
 ### How old are the homes in Torrey Hills?
 
@@ -105,7 +105,7 @@ Elementary school depends on the street: Ocean Air Elementary (63% of recent sal
 
 ### How fast do homes sell in Torrey Hills?
 
-Over the last 12 months, the median home sold in 10 days on market.
+Over the last 12 months, the median home sold in 12 days on market.
 
 ## Looking in Torrey Hills?
 

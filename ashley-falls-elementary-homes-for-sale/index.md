@@ -63,7 +63,7 @@ From where homes sold in the last 12 months.
 
 4 sales · about $805/sq ft · last sold $3.44M, Sep 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of November 27, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of November 30, 2026.
 
 ## Recently sold in the Ashley Falls area
 
@@ -106,7 +106,7 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 ### How much does a house in the Ashley Falls Elementary area cost?
 
-In the last 12 months, 17 single-family homes in the Ashley Falls Elementary attendance area sold at a median of $2,800,000 (about $821 per sq ft), versus $2,625,000 for all Carmel Valley houses. They sold for between $2,175,000 and $3,835,000.
+In the last 12 months, 17 single-family homes in the Ashley Falls Elementary attendance area sold at a median of $2,800,000 (about $821 per sq ft), versus $2,608,400 for all Carmel Valley houses. They sold for between $2,175,000 and $3,835,000.
 
 ### Which neighborhoods are in the Ashley Falls Elementary area?
 

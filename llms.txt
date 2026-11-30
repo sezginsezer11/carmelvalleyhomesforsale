@@ -33,6 +33,7 @@ Every page listed below has a clean Markdown version at the same path (index.md)
 ## Neighborhoods
 
 - [Lexington Homes for Sale](https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/index.md): Lexington: single-family neighborhood in Carmel Country Highlands, in the Sage Canyon Elementary area - prices by bedroom, sold data, schools, map, FAQs.
+- [Palacio Del Mar Carmel Valley: Prices & HOA](https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/index.md): Palacio Del Mar: single-family community in Carmel Valley - prices by home size, HOA and Mello-Roos, sold data, schools, map, FAQs.
 
 ## FAQs
 
@@ -54,6 +55,7 @@ Every page listed below has a clean Markdown version at the same path (index.md)
 - [Homes for Sale in the Torrey Hills Elementary Area - FAQs](https://carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/index.md): 5 questions and answers (the FAQ section near the end of https://carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/).
 - [Carmel Valley Luxury Homes for Sale - FAQs](https://carmelvalleyhomesforsale.com/carmel-valley-luxury-homes-for-sale/index.md): 6 questions and answers (the FAQ section near the end of https://carmelvalleyhomesforsale.com/carmel-valley-luxury-homes-for-sale/).
 - [Lexington Homes for Sale - FAQs](https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/index.md): 8 questions and answers (the FAQ section near the end of https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/).
+- [Palacio Del Mar Carmel Valley: Prices & HOA - FAQs](https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/index.md): 8 questions and answers (the FAQ section near the end of https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/).
 
 ## Contact
 

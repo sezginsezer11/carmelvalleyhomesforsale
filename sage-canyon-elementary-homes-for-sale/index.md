@@ -1,12 +1,12 @@
 # Homes for Sale in the Sage Canyon Elementary Area | Carmel Valley 92130
 
-> Carmel Valley houses in the Sage Canyon Elementary attendance area: 12-month median $3.23M, neighborhoods in the boundary, sold prices and a map.
+> Carmel Valley houses in the Sage Canyon Elementary attendance area: 12-month median $3.12M, neighborhoods in the boundary, sold prices and a map.
 
 Source page: https://carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/
 
 ## Sage Canyon Elementary Homes for Sale Del Mar Union School District
 
-16 neighborhoods · 2,264+ homes · median $3.23M
+16 neighborhoods · 2,264+ homes · median $3.12M
 
 ## Sage Canyon neighborhoods
 
@@ -20,12 +20,14 @@ The single-family neighborhoods inside the Sage Canyon Elementary attendance bou
 
 ### Del Mar Mesa8
 
+- [Guide to Palacio Del Mar →](https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/)
+
 [Del Mar Mesa area guide →](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
 
 Dashed line: the Sage Canyon Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
 
-- **Median sale, last 12 mo:** $3.23M
-- **Sold, last 12 mo:** 35
+- **Median sale, last 12 mo:** $3.12M
+- **Sold, last 12 mo:** 37
 - **Per sq ft, last 12 mo:** $867
 - **On market, last 12 mo:** 9 days
 
@@ -40,12 +42,12 @@ This search shows all of 92130. Ask me which listings are inside the Sage Canyon
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
 | [Lexington](https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/) | 10 | $3.1M–$3.7M |
-| Palacio Del Mar | 9 | $1.98M–$2.34M |
+| [Palacio Del Mar](https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/) | 10 | $1.98M–$2.43M |
 | Alta Del Mar | 3 | $4.21M–$5.1M |
 | Belmont | 3 | $2.5M–$3.1M |
 | Meadows Del Mar | 3 | $3.63M–$4.75M |
+| Steeplechase | 3 | $2.28M–$2.42M |
 | Derby Hill | 2 | $3.23M–$4.1M |
-| Steeplechase | 2 | $2.41M–$2.42M |
 | Carriage Run | 1 | $2.13M |
 | Whitehorse | 1 | $4.6M |
 
@@ -63,7 +65,7 @@ From where homes sold in the last 12 months. 1 more sales had no neighborhood na
 
 **$2.1M–$3.25M**
 
-10 sales · about $932/sq ft · last sold $2.34M, Oct 2026
+12 sales · about $921/sq ft · last sold $2.28M, Nov 2026
 
 ### 3,000–4,000 sq ft
 
@@ -83,12 +85,14 @@ From where homes sold in the last 12 months. 1 more sales had no neighborhood na
 
 6 sales · about $811/sq ft · last sold $5.25M, Aug 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of November 27, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of November 30, 2026.
 
 ## Recently sold in the Sage Canyon area
 
 | Address | Bd / Ba | Sq ft | Price | Closed |
 |---|---|---|---|---|
+| 10636 Briarlake Woods Drive — Steeplechase | 5 / 3 | 2,597 | $2,282,000 | Nov 23, 2026 |
+| 5227 Ruette De Mer — Palacio Del Mar | 5 / 4 | 2,991 | $2,425,000 | Nov 9, 2026 |
 | 5439 Harvest Run Dr — Lexington | 6 / 6 | 4,454 | $3,500,000 | Oct 30, 2026 |
 | 5722 Brittany Forrest — Lexington | 5 / 5 | 3,827 | $3,100,825 | Oct 23, 2026 |
 | 10785 Cherry Hill Drive — Derby Hill | 5 / 5 | 4,598 | $4,100,000 | Oct 15, 2026 |
@@ -97,8 +101,6 @@ What single-family homes inside the boundary sold for in the last 12 months. As 
 | 12436 Caminito Valioso — Palacio Del Mar | 4 / 3 | 1,912 | $2,110,000 | Sep 8, 2026 |
 | 5259 Meadows Del Mar — Meadows Del Mar | 5 / 6 | 4,941 | $4,275,000 | Aug 28, 2026 |
 | 10902 Cloverhurst Way — Belmont | 5 / 3 | 2,763 | $2,500,000 | Aug 18, 2026 |
-| 5171 Del Mar Mesa Road | 8 / 9 | 8,186 | $5,250,000 | Aug 17, 2026 |
-| 5034 Greenwillow Ln — Lexington | 5 / 3 | 2,945 | $3,250,000 | Aug 7, 2026 |
 
 ## School path
 
@@ -126,7 +128,7 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 ### How much does a house in the Sage Canyon Elementary area cost?
 
-In the last 12 months, 35 single-family homes in the Sage Canyon Elementary attendance area sold at a median of $3,225,000 (about $867 per sq ft), versus $2,625,000 for all Carmel Valley houses. They sold for between $1,980,000 and $5,250,000.
+In the last 12 months, 37 single-family homes in the Sage Canyon Elementary attendance area sold at a median of $3,118,896 (about $867 per sq ft), versus $2,608,400 for all Carmel Valley houses. They sold for between $1,980,000 and $5,250,000.
 
 ### Which neighborhoods are in the Sage Canyon Elementary area?
 

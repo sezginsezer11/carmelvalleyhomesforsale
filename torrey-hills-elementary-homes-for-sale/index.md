@@ -55,7 +55,7 @@ From where homes sold in the last 12 months.
 
 2 sales · about $790/sq ft · last sold $3.1M, Feb 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of November 27, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of November 30, 2026.
 
 ## Recently sold in the Torrey Hills area
 
@@ -98,7 +98,7 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 ### How much does a house in the Torrey Hills Elementary area cost?
 
-In the last 12 months, 7 single-family homes in the Torrey Hills Elementary attendance area sold at a median of $2,450,000 (about $868 per sq ft), versus $2,625,000 for all Carmel Valley houses. They sold for between $1,949,000 and $3,100,000.
+In the last 12 months, 7 single-family homes in the Torrey Hills Elementary attendance area sold at a median of $2,450,000 (about $868 per sq ft), versus $2,608,400 for all Carmel Valley houses. They sold for between $1,949,000 and $3,100,000.
 
 ### Which neighborhoods are in the Torrey Hills Elementary area?
 

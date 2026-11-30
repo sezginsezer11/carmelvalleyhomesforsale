@@ -58,6 +58,81 @@ def med(rs, f=lambda r: r["close_price"]):
     return statistics.median(v) if v else None
 
 
+# ---------- top of the home page: full-screen aerial film (the pacifichighlandsranchhomes.com look) ----------
+# Stills come from the photo library (photos.liveincarmelvalley.com, resized there). The posters are frames of Sez's
+# own 4K drone footage over Pacific Highlands Ranch, part of Carmel Valley; each has a 9:16 crop for phones.
+# A chapter can also carry a clip: add (wide-1080, wide-720, portrait) mp4 URLs as "video" and chapters.js plays it.
+PHOTOS = "https://photos.liveincarmelvalley.com"
+
+
+def photo_src(path, w, q=80):
+    return f"{PHOTOS}/cdn-cgi/image/width={w},format=auto,quality={q},metadata=keep/{path}"
+
+
+V = "pacific-highlands-ranch/video/phr-"
+CHAPTERS = [  # one line and one button per screen
+    (V + "panorama", "Aerial view of The Village at Pacific Highlands Ranch in Carmel Valley",
+     "<h1>Carmel Valley Homes for Sale</h1>", "#listings", "Search homes"),
+    (V + "homes", "Aerial view across Pacific Highlands Ranch toward the Carmel Valley hills",
+     "<h2>Every neighborhood, priced by home size</h2>", "/carmel-valley-neighborhoods/", "Explore neighborhoods"),
+    (V + "village", "The Village at Pacific Highlands Ranch and nearby homes from above",
+     "<h2>Find homes near the school you want</h2>", "/carmel-valley-schools/", "Homes by school"),
+    (V + "street", "Clock tower at The Village at Pacific Highlands Ranch from above",
+     "<h2>Questions about Carmel Valley? Ask Sez.</h2>", "#contact", "Talk to Sez"),
+]
+
+
+def chapters_html():
+    n = len(CHAPTERS)
+    media, texts, panels = [], [], []
+    for i, (k, alt, text, href, cta) in enumerate(CHAPTERS):
+        pk, pp = k + "-poster.jpg", k + "-portrait-poster.jpg"
+        ss = ", ".join(f"{photo_src(pk, w, 60)} {w}w" for w in (800, 1200, 1600, 2000))
+        sp = ", ".join(f"{photo_src(pp, w, 60)} {w}w" for w in (540, 810, 1080))
+        a = "srcset" if i == 0 else "data-srcset"
+        img = (f'<picture><source media="(max-aspect-ratio: 4/5)" {a}="{sp}" sizes="100vw">'
+               + (f'<img src="{photo_src(pk, 1200, 60)}" srcset="{ss}" sizes="100vw" fetchpriority="high"' if i == 0
+                  else f'<img data-src="{photo_src(pk, 1200, 60)}" data-srcset="{ss}" sizes="100vw"'))
+        media.append(f'<div class="ch-media{" on" if i == 0 else ""}">{img} width="1920" height="1080" alt="{alt}" decoding="async"></picture></div>')
+        texts.append(f'<section class="ch-slide" style="top:{i * 100}%" aria-label="Part {i + 1} of {n}"><div class="ch-text">{text}'
+                     f'<div class="ctas"><a class="btn" href="{href}">{cta}</a></div></div></section>')
+        panels.append('<div class="chapter"></div>')
+    dots = "".join(f'<button type="button" class="ch-dot{" on" if j == 0 else ""}" data-ch="{j}" aria-label="Go to part {j + 1} of {n}"'
+                   f'{" aria-current=true" if j == 0 else ""}></button>' for j in range(n))
+    out = (f'<div class="chapters" id="chapters"><div class="ch-stage">{"".join(media)}<div class="ch-texts">{"".join(texts)}</div>'
+           f'<div class="ch-dots">{dots}</div>'
+           f'<button type="button" class="ch-pause" aria-pressed="false" aria-label="Pause background videos" hidden>'
+           f'<span class="i-pause" aria-hidden="true"></span></button></div>'
+           f'<div class="ch-panels" aria-hidden="true">{"".join(panels)}</div></div>')
+    og = photo_src(CHAPTERS[0][0] + "-poster.jpg", 1600).replace("format=auto", "format=jpeg")
+    return out, f'<meta property="og:image" content="{og}">'
+
+
+# big photo cards: title on the photo, one short line under it (swipe row on phones)
+TILES = [
+    ("/pacific-highlands-ranch-homes-for-sale/", "Pacific Highlands Ranch", "Carmel Valley&rsquo;s newest homes, east of the SR-56.",
+     "pacific-highlands-ranch/aerials/single-family-neighborhoods-aerial.jpg", "Aerial view of single-family neighborhoods in Pacific Highlands Ranch"),
+    ("/del-mar-mesa-homes-for-sale/", "Del Mar Mesa", "Estate homes on large lots, with horse trails.",
+     "del-mar-mesa/neighborhood/del-mar-mesa-san-diego-07.jpg", "Tree-lined street with a trail sign in Del Mar Mesa"),
+    ("/torrey-hills-homes-for-sale/", "Torrey Hills", "Its own valley with parks and shopping, south of the SR-56.",
+     "torrey-hills/neighborhood/torrey-hills-san-diego-09.jpg", "Torrey Hills entrance sign and trees"),
+    ("/carmel-country-highlands-homes-for-sale/", "Carmel Country Highlands", "Larger 1990s and 2000s homes on bigger lots.",
+     "carmel-valley/carmel-country-highlands/carmel-country-highlands-carmel-valley-06.jpg", "Homes behind the Carmel Country Highlands entrance wall"),
+    ("/torrey-highlands-homes-for-sale/", "Torrey Highlands", "Newer homes at the eastern edge, near Del Sur.",
+     "torrey-highlands/neighborhood/torrey-highlands-san-diego-02.jpg", "Road into Torrey Highlands with hills and blue sky"),
+    ("/carmel-valley-schools/", "Homes by school", "Houses grouped by elementary school area.",
+     "carmel-valley/schools/ashley-falls-elementary-school.jpg", "Ashley Falls Elementary School in Carmel Valley"),
+]
+
+
+def tiles_html():
+    return '<div class="tiles">' + "".join(
+        f'<a class="tile" href="{u}"><span class="tile-img"><img src="{photo_src(k, 960)}" '
+        f'srcset="{photo_src(k, 640)} 640w, {photo_src(k, 960)} 960w" sizes="(max-width: 600px) 80vw, (max-width: 900px) 50vw, 400px" '
+        f'width="960" height="720" loading="lazy" decoding="async" alt="{alt}"><span class="tile-title">{t}</span></span>'
+        f'<span class="tile-line">{line}</span></a>' for u, t, line, k, alt in TILES) + '</div>'
+
+
 def main():
     rows = load_sales()
     t12 = [r for r in rows if r["_d"] >= years_ago(1)]
@@ -140,6 +215,9 @@ def main():
         "{{contact_lead}}", "Tell me your budget, school area and must-haves (pool, single-story, yard, commute) and I&rsquo;ll send you the homes that fit, including ones that haven&rsquo;t hit the market yet.")
     hide_js = tpl[tpl.rindex("<script>"):tpl.rindex("</script>") + len("</script>")]
 
+    chapters, og_image = chapters_html()
+    tiles = tiles_html()
+
     title = "Carmel Valley Homes for Sale | Single-Family Houses, San Diego 92130"
     desc = (f"Single-family homes for sale in Carmel Valley, San Diego 92130. Median {short(m12)} over the last 12 months. "
             "Search by price, neighborhood and school area.")
@@ -158,13 +236,15 @@ def main():
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{SITE}/">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="text/markdown" href="{SITE}/index.md">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="/assets/rs-embed.css?v=3">
 <script src="/assets/rs-embed.js?v=3" defer></script>
+<script src="/assets/chapters.js?v=1" defer></script>
+{og_image}
 <style>{css}
   /* ============ HOME ============ */
   .home-hero{{padding:40px 0 20px;background:#f2f7fa;border-bottom:1px solid var(--line)}}
@@ -181,6 +261,9 @@ def main():
   .kpi-grid{{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}}
   .kpi-grid .v{{font-size:26px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}}
   .kpi-grid .l{{font-size:13px;color:var(--label)}}
+  .kpi-card.snap{{max-width:860px;margin:0 auto 18px}}
+  .kpi-card.snap .kpi-grid{{grid-template-columns:repeat(4,1fr)}}
+  @media(max-width:640px){{.kpi-card.snap .kpi-grid{{grid-template-columns:1fr 1fr}}}}
   .kpi-card .stamp{{font-size:12px;color:var(--label);margin-top:14px;border-top:1px solid var(--mist);padding-top:10px}}
   .bands{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}}
   .pb{{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:14px;padding:18px;color:var(--ink);background:#fff}}
@@ -230,30 +313,14 @@ def main():
 
 {masthead}
 
-<section class="home-hero" style="padding-left:0;padding-right:0">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">Carmel Valley &middot; San Diego 92130</span>
-      <h1>Carmel Valley Homes for Sale</h1>
-      <p class="lead">Single-family houses only, organized the way buyers search: by price, neighborhood and school area, with real sold prices for every one.</p>
-      <nav class="quick" aria-label="Popular searches">
-        <a class="primary" href="#listings">Homes for sale now</a>
-        <a href="{LINKS["phr"]}">New homes in Pacific Highlands Ranch</a>
-        <a href="{LINKS["hub"]}">All neighborhoods</a>
-      </nav>
-    </div>
-    <div class="kpi-card">
-      <h2>Carmel Valley houses, last 12 months</h2>
-      <div class="kpi-grid">
-        <div><div class="v">{short(m12)}</div><div class="l">Median sale price</div></div>
-        <div><div class="v">{len(t12)}</div><div class="l">Homes sold</div></div>
-        <div><div class="v">{money(psf)}</div><div class="l">Median per sq ft</div></div>
-        <div><div class="v">{round(dom)} days</div><div class="l">Median on market</div></div>
-      </div>
-      <div class="stamp">Single-family closed sales, ZIP 92130, as of {stamp}.</div>
-    </div>
-  </div>
-</section>
+{chapters}
+
+<section class="sez-hello"><div class="wrap">
+<img src="/images/sez-sezer-carmel-valley-realtor.jpg" alt="Sez Sezer, Keller Williams Realty" width="112" height="112" decoding="async">
+<p class="hello-line">Ask me anything about buying a house in Carmel Valley.</p>
+<p class="hello-who">Sez Sezer &middot; Keller Williams Realty</p>
+<div class="ctas"><a class="btn" href="sms:+18584366585">Text Sez</a><a class="btn ghost" href="tel:+18584366585">Call 858-436-6585</a></div>
+</div></section>
 
 <section class="listings" id="listings" style="padding-top:28px;padding-bottom:16px">
   <div class="wrap">
@@ -264,10 +331,27 @@ def main():
   </div>
 </section>
 
+<section class="tiles-sec" id="ways">
+  <div class="wrap">
+    <h2 class="center">Find Carmel Valley homes your way</h2>
+    {tiles}
+  </div>
+</section>
+
 <section id="prices">
   <div class="wrap">
     <div class="sec-head"><div class="eyebrow">By Price</div><h2>What a House Costs in Carmel Valley</h2>
       <p>How the last 12 months of single-family sales break down by price. Most homes sell between $2M and $3M.</p></div>
+    <div class="kpi-card snap">
+      <h2>Carmel Valley houses, last 12 months</h2>
+      <div class="kpi-grid">
+        <div><div class="v">{short(m12)}</div><div class="l">Median sale price</div></div>
+        <div><div class="v">{len(t12)}</div><div class="l">Homes sold</div></div>
+        <div><div class="v">{money(psf)}</div><div class="l">Median per sq ft</div></div>
+        <div><div class="v">{round(dom)} days</div><div class="l">Median on market</div></div>
+      </div>
+      <div class="stamp">Single-family closed sales, ZIP 92130, as of {stamp}.</div>
+    </div>
     <div class="bands">
       {"".join(bands)}
     </div>
@@ -319,7 +403,6 @@ def main():
   <a href="#contact"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Contact</a>
   <a href="#" class="bn-menu" onclick="event.preventDefault();window.__showMasthead&&window.__showMasthead();document.getElementById('pnav').classList.toggle('open')"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</a>
 </nav>
-{hide_js}
 </body>
 </html>
 '''

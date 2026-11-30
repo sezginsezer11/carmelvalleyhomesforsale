@@ -567,6 +567,8 @@ def main():
     bottom_nav.main()
     import top_nav  # shared top menu with the Homes for Sale / Neighborhoods / Homes by School lists
     top_nav.main()
+    import theme  # site-wide look: links assets/theme.css after each page's own styles
+    theme.main()
     results = []
     for path, section, blurb in PAGES:
         if add_alternate_link(path):

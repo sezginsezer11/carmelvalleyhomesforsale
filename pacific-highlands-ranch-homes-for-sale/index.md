@@ -47,8 +47,8 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 | Vista Santa Fe — built 2019–2020 | 2 | $5.3M–$5.38M |
 | Rancho Glens Estates — 33 homes · built 1996–2003 | 2 | $3.25M–$4.15M |
 | The Highlands — built 2020–2023 | 2 | $4.4M–$4.55M |
-| Soleil at Bordeaux — 163 homes · built 2004–2006 | 1 | $2.34M |
 | Elms — built 2015–2017 | 1 | $2.39M |
+| Soleil at Bordeaux — 163 homes · built 2004–2006 | 1 | $2.34M |
 | Santa Rosa — 124 homes · built 2005–2007 | 1 | $2.66M |
 | Canterra — built 2015–2016 | 1 | $1.76M |
 | Costa Del Sol — 165 homes · built 2003–2004 | 1 | $1.69M |
@@ -92,13 +92,13 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 
 2 sales · about $1,059/sq ft · last sold $4.15M, Oct 2026
 
-57 single-family sales inside Pacific Highlands Ranch, last 12 months, as of November 27, 2026.
+57 single-family sales inside Pacific Highlands Ranch, last 12 months, as of November 30, 2026.
 
 ## Elementary schools
 
 - [Pacific Sky Elementary](https://carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) — 32% of sales
 - [Sycamore Ridge Elementary](https://carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 8% of sales
-- Other schools, mostly Solana Beach School District — 59% of sales
+- Other schools, mostly Solana Beach School District — 60% of sales
 
 Share of the last 5 years of sales inside each attendance area. High school is Torrey Pines High; Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with [Del Mar Union](https://www.dmusd.org/Page/191), Solana Beach SD or [San Dieguito Union HSD](https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/).
 
@@ -123,7 +123,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 ### How much does a house in Pacific Highlands Ranch cost?
 
-In the last 12 months, 57 single-family homes in Pacific Highlands Ranch sold at a median of $2,490,000 (about $878 per sq ft), below the Carmel Valley median of $2,625,000. They sold for between $1,550,000 and $5,380,000.
+In the last 12 months, 57 single-family homes in Pacific Highlands Ranch sold at a median of $2,490,000 (about $878 per sq ft), below the Carmel Valley median of $2,608,400. They sold for between $1,550,000 and $5,380,000.
 
 ### Which neighborhoods are in Pacific Highlands Ranch?
 

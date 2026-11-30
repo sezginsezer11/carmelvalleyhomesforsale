@@ -75,7 +75,7 @@ This search shows all of 92130. Zoom the map to North of Del Mar Heights Road, o
 
 2 sales · about $855/sq ft · last sold $2.87M, Oct 2026
 
-29 single-family sales inside North of Del Mar Heights Road, last 12 months, as of November 27, 2026.
+29 single-family sales inside North of Del Mar Heights Road, last 12 months, as of November 30, 2026.
 
 ## Elementary schools
 
@@ -102,7 +102,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 ### How much does a house in North of Del Mar Heights Road cost?
 
-In the last 12 months, 29 single-family homes in North of Del Mar Heights Road sold at a median of $2,680,665 (about $948 per sq ft), above the Carmel Valley median of $2,625,000. They sold for between $1,595,000 and $3,700,000.
+In the last 12 months, 29 single-family homes in North of Del Mar Heights Road sold at a median of $2,680,665 (about $948 per sq ft), above the Carmel Valley median of $2,608,400. They sold for between $1,595,000 and $3,700,000.
 
 ### Which neighborhoods are in North of Del Mar Heights Road?
 

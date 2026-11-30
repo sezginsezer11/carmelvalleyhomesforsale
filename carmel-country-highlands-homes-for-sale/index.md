@@ -1,6 +1,6 @@
 # Carmel Country Highlands Homes for Sale | Carmel Valley, San Diego 92130
 
-> Carmel Country Highlands single-family homes in Carmel Valley: 12-month median $3.24M, 8 neighborhoods, sold prices, schools and a map.
+> Carmel Country Highlands single-family homes in Carmel Valley: 12-month median $3.23M, 8 neighborhoods, sold prices, schools and a map.
 
 Source page: https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/
 
@@ -10,8 +10,8 @@ Source page: https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes
 
 Larger 1990s and early-2000s homes on bigger lots in the hills of Carmel Country Highlands, many with five or more bedrooms.
 
-- **Median sale, last 12 mo:** $3.24M
-- **Sold, last 12 mo:** 18
+- **Median sale, last 12 mo:** $3.23M
+- **Sold, last 12 mo:** 19
 - **Neighborhoods:** 8
 - **On market, last 12 mo:** 6 days
 
@@ -31,8 +31,8 @@ This search shows all of 92130. Zoom the map to Carmel Country Highlands, or ask
 |---|---|---|
 | [Lexington](https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/) — 265 homes · built 1998–2003 | 10 | $3.1M–$3.7M |
 | Belmont — 316 homes · built 1999–2011 | 3 | $2.5M–$3.1M |
+| Steeplechase — 193 homes · built 1999–2001 | 3 | $2.28M–$2.42M |
 | Derby Hill — 172 homes · built 2005–2009 | 2 | $3.23M–$4.1M |
-| Steeplechase — 193 homes · built 1999–2001 | 2 | $2.41M–$2.42M |
 | Carriage Run — 169 homes · built 2010–2011 | 1 | $2.13M |
 | Breakers — 72 homes · built 2000–2001 | — | — |
 | Saratoga — 114 homes · built 2006–2007 | — | — |
@@ -44,7 +44,7 @@ This search shows all of 92130. Zoom the map to Carmel Country Highlands, or ask
 
 **$2.13M–$3.25M**
 
-5 sales · about $954/sq ft · last sold $2.5M, Aug 2026
+6 sales · about $954/sq ft · last sold $2.28M, Nov 2026
 
 ### 3,000–4,000 sq ft
 
@@ -58,7 +58,7 @@ This search shows all of 92130. Zoom the map to Carmel Country Highlands, or ask
 
 7 sales · about $740/sq ft · last sold $3.5M, Oct 2026
 
-18 single-family sales inside Carmel Country Highlands, last 12 months, as of November 27, 2026.
+19 single-family sales inside Carmel Country Highlands, last 12 months, as of November 30, 2026.
 
 ## Elementary schools
 
@@ -71,6 +71,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 | Address | Bd / Ba | Price | Closed |
 |---|---|---|---|
+| 10636 Briarlake Woods Drive — Steeplechase | 5 / 3 | $2,282,000 | Nov 23, 2026 |
 | 5439 Harvest Run Dr — Lexington | 6 / 6 | $3,500,000 | Oct 30, 2026 |
 | 5722 Brittany Forrest — Lexington | 5 / 5 | $3,100,825 | Oct 23, 2026 |
 | 10785 Cherry Hill Drive — Derby Hill | 5 / 5 | $4,100,000 | Oct 15, 2026 |
@@ -80,17 +81,16 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 | 10648 Briarlake Woods Dr — Steeplechase | 5 / 3 | $2,405,000 | Jul 22, 2026 |
 | 5202 Greenwillow Lane — Lexington | 5 / 5 | $3,300,000 | Jul 20, 2026 |
 | 5255 Greenwillow Ln — Lexington | 6 / 6 | $3,118,896 | Jul 17, 2026 |
-| 5790 Mosswood Cove — Steeplechase | 5 / 3 | $2,420,000 | Jul 16, 2026 |
 
 ## Carmel Country Highlands Homes: Common Questions
 
 ### How much does a house in Carmel Country Highlands cost?
 
-In the last 12 months, 18 single-family homes in Carmel Country Highlands sold at a median of $3,237,500 (about $877 per sq ft), above the Carmel Valley median of $2,625,000. They sold for between $2,132,000 and $4,100,000.
+In the last 12 months, 19 single-family homes in Carmel Country Highlands sold at a median of $3,225,000 (about $879 per sq ft), above the Carmel Valley median of $2,608,400. They sold for between $2,132,000 and $4,100,000.
 
 ### Which neighborhoods are in Carmel Country Highlands?
 
-Carmel Country Highlands has 8 single-family neighborhoods, including Lexington, Belmont, Derby Hill, Steeplechase, Carriage Run, Breakers. Among those with at least three sales in the last 12 months, Belmont had the lowest median ($2.66M) and Lexington the highest ($3.33M).
+Carmel Country Highlands has 8 single-family neighborhoods, including Lexington, Belmont, Steeplechase, Derby Hill, Carriage Run, Breakers. Among those with at least three sales in the last 12 months, Steeplechase had the lowest median ($2.41M) and Lexington the highest ($3.33M).
 
 ### How old are the homes in Carmel Country Highlands?
 

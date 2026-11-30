@@ -60,7 +60,7 @@ From where homes sold in the last 12 months.
 
 3 sales · about $773/sq ft · last sold $2.39M, Nov 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of November 27, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of November 30, 2026.
 
 ## Recently sold in the Pacific Sky area
 
@@ -75,7 +75,7 @@ What single-family homes inside the boundary sold for in the last 12 months. As 
 | 13580 Lavender Way — Costa Del Sol | 4 / 3 | 2,007 | $1,693,000 | Jul 28, 2026 |
 | 13278 Caminito Mendiola — Rancho Glens Estates | 3 / 3 | 3,841 | $3,250,000 | Jul 21, 2026 |
 | 13554 Rancho Del Azaleas Way — Villa Andalucia | 3 / 3 | 1,712 | $1,550,000 | Jul 10, 2026 |
-| 13347 Orange Blossom Wy — Ivy | 4 / 3 | 2,239 | $2,000,000 | Jun 25, 2026 |
+| 6732 Monterra Trl — Casabella | 5 / 3 | 2,441 | $2,155,000 | Jun 25, 2026 |
 
 ## School path
 
@@ -103,7 +103,7 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 ### How much does a house in the Pacific Sky Elementary area cost?
 
-In the last 12 months, 16 single-family homes in the Pacific Sky Elementary attendance area sold at a median of $2,177,500 (about $805 per sq ft), versus $2,625,000 for all Carmel Valley houses. They sold for between $1,550,000 and $4,150,000.
+In the last 12 months, 16 single-family homes in the Pacific Sky Elementary attendance area sold at a median of $2,177,500 (about $805 per sq ft), versus $2,608,400 for all Carmel Valley houses. They sold for between $1,550,000 and $4,150,000.
 
 ### Which neighborhoods are in the Pacific Sky Elementary area?
 

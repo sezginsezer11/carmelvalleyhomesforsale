@@ -1,38 +1,76 @@
 # Carmel Valley Homes for Sale | Single-Family Houses, San Diego 92130
 
-> Single-family homes for sale in Carmel Valley, San Diego 92130. Median $2.63M over the last 12 months. Search by price, neighborhood and school area.
+> Single-family homes for sale in Carmel Valley, San Diego 92130. Median $2.61M over the last 12 months. Search by price, neighborhood and school area.
 
 Source page: https://carmelvalleyhomesforsale.com/
 
-*Carmel Valley · San Diego 92130*
+![Aerial view of The Village at Pacific Highlands Ranch in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1200,format=auto,quality=60,metadata=keep/pacific-highlands-ranch/video/phr-panorama-poster.jpg)
 
 ## Carmel Valley Homes for Sale
 
-Single-family houses only, organized the way buyers search: by price, neighborhood and school area, with real sold prices for every one.
+[Search homes](https://carmelvalleyhomesforsale.com/#listings)
 
-## Carmel Valley houses, last 12 months
+## Every neighborhood, priced by home size
 
-$2.63M
+[Explore neighborhoods](https://carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/)
 
-Median sale price
+## Find homes near the school you want
 
-206
+[Homes by school](https://carmelvalleyhomesforsale.com/carmel-valley-schools/)
 
-Homes sold
+## Questions about Carmel Valley? Ask Sez.
 
-$881
+[Talk to Sez](https://carmelvalleyhomesforsale.com/#contact)
 
-Median per sq ft
+![Sez Sezer, Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg)
 
-10 days
+Ask me anything about buying a house in Carmel Valley.
 
-Median on market
+Sez Sezer · Keller Williams Realty
 
-Single-family closed sales, ZIP 92130, as of November 27, 2026.
+[Text Sez](https://carmelvalleyhomesforsale.com/sms:+18584366585)[Call 858-436-6585](tel:+18584366585)
 
 ## Carmel Valley houses for sale now
 
 [Carmel Valley Single-Family Homes for Sale](https://sezsezer.realscout.com/homesearch/map?ptype=SFR&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
+
+## Find Carmel Valley homes your way
+
+![Aerial view of single-family neighborhoods in Pacific Highlands Ranch](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/pacific-highlands-ranch/aerials/single-family-neighborhoods-aerial.jpg)
+
+Pacific Highlands Ranch
+
+[Carmel Valley’s newest homes, east of the SR-56.](https://carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/)
+
+![Tree-lined street with a trail sign in Del Mar Mesa](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/del-mar-mesa/neighborhood/del-mar-mesa-san-diego-07.jpg)
+
+Del Mar Mesa
+
+[Estate homes on large lots, with horse trails.](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
+
+![Torrey Hills entrance sign and trees](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/torrey-hills/neighborhood/torrey-hills-san-diego-09.jpg)
+
+Torrey Hills
+
+[Its own valley with parks and shopping, south of the SR-56.](https://carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
+
+![Homes behind the Carmel Country Highlands entrance wall](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/carmel-country-highlands/carmel-country-highlands-carmel-valley-06.jpg)
+
+Carmel Country Highlands
+
+[Larger 1990s and 2000s homes on bigger lots.](https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
+
+![Road into Torrey Highlands with hills and blue sky](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/torrey-highlands/neighborhood/torrey-highlands-san-diego-02.jpg)
+
+Torrey Highlands
+
+[Newer homes at the eastern edge, near Del Sur.](https://carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/)
+
+![Ashley Falls Elementary School in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/schools/ashley-falls-elementary-school.jpg)
+
+Homes by school
+
+[Houses grouped by elementary school area.](https://carmelvalleyhomesforsale.com/carmel-valley-schools/)
 
 *By Price*
 
@@ -40,27 +78,47 @@ Single-family closed sales, ZIP 92130, as of November 27, 2026.
 
 How the last 12 months of single-family sales break down by price. Most homes sell between $2M and $3M.
 
+## Carmel Valley houses, last 12 months
+
+$2.61M
+
+Median sale price
+
+214
+
+Homes sold
+
+$879
+
+Median per sq ft
+
+10 days
+
+Median on market
+
+Single-family closed sales, ZIP 92130, as of November 30, 2026.
+
 ### Under $2M
 
-26 sold
+28 sold
 
-13% of sales · median $1.86M
+13% of sales · median $1.87M
 
 ### $2M to $3M
 
-110 sold
+114 sold
 
-53% of sales · median $2.4M
+53% of sales · median $2.39M
 
 ### $3M to $4M
 
 50 sold
 
-24% of sales · median $3.38M
+23% of sales · median $3.38M
 
 ### $4M and up
 
-20 sold
+22 sold
 
 10% of sales · median $4.53M
 
@@ -75,12 +133,12 @@ Each part of Carmel Valley has its own age of homes, lot sizes and price range. 
 | Area | Sold, 12 mo | Median price |
 |---|---|---|
 | North of Del Mar Heights Road [Area guide →](https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) | 34 | $2.62M |
-| South of Del Mar Heights Road [Area guide →](https://carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/) | 48 | $2.33M |
-| Carmel Country Highlands [Area guide →](https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/) | 18 | $3.24M |
+| South of Del Mar Heights Road [Area guide →](https://carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/) | 50 | $2.33M |
+| Carmel Country Highlands [Area guide →](https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/) | 19 | $3.23M |
 | Pacific Highlands Ranch [Area guide →](https://carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/) | 24 | $2.17M |
-| Torrey Highlands [Area guide →](https://carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/) | 3 | $1.95M |
-| Torrey Hills [Area guide →](https://carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) | 23 | $2.5M |
-| Del Mar Mesa [Area guide →](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/) | 9 | $4.28M |
+| Torrey Highlands [Area guide →](https://carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/) | 4 | $2.08M |
+| Torrey Hills [Area guide →](https://carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) | 24 | $2.47M |
+| Del Mar Mesa [Area guide →](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/) | 10 | $4.24M |
 | Rancho Pacifica | 3 | $6.35M |
 
 Sales without a neighborhood name are counted in the totals above but not in this table. [See every neighborhood on the map →](https://carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/)
@@ -103,11 +161,11 @@ Every property type for sale in Carmel Valley in one search.
 
 ### What is the median price of a single-family home in Carmel Valley?
 
-$2,625,000, based on 206 single-family homes that closed in the last 12 months in ZIP 92130 (about $881 per square foot). Condos and townhomes are not included.
+$2,608,400, based on 214 single-family homes that closed in the last 12 months in ZIP 92130 (about $879 per square foot). Condos and townhomes are not included.
 
 ### Can you still buy a house in Carmel Valley for under $2 million?
 
-Yes, but there are few of them. 26 of 206 single-family sales in the last 12 months closed under $2M, mostly smaller or older homes and newer homes on compact lots. They tend to sell quickly, so set up alerts and be ready to act.
+Yes, but there are few of them. 28 of 214 single-family sales in the last 12 months closed under $2M, mostly smaller or older homes and newer homes on compact lots. They tend to sell quickly, so set up alerts and be ready to act.
 
 ### How fast do Carmel Valley houses sell?
 
@@ -115,7 +173,7 @@ The median single-family home sold in 10 days on market over the last 12 months.
 
 ### Which part of Carmel Valley has the most home sales?
 
-South of Del Mar Heights Road had the most single-family sales in the last 12 months (48). Among areas with at least five sales, Del Mar Mesa had the highest median at $4,275,000.
+South of Del Mar Heights Road had the most single-family sales in the last 12 months (50). Among areas with at least five sales, Del Mar Mesa had the highest median at $4,242,500.
 
 ### Is this site for condos and townhomes too?
 

@@ -628,7 +628,7 @@ def build(slug):
                        f'{c["name"]} homes vary a lot, so sales are grouped by size. Each card shows the most recent sales in that size range.')
         glance_after = ""
         glance_stamp = f'Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of {fmt_date(datetime.date.today())}.'
-        glance_cta = "See Prices by Size"
+        glance_cta = "Prices by home size"
         size_faq = size_bits
     else:
         if rows:
@@ -636,7 +636,7 @@ def build(slug):
         mode, size_faq = "bedrooms", []
         glance_h2, glance_lede = c["glance"]["h2"], c["glance"]["lede"]
         glance_cards_html, glance_n, glance_after = render_glance_cards(c), len(c["glance"]["cards"]), render_glance_after(c)
-        glance_stamp, glance_cta = "Closed MLS sales, last 12 months.", "See Prices by Bedroom"
+        glance_stamp, glance_cta = "Closed MLS sales, last 12 months.", "Prices by bedrooms"
     icons = {f["icon"] for f in c["facts"]}
     if "hoa" not in icons:
         c["facts"].append(hoa_fact(c))

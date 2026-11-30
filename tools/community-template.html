@@ -618,7 +618,7 @@
     .school-list li{padding:11px 0}
 
 
-    .cmp-track{gap:10px;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px}
+    .cmp-track{gap:10px;margin:0 -18px;padding:2px 18px 6px;scroll-padding:0 18px}
     .cmp-card{flex-basis:62%}
     .cmp-body{padding:10px 12px 12px}
     .cmp-card h3{font-size:15px}
@@ -716,7 +716,7 @@
     </a>
     <nav class="primary-nav" id="pnav" aria-label="Main menu">
       <div class="dd"><div class="dd-top"><a href="/">Homes for Sale</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd1" aria-label="Show homes for sale pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd1"><a href="/" class="dd-all">All single-family homes</a><a href="/carmel-country-highlands-homes-for-sale/">Carmel Country Highlands</a><a href="/del-mar-mesa-homes-for-sale/">Del Mar Mesa</a><a href="/north-of-del-mar-heights-road-homes-for-sale/">North of Del Mar Heights Road</a><a href="/pacific-highlands-ranch-homes-for-sale/">Pacific Highlands Ranch</a><a href="/south-of-del-mar-heights-road-homes-for-sale/">South of Del Mar Heights Road</a><a href="/torrey-highlands-homes-for-sale/">Torrey Highlands</a><a href="/torrey-hills-homes-for-sale/">Torrey Hills</a><a href="/carmel-valley-luxury-homes-for-sale/">Luxury homes $3M+</a></div></div>
-      <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/">Lexington</a></div></div>
+      <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/">Lexington</a><a href="/palacio-del-mar-carmel-valley/">Palacio Del Mar</a></div></div>
       <div class="dd"><div class="dd-top"><a href="/carmel-valley-schools/">Homes by School</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd3" aria-label="Show homes by school pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd3"><a href="/carmel-valley-schools/" class="dd-all">Schools map</a><a href="/sage-canyon-elementary-homes-for-sale/">Sage Canyon Elementary area</a><a href="/pacific-sky-elementary-homes-for-sale/">Pacific Sky Elementary area</a><a href="/ocean-air-elementary-homes-for-sale/">Ocean Air Elementary area</a><a href="/ashley-falls-elementary-homes-for-sale/">Ashley Falls Elementary area</a><a href="/sycamore-ridge-elementary-homes-for-sale/">Sycamore Ridge Elementary area</a><a href="/torrey-hills-elementary-homes-for-sale/">Torrey Hills Elementary area</a></div></div>
       <a href="#contact" class="nav-cta">Contact</a>
       <div class="nav-group">
@@ -740,15 +740,6 @@
   </div>
 </header>
 
-<!-- ============ LIVE LISTINGS (inline embed) — first thing on the page ============ -->
-<section class="listings" id="listings" style="padding-top:12px;padding-bottom:16px">
-  <div class="wrap">
-    <div class="rs-embed" style="max-width:1100px;margin:0 auto">
-      <iframe data-src="https://sezsezer.realscout.com/homesearch/map?ptype=SFR&amp;geo_type=zipcode&amp;geo_id=92130&amp;for_sale=1&amp;for_rent=0" title="{{name}} Homes for Sale Listings"></iframe>
-    </div>
-  </div>
-</section>
-
 <!-- ============ BREADCRUMB ============ -->
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <div class="wrap">
@@ -768,8 +759,8 @@
     <h1>{{h1}}</h1>
     <p>{{hero_lead}}</p>
     <div class="hero-ctas">
-      <a href="#glance" class="btn btn-solid">{{glance_cta}}</a>
-      <a href="tel:+18584366585" class="btn btn-outline">Talk to Sez</a>
+      <a href="#listings" class="btn btn-solid">Search homes</a>
+      <a href="#glance" class="btn btn-outline">{{glance_cta}}</a>
     </div>
   </div>
   </div>
@@ -779,6 +770,16 @@
 <section class="facts">
   <div class="wrap facts-grid">
 {{facts_html}}
+  </div>
+</section>
+
+<!-- ============ LIVE LISTINGS (inline embed) — right after the headline and quick facts ============ -->
+<section class="listings" id="listings" style="padding-top:20px;padding-bottom:16px">
+  <div class="wrap">
+    <div class="listings-head"><h2 class="listings-title">For sale now in {{name}}</h2><span class="listings-tag">Live MLS</span></div>
+    <div class="rs-embed" style="max-width:1100px;margin:0 auto">
+      <iframe data-src="https://sezsezer.realscout.com/homesearch/map?ptype=SFR&amp;geo_type=zipcode&amp;geo_id=92130&amp;for_sale=1&amp;for_rent=0" title="{{name}} Homes for Sale Listings"></iframe>
+    </div>
   </div>
 </section>
 

@@ -267,7 +267,7 @@
   .glance-card.tier .tier-note{font-size:12px;color:var(--label);margin:8px 0 0}
   .glance-grid.g4{grid-template-columns:repeat(2,1fr)}
   .hoa-grid.solo{grid-template-columns:1fr}
-  @media(max-width:640px){.glance-grid:has(.tier){grid-template-columns:1fr}.glance-card.tier{padding:14px 14px 12px}}
+  @media(max-width:640px){.glance-grid:has(.tier){grid-template-columns:1fr}.glance-card.tier{padding:14px 14px 12px}.hoa-fee{flex-direction:column;align-items:flex-start;gap:6px}}
   .px-tabs{display:flex;gap:4px;max-width:760px;margin:0 auto 22px;padding:4px;background:var(--mist);border-radius:12px;overflow-x:auto;scrollbar-width:none}
   .px-tabs::-webkit-scrollbar{display:none}
   .px-tabs button{flex:1 0 auto;border:0;background:none;font:inherit;font-size:14px;font-weight:600;color:var(--label);padding:9px 14px;border-radius:9px;cursor:pointer;white-space:nowrap}
@@ -620,7 +620,7 @@
     .school-list li{padding:11px 0}
 
 
-    .cmp-track{gap:10px;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px}
+    .cmp-track{gap:10px;margin:0 -18px;padding:2px 18px 6px;scroll-padding:0 18px}
     .cmp-card{flex-basis:62%}
     .cmp-body{padding:10px 12px 12px}
     .cmp-card h3{font-size:15px}
@@ -766,6 +766,7 @@
     .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
   }
 </style>
+<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=2">
 </head>
 <body>
 
@@ -774,11 +775,11 @@
   <div class="wrap">
     <a href="/" class="brand">
       <span class="b-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5h4v5"/></svg></span>
-      <span class="b-text"><span class="b-name">Carmel Valley Homes</span><span class="b-sub">Single-family &middot; San Diego 92130</span></span>
+      <span class="b-text"><span class="b-name">Carmel Valley Homes</span><span class="b-sub">Sez Sezer &middot; Keller Williams</span></span>
     </a>
     <nav class="primary-nav" id="pnav" aria-label="Main menu">
       <div class="dd"><div class="dd-top"><a href="/">Homes for Sale</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd1" aria-label="Show homes for sale pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd1"><a href="/" class="dd-all">All single-family homes</a><a href="/carmel-country-highlands-homes-for-sale/">Carmel Country Highlands</a><a href="/del-mar-mesa-homes-for-sale/">Del Mar Mesa</a><a href="/north-of-del-mar-heights-road-homes-for-sale/" aria-current="page">North of Del Mar Heights Road</a><a href="/pacific-highlands-ranch-homes-for-sale/">Pacific Highlands Ranch</a><a href="/south-of-del-mar-heights-road-homes-for-sale/">South of Del Mar Heights Road</a><a href="/torrey-highlands-homes-for-sale/">Torrey Highlands</a><a href="/torrey-hills-homes-for-sale/">Torrey Hills</a><a href="/carmel-valley-luxury-homes-for-sale/">Luxury homes $3M+</a></div></div>
-      <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/">Lexington</a></div></div>
+      <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/">Lexington</a><a href="/palacio-del-mar-carmel-valley/">Palacio Del Mar</a></div></div>
       <div class="dd"><div class="dd-top"><a href="/carmel-valley-schools/">Homes by School</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd3" aria-label="Show homes by school pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd3"><a href="/carmel-valley-schools/" class="dd-all">Schools map</a><a href="/sage-canyon-elementary-homes-for-sale/">Sage Canyon Elementary area</a><a href="/pacific-sky-elementary-homes-for-sale/">Pacific Sky Elementary area</a><a href="/ocean-air-elementary-homes-for-sale/">Ocean Air Elementary area</a><a href="/ashley-falls-elementary-homes-for-sale/">Ashley Falls Elementary area</a><a href="/sycamore-ridge-elementary-homes-for-sale/">Sycamore Ridge Elementary area</a><a href="/torrey-hills-elementary-homes-for-sale/">Torrey Hills Elementary area</a></div></div>
       <a href="#contact" class="nav-cta">Contact</a>
       <div class="nav-group">
@@ -851,7 +852,7 @@
     <div id="prices">
       <h2 class="h3">Prices by home size</h2>
       <div class="bcs"><div class="bc"><div class="bc-h"><h3>Under 2,000 sq ft</h3><b>$1.6M&ndash;$2.1M</b></div><div class="bc-bar"><i style="width:33%"></i></div><div class="bc-m">4 sales &middot; about $1,173/sq ft &middot; last sold $2.1M, Jul 2026</div></div><div class="bc"><div class="bc-h"><h3>2,000&ndash;3,000 sq ft</h3><b>$2.04M&ndash;$2.96M</b></div><div class="bc-bar"><i style="width:100%"></i></div><div class="bc-m">12 sales &middot; about $996/sq ft &middot; last sold $2.61M, Sep 2026</div></div><div class="bc"><div class="bc-h"><h3>3,000&ndash;4,000 sq ft</h3><b>$2.21M&ndash;$3.7M</b></div><div class="bc-bar"><i style="width:92%"></i></div><div class="bc-m">11 sales &middot; about $892/sq ft &middot; last sold $2.78M, Oct 2026</div></div><div class="bc"><div class="bc-h"><h3>4,000&ndash;5,000 sq ft</h3><b>$2.87M&ndash;$3.43M</b></div><div class="bc-bar"><i style="width:17%"></i></div><div class="bc-m">2 sales &middot; about $855/sq ft &middot; last sold $2.87M, Oct 2026</div></div></div>
-      <p class="note">29 single-family sales inside North of Del Mar Heights Road, last 12 months, as of November 27, 2026.</p>
+      <p class="note">29 single-family sales inside North of Del Mar Heights Road, last 12 months, as of November 30, 2026.</p>
     </div>
   </div>
 </section>
@@ -878,7 +879,7 @@
   <div class="wrap">
     <div class="sec-head"><h2>North of Del Mar Heights Road Homes: Common Questions</h2></div>
     <div class="faq-list">
-      <details><summary>How much does a house in North of Del Mar Heights Road cost?</summary><p>In the last 12 months, 29 single-family homes in North of Del Mar Heights Road sold at a median of $2,680,665 (about $948 per sq ft), above the Carmel Valley median of $2,625,000. They sold for between $1,595,000 and $3,700,000.</p></details>
+      <details><summary>How much does a house in North of Del Mar Heights Road cost?</summary><p>In the last 12 months, 29 single-family homes in North of Del Mar Heights Road sold at a median of $2,680,665 (about $948 per sq ft), above the Carmel Valley median of $2,608,400. They sold for between $1,595,000 and $3,700,000.</p></details>
       <details><summary>Which neighborhoods are in North of Del Mar Heights Road?</summary><p>North of Del Mar Heights Road has 19 single-family neighborhoods, including Heights, Santa Fe Summit, Alta Mar, Promontory, Torrey Glen, Vista Santa Barbara. Among those with at least three sales in the last 12 months, Alta Mar had the lowest median ($2.2M) and Santa Fe Summit the highest ($3.14M).</p></details>
       <details><summary>How old are the homes in North of Del Mar Heights Road?</summary><p>Homes that sold in the last 5 years were built between 1984 and 2021, with a median year of 1991.</p></details>
       <details><summary>What schools serve North of Del Mar Heights Road?</summary><p>Most homes are served by Solana Beach School District elementary schools. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with the district.</p></details>
@@ -962,7 +963,7 @@
 </footer>
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://carmelvalleyhomesforsale.com/"}, {"@type": "ListItem", "position": 2, "name": "Neighborhoods", "item": "https://carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/"}, {"@type": "ListItem", "position": 3, "name": "North of Del Mar Heights Road", "item": "https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does a house in North of Del Mar Heights Road cost?", "acceptedAnswer": {"@type": "Answer", "text": "In the last 12 months, 29 single-family homes in North of Del Mar Heights Road sold at a median of $2,680,665 (about $948 per sq ft), above the Carmel Valley median of $2,625,000. They sold for between $1,595,000 and $3,700,000."}}, {"@type": "Question", "name": "Which neighborhoods are in North of Del Mar Heights Road?", "acceptedAnswer": {"@type": "Answer", "text": "North of Del Mar Heights Road has 19 single-family neighborhoods, including Heights, Santa Fe Summit, Alta Mar, Promontory, Torrey Glen, Vista Santa Barbara. Among those with at least three sales in the last 12 months, Alta Mar had the lowest median ($2.2M) and Santa Fe Summit the highest ($3.14M)."}}, {"@type": "Question", "name": "How old are the homes in North of Del Mar Heights Road?", "acceptedAnswer": {"@type": "Answer", "text": "Homes that sold in the last 5 years were built between 1984 and 2021, with a median year of 1991."}}, {"@type": "Question", "name": "What schools serve North of Del Mar Heights Road?", "acceptedAnswer": {"@type": "Answer", "text": "Most homes are served by Solana Beach School District elementary schools. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with the district."}}, {"@type": "Question", "name": "How fast do homes sell in North of Del Mar Heights Road?", "acceptedAnswer": {"@type": "Answer", "text": "Over the last 12 months, the median home sold in 9 days on market."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does a house in North of Del Mar Heights Road cost?", "acceptedAnswer": {"@type": "Answer", "text": "In the last 12 months, 29 single-family homes in North of Del Mar Heights Road sold at a median of $2,680,665 (about $948 per sq ft), above the Carmel Valley median of $2,608,400. They sold for between $1,595,000 and $3,700,000."}}, {"@type": "Question", "name": "Which neighborhoods are in North of Del Mar Heights Road?", "acceptedAnswer": {"@type": "Answer", "text": "North of Del Mar Heights Road has 19 single-family neighborhoods, including Heights, Santa Fe Summit, Alta Mar, Promontory, Torrey Glen, Vista Santa Barbara. Among those with at least three sales in the last 12 months, Alta Mar had the lowest median ($2.2M) and Santa Fe Summit the highest ($3.14M)."}}, {"@type": "Question", "name": "How old are the homes in North of Del Mar Heights Road?", "acceptedAnswer": {"@type": "Answer", "text": "Homes that sold in the last 5 years were built between 1984 and 2021, with a median year of 1991."}}, {"@type": "Question", "name": "What schools serve North of Del Mar Heights Road?", "acceptedAnswer": {"@type": "Answer", "text": "Most homes are served by Solana Beach School District elementary schools. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with the district."}}, {"@type": "Question", "name": "How fast do homes sell in North of Del Mar Heights Road?", "acceptedAnswer": {"@type": "Answer", "text": "Over the last 12 months, the median home sold in 9 days on market."}}]}</script>
 
 <nav class="bottom-nav" aria-label="Site menu">
   <a href="#expand-map"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5"/><circle cx="16" cy="16" r="3.2"/><path d="m18.4 18.4 2.6 2.6"/></svg>Homes for sale</a>
@@ -1059,5 +1060,6 @@
   document.addEventListener('click',function(e){if(!e.target.closest('#pnav .dd'))shut(null);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut(null);});})();
 </script>
+<script id="theme-js">(function(){var h=document.querySelector(".masthead");if(!h)return;function f(){h.classList.toggle("scrolled",window.scrollY>8);}f();window.addEventListener("scroll",f,{passive:true});})();</script>
 </body>
 </html>
