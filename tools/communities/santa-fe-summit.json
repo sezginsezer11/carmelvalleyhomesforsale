@@ -780,7 +780,7 @@
     "stories": 2,
     "primary_on_main_floor": false,
     "bedroom_on_main_floor": true,
-    "match_max": 3800
+    "match_max": 100000
    }
   ],
   "larger_label": "Larger and added-onto homes"
