@@ -37,6 +37,8 @@ def communities():
 
 
 def is_live(c, today=None):
+    if c.get("hold"):  # held back by hand: stays a draft whatever its publish_on date
+        return False
     d = c.get("publish_on")
     return not d or datetime.date.fromisoformat(d) <= (today or datetime.date.today())
 

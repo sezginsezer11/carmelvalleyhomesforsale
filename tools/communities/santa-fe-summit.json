@@ -749,7 +749,8 @@
     "sqft_max": 2800,
     "stories": 2,
     "primary_on_main_floor": false,
-    "bedroom_on_main_floor": true
+    "bedroom_on_main_floor": true,
+    "match_max": 2850
    },
    {
     "plan": "Plan 2",
@@ -758,7 +759,8 @@
     "sqft_max": 2881,
     "stories": 2,
     "primary_on_main_floor": true,
-    "bedroom_on_main_floor": true
+    "bedroom_on_main_floor": true,
+    "match_max": 3100
    },
    {
     "plan": "Plan 3",
@@ -767,7 +769,8 @@
     "sqft_max": 3295,
     "stories": 2,
     "primary_on_main_floor": false,
-    "bedroom_on_main_floor": true
+    "bedroom_on_main_floor": true,
+    "match_max": 3400
    },
    {
     "plan": "Plan 4",
@@ -776,8 +779,10 @@
     "sqft_max": 3732,
     "stories": 2,
     "primary_on_main_floor": false,
-    "bedroom_on_main_floor": true
+    "bedroom_on_main_floor": true,
+    "match_max": 3800
    }
-  ]
+  ],
+  "larger_label": "Larger and added-onto homes"
  }
 }

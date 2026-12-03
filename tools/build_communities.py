@@ -246,6 +246,24 @@ def size_groups(c, rows):
     sized = [r for r in rows if r.get("living_area")]
     if not sized:
         return "bands", []
+    plans = (c.get("floor_plans") or {}).get("plans") or []
+    if mode == "auto" and plans and all(p.get("match_max") for p in plans):
+        # the builder's own plans: each sale goes to the first plan whose size range (match_max) holds its recorded size
+        groups, left = [], sorted(sized, key=lambda r: r["_d"], reverse=True)
+        for p in plans:
+            g = [r for r in left if r["living_area"] < p["match_max"]]
+            left = [r for r in left if r["living_area"] >= p["match_max"]]
+            if not g:
+                continue
+            sizes = [r["living_area"] for r in g]
+            rng = f"{min(sizes):,}&ndash;{max(sizes):,}" if max(sizes) > min(sizes) else f"{min(sizes):,}"
+            groups.append((p["plan"], f'Built at about {p["sqft_min"]:,} sq ft &middot; up to {p["beds"]} bed.'
+                           f'<br>Sales recorded at {rng} sq ft', g))
+        if left:
+            sizes = [r["living_area"] for r in left]
+            groups.append((c["floor_plans"].get("larger_label", "Larger homes"),
+                           f"Sales recorded at {min(sizes):,}&ndash;{max(sizes):,} sq ft" if len(set(sizes)) > 1 else f"Sales recorded at {sizes[0]:,} sq ft", left))
+        return "plans", groups
     cl = [g for g in size_clusters(sized) if len(g) >= 2]
     covered = sum(len(g) for g in cl) / len(sized)
     if mode == "auto":
@@ -297,7 +315,7 @@ def render_size_cards(c, rows):
         lis = "".join(
             f'<li><span class="ts-p">{money(r["close_price"])}</span><span class="ts-m">{r["living_area"]:,} sq ft &middot; '
             f'{r.get("beds_total") or "&mdash;"} bd &middot; {MONTHS[r["_d"].month - 1]} {r["_d"].year}</span></li>' for r in recent)
-        rng = f"{k(min(prices))}&ndash;{k(max(prices))}" if max(prices) > min(prices) else k(min(prices))
+        rng = f"{k(min(prices))}&ndash;{k(max(prices))}" if k(max(prices)) != k(min(prices)) else k(min(prices))
         cards.append(f'''      <div class="glance-card tier">
         <div class="gc-head"><h3>{lbl}</h3><div class="gc-count">{sub}</div></div>
         <div class="glance-row"><span class="gr-lbl">Sold for</span><span class="gr-val">{rng}</span></div>
@@ -305,7 +323,8 @@ def render_size_cards(c, rows):
         <ul class="tier-sales" aria-label="Most recent sales, {lbl.replace("&ndash;", "-")}">{lis}</ul>
         <p class="tier-note">{len(recent)} most recent sale{"s" if len(recent) != 1 else ""}, {window}</p>
       </div>''')
-        faq_bits.append(f"{plain(lbl).replace('About ', 'about ')} ({rng.replace('&ndash;', ' to ')})")
+        faq_bits.append(f"{plain(lbl).replace('About ', 'about ')} ({rng.replace('&ndash;', ' to ')})" if mode != "plans" else
+                        f"{plain(lbl)}{' (about ' + format(next(p['sqft_min'] for p in c['floor_plans']['plans'] if p['plan'] == lbl), ',') + ' sq ft)' if lbl.startswith('Plan') else ''}: {plain(rng).replace('–', ' to ')}")
     return mode, "\n".join(cards), len(cards), faq_bits
 
 
@@ -632,9 +651,10 @@ def auto_faq(c, mode, size_bits):
     out = [{"q": f"Does {n} have an HOA?", "a": a},
            {"q": f"Is there Mello-Roos in {n}?", "a": f"<p>{mt} Ask the title company for the exact amount during escrow.</p>"}]
     if size_bits:
-        how = "Homes here come in a few floor-plan sizes" if mode == "tiers" else "Homes here vary a lot in size"
+        how = (f"{n} was built with {len(c['floor_plans']['plans'])} floor plans, and recent sales by plan were" if mode == "plans"
+               else "Homes here come in a few floor-plan sizes" if mode == "tiers" else "Homes here vary a lot in size")
         out.append({"q": f"How big are homes in {n}, and what do they sell for?",
-                    "a": f"<p>{how}: {'; '.join(size_bits)}. These ranges use the most recent sales of each size; see the size cards on this page.</p>"})
+                    "a": f"<p>{how}: {'; '.join(size_bits)}. These ranges use the most recent sales{' of each plan' if mode == 'plans' else ' of each size'}; see the {'plan' if mode == 'plans' else 'size'} cards on this page.</p>"})
     have = {plain(f["q"]).lower() for f in c["faq"]}
     return [f for f in out if plain(f["q"]).lower() not in have]
 
@@ -660,11 +680,14 @@ def build(slug):
             by_size = False
     if by_size:
         glance_h2 = f'What a {c["name"]} Home Costs by Size'
-        glance_lede = (f'{c["name"]} homes come in a few floor-plan sizes. Each card shows the most recent sales of that size, so you can compare like with like.'
+        glance_lede = (f'{c["name"]} was built with {len(c["floor_plans"]["plans"])} floor plans. Each card shows the most recent sales of one plan, so you can compare like with like. '
+                       f'Sales are matched to a plan by the size recorded on the MLS, which can differ a little from the builder&rsquo;s size.'
+                       if mode == "plans" else
+                       f'{c["name"]} homes come in a few floor-plan sizes. Each card shows the most recent sales of that size, so you can compare like with like.'
                        if mode == "tiers" else
                        f'{c["name"]} homes vary a lot, so sales are grouped by size. Each card shows the most recent sales in that size range.')
         glance_after = ""
-        glance_stamp = f'Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of {fmt_date(datetime.date.today())}.'
+        glance_stamp = f'Closed MLS sales: up to 4 most recent per {"plan" if mode == "plans" else "size"} from the last 2 years (5 years when {"a plan" if mode == "plans" else "a size"} has fewer than 2 recent sales). As of {fmt_date(datetime.date.today())}.'
         glance_cta = "Prices by home size"
         size_faq = size_bits
     else:
@@ -718,6 +741,14 @@ def build(slug):
     if draft:  # not public yet: preview copy only, never deployed (_drafts/ is in .assetsignore)
         out = out.replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1)
         dest = draft_dest
+        # a page pulled back to draft (new date or "hold") must not leave a public copy behind
+        live_dir = os.path.dirname(live_dest)
+        if os.path.isdir(live_dir) and c["path"].strip("/"):
+            for fn in ("index.html", "index.md"):
+                if os.path.exists(os.path.join(live_dir, fn)):
+                    os.remove(os.path.join(live_dir, fn))
+            if not os.listdir(live_dir):
+                os.rmdir(live_dir)
     else:
         dest = live_dest
         if os.path.exists(draft_dest):

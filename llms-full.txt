@@ -3028,7 +3028,7 @@ Palacio Del Mar homes come in a few floor-plan sizes. Each card shows the most r
 
 2,738–2,935 sq ft · usually 4 bed
 
-- **Sold for:** $2.3M–$2.3M
+- **Sold for:** $2.3M
 - **Per sq ft:** about $797
 - $2,340,151 — 2,935 sq ft · 5 bd · Oct 2026
 - $2,302,517 — 2,935 sq ft · 6 bd · Dec 2025
@@ -3292,7 +3292,7 @@ Some Palacio Del Mar homes list a Mello-Roos (CFD) assessment. It shows on the p
 
 #### How big are homes in Palacio Del Mar, and what do they sell for?
 
-Homes here come in a few floor-plan sizes: about 1,950 sq ft ($2M to $2.2M); about 2,500 sq ft ($2M to $2.3M); about 2,850 sq ft ($2.3M to $2.3M); about 3,050 sq ft ($2.4M to $2.5M); about 3,300 sq ft ($2.3M); about 3,450 sq ft ($2.2M to $2.3M). These ranges use the most recent sales of each size; see the size cards on this page.
+Homes here come in a few floor-plan sizes: about 1,950 sq ft ($2M to $2.2M); about 2,500 sq ft ($2M to $2.3M); about 2,850 sq ft ($2.3M); about 3,050 sq ft ($2.4M to $2.5M); about 3,300 sq ft ($2.3M); about 3,450 sq ft ($2.2M to $2.3M). These ranges use the most recent sales of each size; see the size cards on this page.
 
 ### Thinking About Palacio Del Mar?
 
@@ -3374,11 +3374,11 @@ School assignments can change. Confirm the address with Solana Beach School Dist
 
 ### What a Santa Fe Summit Home Costs by Size
 
-Santa Fe Summit homes come in a few floor-plan sizes. Each card shows the most recent sales of that size, so you can compare like with like.
+Santa Fe Summit was built with 4 floor plans. Each card shows the most recent sales of one plan, so you can compare like with like. Sales are matched to a plan by the size recorded on the MLS, which can differ a little from the builder’s size.
 
-#### About 2,800 sq ft
+#### Plan 1
 
-2,751–2,802 sq ft · usually 4 bed
+Built at about 2,800 sq ft · up to 4 bed. Sales recorded at 2,605–2,802 sq ft
 
 - **Sold for:** $2.4M
 - **Per sq ft:** about $864
@@ -3386,9 +3386,9 @@ Santa Fe Summit homes come in a few floor-plan sizes. Each card shows the most r
 
 1 most recent sale, last 5 years
 
-#### About 2,950 sq ft
+#### Plan 2
 
-2,927–3,041 sq ft · usually 4 bed
+Built at about 2,881 sq ft · up to 4 bed. Sales recorded at 2,927–3,041 sq ft
 
 - **Sold for:** $2.3M–$2.6M
 - **Per sq ft:** about $826
@@ -3397,9 +3397,9 @@ Santa Fe Summit homes come in a few floor-plan sizes. Each card shows the most r
 
 2 most recent sales, last 2 years
 
-#### About 3,300 sq ft
+#### Plan 3
 
-3,175–3,307 sq ft · usually 5 bed
+Built at about 3,295 sq ft · up to 4 bed. Sales recorded at 3,175–3,307 sq ft
 
 - **Sold for:** $3.1M
 - **Per sq ft:** about $952
@@ -3407,41 +3407,31 @@ Santa Fe Summit homes come in a few floor-plan sizes. Each card shows the most r
 
 1 most recent sale, last 5 years
 
-#### About 3,600 sq ft
+#### Plan 4
 
-3,482–3,620 sq ft · usually 5 bed
+Built at about 3,732 sq ft · up to 5 bed. Sales recorded at 3,482–3,738 sq ft
 
-- **Sold for:** $2.8M–$3.3M
+- **Sold for:** $2.8M–$3.7M
 - **Per sq ft:** about $874
 - $3,125,000 — 3,502 sq ft · 5 bd · Jun 2026
+- $3,675,000 — 3,738 sq ft · 5 bd · Jun 2026
 - $2,820,000 — 3,482 sq ft · 5 bd · Nov 2025
 - $3,100,000 — 3,620 sq ft · 5 bd · Jun 2025
-- $3,253,000 — 3,620 sq ft · 5 bd · Jan 2025
 
 4 most recent sales, last 2 years
 
-#### About 3,750 sq ft
+#### Larger and added-onto homes
 
-3,722–3,738 sq ft · usually 5 bed
+Sales recorded at 3,882–4,215 sq ft
 
-- **Sold for:** $3.7M
-- **Per sq ft:** about $983
-- $3,675,000 — 3,738 sq ft · 5 bd · Jun 2026
-
-1 most recent sale, last 5 years
-
-#### About 4,000 sq ft
-
-3,994–4,106 sq ft · usually 5 bed
-
-- **Sold for:** $3M–$3.2M
-- **Per sq ft:** about $763
-- $3,225,000 — 3,994 sq ft · 5 bd · Apr 2022
-- $2,950,000 — 4,106 sq ft · 5 bd · Mar 2022
+- **Sold for:** $3.2M
+- **Per sq ft:** about $787
+- $3,160,000 — 4,215 sq ft · 6 bd · Nov 2024
+- $3,200,000 — 3,882 sq ft · 5 bd · Feb 2024
 
 2 most recent sales, last 5 years
 
-Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 3, 2026.
+Closed MLS sales: up to 4 most recent per plan from the last 2 years (5 years when a plan has fewer than 2 recent sales). As of Dec 3, 2026.
 
 *Floor Plans*
 
@@ -3674,7 +3664,7 @@ Yes. Homes in Santa Fe Summit are in a Mello-Roos district (CFD), which appears 
 
 #### How big are homes in Santa Fe Summit, and what do they sell for?
 
-Homes here come in a few floor-plan sizes: about 2,800 sq ft ($2.4M); about 2,950 sq ft ($2.3M to $2.6M); about 3,300 sq ft ($3.1M); about 3,600 sq ft ($2.8M to $3.3M); about 3,750 sq ft ($3.7M); about 4,000 sq ft ($3M to $3.2M). These ranges use the most recent sales of each size; see the size cards on this page.
+Santa Fe Summit was built with 4 floor plans, and recent sales by plan were: Plan 1 (about 2,800 sq ft): $2.4M; Plan 2 (about 2,881 sq ft): $2.3M to $2.6M; Plan 3 (about 3,295 sq ft): $3.1M; Plan 4 (about 3,732 sq ft): $2.8M to $3.7M; Larger and added-onto homes: $3.2M. These ranges use the most recent sales of each plan; see the plan cards on this page.
 
 ### Thinking About Santa Fe Summit?
 

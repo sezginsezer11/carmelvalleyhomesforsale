@@ -89,7 +89,7 @@ Palacio Del Mar homes come in a few floor-plan sizes. Each card shows the most r
 
 2,738–2,935 sq ft · usually 4 bed
 
-- **Sold for:** $2.3M–$2.3M
+- **Sold for:** $2.3M
 - **Per sq ft:** about $797
 - $2,340,151 — 2,935 sq ft · 5 bd · Oct 2026
 - $2,302,517 — 2,935 sq ft · 6 bd · Dec 2025
@@ -353,7 +353,7 @@ Some Palacio Del Mar homes list a Mello-Roos (CFD) assessment. It shows on the p
 
 ### How big are homes in Palacio Del Mar, and what do they sell for?
 
-Homes here come in a few floor-plan sizes: about 1,950 sq ft ($2M to $2.2M); about 2,500 sq ft ($2M to $2.3M); about 2,850 sq ft ($2.3M to $2.3M); about 3,050 sq ft ($2.4M to $2.5M); about 3,300 sq ft ($2.3M); about 3,450 sq ft ($2.2M to $2.3M). These ranges use the most recent sales of each size; see the size cards on this page.
+Homes here come in a few floor-plan sizes: about 1,950 sq ft ($2M to $2.2M); about 2,500 sq ft ($2M to $2.3M); about 2,850 sq ft ($2.3M); about 3,050 sq ft ($2.4M to $2.5M); about 3,300 sq ft ($2.3M); about 3,450 sq ft ($2.2M to $2.3M). These ranges use the most recent sales of each size; see the size cards on this page.
 
 ## Thinking About Palacio Del Mar?
 
