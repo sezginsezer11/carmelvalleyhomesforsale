@@ -30,7 +30,7 @@ This search shows all of 92130. Zoom the map to Torrey Highlands, or ask me for 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
 | Villamontes — 124 homes · built 2002–2003 | 2 | $1.76M–$1.95M |
-| Fairbanks Highlands — 93 homes · built 2000–2002 | 1 | $4.2M |
+| Fairbanks Highlands — 93 homes · built 2001–2002 | 1 | $4.2M |
 | Palma Real — 82 homes · built 2002–2003 | 1 | $2.21M |
 | Collins Ranch — 53 homes · built 2002–2003 | — | — |
 | Maricel — built 2012–2013 | — | — |
@@ -45,7 +45,7 @@ This search shows all of 92130. Zoom the map to Torrey Highlands, or ask me for 
 
 2 sales · about $745/sq ft · last sold $1.95M, Sep 2026
 
-4 single-family sales inside Torrey Highlands, last 12 months, as of November 30, 2026.
+4 single-family sales inside Torrey Highlands, last 12 months, as of December 3, 2026.
 
 ## Elementary schools
 
@@ -80,7 +80,7 @@ Torrey Highlands has 7 single-family neighborhoods, including Villamontes, Fairb
 
 ### How old are the homes in Torrey Highlands?
 
-Homes that sold in the last 5 years were built between 2000 and 2013, with a median year of 2002.
+Homes that sold in the last 5 years were built between 2001 and 2013, with a median year of 2002.
 
 ### What schools serve Torrey Highlands?
 

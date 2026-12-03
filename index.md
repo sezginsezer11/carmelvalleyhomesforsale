@@ -96,7 +96,7 @@ Median per sq ft
 
 Median on market
 
-Single-family closed sales, ZIP 92130, as of November 30, 2026.
+Single-family closed sales, ZIP 92130, as of December 3, 2026.
 
 ### Under $2M
 

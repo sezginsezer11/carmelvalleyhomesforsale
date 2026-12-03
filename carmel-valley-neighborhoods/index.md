@@ -14,6 +14,8 @@ Every single-family neighborhood in Carmel Valley, grouped by area. Open an area
 
 ### North of Del Mar Heights Road19
 
+- [Guide to Santa Fe Summit →](https://carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/)
+
 [North of Del Mar Heights Road area guide →](https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
 
 ### South of Del Mar Heights Road25

@@ -65,7 +65,7 @@ From where homes sold in the last 12 months.
 
 4 sales · about $793/sq ft · last sold $4M, Nov 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of November 30, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 3, 2026.
 
 ## Recently sold in the Sycamore Ridge area
 

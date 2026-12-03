@@ -50,6 +50,7 @@ AMENITY_ICONS = {
     "water": '<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>',
     "path": '<path d="M4 20c4-1 4-6 8-7s4-6 8-7"/><circle cx="4" cy="20" r="1.5"/><circle cx="20" cy="6" r="1.5"/>',
 }
+SCHOOLS_NOTE = ('School assignments can change. Verify current boundaries directly with <a href="https://www.dmusd.org/Page/191" target="_blank" rel="noopener">Del Mar Union SD</a> and <a href="https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/" target="_blank" rel="noopener">San Dieguito Union HSD</a> before relying on them for a purchase decision.')
 ANALYSIS_TAB = ('      <button type="button" role="tab" id="tab-analysis" aria-controls="analysis" aria-selected="false" tabindex="-1">'
                 '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/>'
                 '<path d="M14 3v6h6M8 13h8M8 17h5"/></svg>Analysis</button>')
@@ -382,7 +383,18 @@ def render_jsonld(c):
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": plain(f["q"]), "acceptedAnswer": {"@type": "Answer", "text": faq_answer_text(f["a"])}}
         for f in c["faq"]]}
-    blocks = [json.dumps(x, ensure_ascii=False, indent=2) for x in (crumbs, agent, faq)]
+    area_name = plain(c["hero"]["eyebrow"].split("&middot;")[0]) or "Carmel Valley"
+    place = {"@context": "https://schema.org", "@type": "Place", "name": f'{c["name"]}, Carmel Valley',
+             "url": url, "geo": {"@type": "GeoCoordinates", "latitude": c["geo"]["lat"], "longitude": c["geo"]["lng"]},
+             "address": {"@type": "PostalAddress", "addressLocality": "San Diego", "addressRegion": "CA",
+                         "postalCode": "92130", "addressCountry": "US"},
+             "containedInPlace": {"@type": "Place", "name": f"{area_name}, Carmel Valley, San Diego, CA"}}
+    page = {"@context": "https://schema.org", "@type": "WebPage", "name": plain(c["seo"]["title"]), "url": url,
+            "description": plain(c["seo"]["description"]), "inLanguage": "en-US",
+            "isPartOf": {"@type": "WebSite", "name": "Carmel Valley Homes for Sale", "url": SITE + "/"},
+            "about": {"@type": "Place", "name": f'{c["name"]}, Carmel Valley'},
+            "dateModified": datetime.date.today().isoformat()}
+    blocks = [json.dumps(x, ensure_ascii=False, indent=2) for x in (page, crumbs, place, agent, faq)]
     return "\n".join(f'<script type="application/ld+json">\n{b}\n</script>' for b in blocks)
 
 
@@ -653,6 +665,7 @@ def build(slug):
         "loc_intro": c["location_intro"], "lat": c["geo"]["lat"], "lng": c["geo"]["lng"],
         "boundary_json": json.dumps(c["boundary"]),
         "schools_html": render_schools(c), "nearby_html": render_nearby(c),
+        "schools_note": c.get("schools_note", SCHOOLS_NOTE),
         "glance_h2": glance_h2, "glance_lede": glance_lede, "glance_stamp": glance_stamp, "glance_cta": glance_cta,
         "glance_cards_html": glance_cards_html, "glance_n": glance_n, "glance_after_html": glance_after,
         "life_html": render_life(c), "hoa_html": render_hoa(c, near),

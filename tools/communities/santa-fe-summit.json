@@ -1,0 +1,736 @@
+{
+ "slug": "santa-fe-summit",
+ "name": "Santa Fe Summit",
+ "path": "/santa-fe-summit-carmel-valley/",
+ "type": "sfr",
+ "parent_name": "Neighborhoods",
+ "parent_url": "/carmel-valley-neighborhoods/",
+ "api_community": "Santa Fe Summit",
+ "seo": {
+  "title": "Santa Fe Summit Carmel Valley Homes for Sale | Sez Sezer",
+  "description": "Santa Fe Summit homes for sale in Carmel Valley, San Diego: listings, Quick Facts, schools and recent sales from Sez Sezer, Keller Williams Realty.",
+  "jsonld_description": "Santa Fe Summit single-family homes for sale north of Del Mar Heights Road in Carmel Valley, San Diego 92130. 12-month median sale $3.14M."
+ },
+ "geo": {
+  "lat": 32.963989,
+  "lng": -117.217003
+ },
+ "boundary": [
+  [
+   [
+    [
+     32.965989,
+     -117.217537
+    ],
+    [
+     32.966002,
+     -117.215775
+    ],
+    [
+     32.965908,
+     -117.215918
+    ],
+    [
+     32.96533,
+     -117.216237
+    ],
+    [
+     32.964806,
+     -117.216362
+    ],
+    [
+     32.964141,
+     -117.216257
+    ],
+    [
+     32.96343,
+     -117.216114
+    ],
+    [
+     32.962931,
+     -117.215717
+    ],
+    [
+     32.96293,
+     -117.216294
+    ],
+    [
+     32.962835,
+     -117.216337
+    ],
+    [
+     32.962326,
+     -117.216289
+    ],
+    [
+     32.9619,
+     -117.216237
+    ],
+    [
+     32.960955,
+     -117.215919
+    ],
+    [
+     32.960388,
+     -117.216033
+    ],
+    [
+     32.960172,
+     -117.215503
+    ],
+    [
+     32.959959,
+     -117.215529
+    ],
+    [
+     32.959763,
+     -117.215512
+    ],
+    [
+     32.95957,
+     -117.215327
+    ],
+    [
+     32.959436,
+     -117.214754
+    ],
+    [
+     32.959659,
+     -117.214046
+    ],
+    [
+     32.961446,
+     -117.214016
+    ],
+    [
+     32.962243,
+     -117.214555
+    ],
+    [
+     32.962504,
+     -117.214125
+    ],
+    [
+     32.962513,
+     -117.213795
+    ],
+    [
+     32.962556,
+     -117.213357
+    ],
+    [
+     32.963031,
+     -117.213376
+    ],
+    [
+     32.963191,
+     -117.213611
+    ],
+    [
+     32.963413,
+     -117.213695
+    ],
+    [
+     32.963573,
+     -117.213982
+    ],
+    [
+     32.964157,
+     -117.214235
+    ],
+    [
+     32.964801,
+     -117.214107
+    ],
+    [
+     32.965195,
+     -117.214107
+    ],
+    [
+     32.965195,
+     -117.214272
+    ],
+    [
+     32.965337,
+     -117.214368
+    ],
+    [
+     32.965506,
+     -117.214362
+    ],
+    [
+     32.965548,
+     -117.214006
+    ],
+    [
+     32.965642,
+     -117.213705
+    ],
+    [
+     32.965412,
+     -117.212975
+    ],
+    [
+     32.965088,
+     -117.212581
+    ],
+    [
+     32.964812,
+     -117.21217
+    ],
+    [
+     32.96482,
+     -117.21194
+    ],
+    [
+     32.964905,
+     -117.211802
+    ],
+    [
+     32.964839,
+     -117.211478
+    ],
+    [
+     32.964853,
+     -117.211009
+    ],
+    [
+     32.964857,
+     -117.210756
+    ],
+    [
+     32.964725,
+     -117.210513
+    ],
+    [
+     32.964525,
+     -117.210244
+    ],
+    [
+     32.964237,
+     -117.209997
+    ],
+    [
+     32.963922,
+     -117.209707
+    ],
+    [
+     32.963606,
+     -117.209338
+    ],
+    [
+     32.963407,
+     -117.209138
+    ],
+    [
+     32.963427,
+     -117.208433
+    ],
+    [
+     32.963528,
+     -117.208377
+    ],
+    [
+     32.963913,
+     -117.208105
+    ],
+    [
+     32.963957,
+     -117.207953
+    ],
+    [
+     32.964293,
+     -117.207727
+    ],
+    [
+     32.96433,
+     -117.20764
+    ],
+    [
+     32.964979,
+     -117.207218
+    ],
+    [
+     32.965923,
+     -117.207709
+    ],
+    [
+     32.965939,
+     -117.207928
+    ],
+    [
+     32.965635,
+     -117.208292
+    ],
+    [
+     32.96557,
+     -117.208996
+    ],
+    [
+     32.965073,
+     -117.209009
+    ],
+    [
+     32.964664,
+     -117.209734
+    ],
+    [
+     32.965547,
+     -117.210424
+    ],
+    [
+     32.966307,
+     -117.211575
+    ],
+    [
+     32.966273,
+     -117.212332
+    ],
+    [
+     32.966025,
+     -117.212456
+    ],
+    [
+     32.965952,
+     -117.212702
+    ],
+    [
+     32.966029,
+     -117.212753
+    ],
+    [
+     32.96702,
+     -117.215349
+    ],
+    [
+     32.966466,
+     -117.217926
+    ],
+    [
+     32.966669,
+     -117.218111
+    ],
+    [
+     32.966695,
+     -117.218508
+    ],
+    [
+     32.966782,
+     -117.218652
+    ],
+    [
+     32.966575,
+     -117.218908
+    ],
+    [
+     32.965648,
+     -117.218779
+    ],
+    [
+     32.965474,
+     -117.218935
+    ],
+    [
+     32.965229,
+     -117.218992
+    ],
+    [
+     32.964889,
+     -117.219024
+    ],
+    [
+     32.964582,
+     -117.218934
+    ],
+    [
+     32.964305,
+     -117.219018
+    ],
+    [
+     32.96395,
+     -117.219385
+    ],
+    [
+     32.963666,
+     -117.219455
+    ],
+    [
+     32.963273,
+     -117.218721
+    ],
+    [
+     32.963285,
+     -117.218246
+    ],
+    [
+     32.963343,
+     -117.218233
+    ],
+    [
+     32.963829,
+     -117.218313
+    ],
+    [
+     32.964527,
+     -117.218429
+    ],
+    [
+     32.96505,
+     -117.218436
+    ],
+    [
+     32.965427,
+     -117.218328
+    ],
+    [
+     32.96568,
+     -117.218289
+    ],
+    [
+     32.96581,
+     -117.218312
+    ],
+    [
+     32.965934,
+     -117.218162
+    ],
+    [
+     32.965989,
+     -117.217537
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     32.961216,
+     -117.238792
+    ],
+    [
+     32.961219,
+     -117.238231
+    ],
+    [
+     32.961195,
+     -117.237684
+    ],
+    [
+     32.961129,
+     -117.237301
+    ],
+    [
+     32.961351,
+     -117.237062
+    ],
+    [
+     32.961878,
+     -117.236627
+    ],
+    [
+     32.962066,
+     -117.236573
+    ],
+    [
+     32.962505,
+     -117.237058
+    ],
+    [
+     32.96302,
+     -117.236526
+    ],
+    [
+     32.96317,
+     -117.236513
+    ],
+    [
+     32.963336,
+     -117.236965
+    ],
+    [
+     32.961754,
+     -117.238783
+    ],
+    [
+     32.961216,
+     -117.238792
+    ]
+   ]
+  ]
+ ],
+ "hero": {
+  "eyebrow": "North of Del Mar Heights Road &middot; Single-family",
+  "h1": "Santa Fe Summit Homes for Sale in Carmel Valley",
+  "lead": "A single-family neighborhood in two parts on the north side of Carmel Valley, zoned for Solana Highlands Elementary, Carmel Valley Middle and Torrey Pines High. Homes on the market now, what they have actually sold for, and the details to check before an offer.",
+  "img": "",
+  "alt": ""
+ },
+ "facts": [
+  {
+   "icon": "price",
+   "value": "$2.58M&ndash;$3.68M",
+   "label": "Sold, last 12 mo"
+  },
+  {
+   "icon": "price",
+   "value": "$3.14M",
+   "label": "Median, last 12 mo"
+  },
+  {
+   "icon": "sqft",
+   "value": "2,605&ndash;4,215",
+   "label": "Sq ft, homes sold"
+  },
+  {
+   "icon": "units",
+   "value": "Confirm",
+   "label": "Number of homes"
+  },
+  {
+   "icon": "built",
+   "value": "Confirm",
+   "label": "Builder"
+  },
+  {
+   "icon": "units",
+   "value": "Confirm",
+   "label": "Gated"
+  },
+  {
+   "icon": "time",
+   "value": "4 days",
+   "label": "Days on market, 12 mo"
+  },
+  {
+   "icon": "hoa",
+   "value": "$80&ndash;$147/mo",
+   "label": "HOA, owners reported"
+  },
+  {
+   "icon": "mello",
+   "value": "$1,008&ndash;$1,478/yr",
+   "label": "Mello-Roos, owners reported"
+  }
+ ],
+ "location_intro": "Santa Fe Summit is in the <a href=\"/north-of-del-mar-heights-road-homes-for-sale/\">North of Del Mar Heights Road</a> part of Carmel Valley. Sez&rsquo;s neighborhood map draws it as two separate pieces under one name: a larger section and a small pocket to the west. Promontory, Heights and Vista Santa Barbara border it.",
+ "schools": [
+  {
+   "level": "Elementary",
+   "name": "Solana Highlands Elementary",
+   "district": "Solana Beach School District"
+  },
+  {
+   "level": "Middle School",
+   "name": "Carmel Valley Middle School",
+   "district": "San Dieguito Union High School District"
+  },
+  {
+   "level": "High School",
+   "name": "Torrey Pines High School",
+   "district": "San Dieguito Union High School District (Canyon Crest Academy and San Dieguito Academy by lottery)"
+  }
+ ],
+ "nearby": [
+  [
+   "Promontory",
+   "next door"
+  ],
+  [
+   "Heights",
+   "next door"
+  ],
+  [
+   "Vista Santa Barbara",
+   "next door"
+  ],
+  [
+   "Del Mar Summit",
+   "next door"
+  ],
+  [
+   "Windmill Estates",
+   "next door"
+  ],
+  [
+   "Sundowner Estates",
+   "0.1 mi"
+  ]
+ ],
+ "glance": {
+  "mode": "auto",
+  "h2": "What a Santa Fe Summit Home Costs by Bedrooms",
+  "lede": "Closed single-family sales in Santa Fe Summit in the last 12 months, by bedroom count: what each size sold for and the most recent sale.",
+  "cards": [
+   {
+    "beds": 4,
+    "count": "",
+    "size": "",
+    "latest": "",
+    "range": ""
+   },
+   {
+    "beds": 5,
+    "count": "",
+    "size": "",
+    "latest": "",
+    "range": ""
+   }
+  ],
+  "ratio": "5-bedroom homes made up 3 of the 4 sales."
+ },
+ "life": {
+  "lead": "Santa Fe Summit is a neighborhood of detached homes north of Del Mar Heights Road. The houses that have sold on the MLS range from 2,605 to 4,215 sq ft with four to six bedrooms, lots are on the larger side for Carmel Valley, and only a few homes change hands in a typical year.",
+  "reasons": [
+   [
+    "Room to spread out.",
+    "Half the homes sold in the last five years measured 3,620 sq ft or more, and five bedrooms is the most common layout."
+   ],
+   [
+    "Larger lots.",
+    "The median lot is about 9,240 sq ft, against roughly 6,980 sq ft for Carmel Valley houses overall."
+   ],
+   [
+    "One school path.",
+    "The whole neighborhood feeds Solana Highlands Elementary, Carmel Valley Middle School and Torrey Pines High School."
+   ],
+   [
+    "Modest dues.",
+    "Owners report HOA dues of $80&ndash;$147 a month."
+   ]
+  ]
+ },
+ "similar": {
+  "auto": false,
+  "h2": "Neighborhoods Near Santa Fe Summit",
+  "intro": "Other single-family pockets north of Del Mar Heights Road worth a look alongside Santa Fe Summit.",
+  "cards": [
+   {
+    "href": "/north-of-del-mar-heights-road-homes-for-sale/",
+    "img": "",
+    "alt": "",
+    "name": "Senterra",
+    "meta": "12-mo median $2.4M",
+    "desc": "North of Del Mar Heights Road. Homes about 2,302&ndash;3,782 sq ft.",
+    "cta": "North of Del Mar Heights Road guide"
+   },
+   {
+    "href": "/north-of-del-mar-heights-road-homes-for-sale/",
+    "img": "",
+    "alt": "",
+    "name": "Stratford",
+    "meta": "12-mo median $2.5M",
+    "desc": "North of Del Mar Heights Road. Homes about 2,658&ndash;3,362 sq ft.",
+    "cta": "North of Del Mar Heights Road guide"
+   },
+   {
+    "href": "/north-of-del-mar-heights-road-homes-for-sale/",
+    "img": "",
+    "alt": "",
+    "name": "Alta Mar",
+    "meta": "12-mo median $2.2M",
+    "desc": "North of Del Mar Heights Road. Homes about 1,620&ndash;2,554 sq ft.",
+    "cta": "North of Del Mar Heights Road guide"
+   },
+   {
+    "href": "/north-of-del-mar-heights-road-homes-for-sale/",
+    "img": "",
+    "alt": "",
+    "name": "Promontory",
+    "meta": "12-mo median $3.3M",
+    "desc": "Next door to Santa Fe Summit. Homes about 3,124&ndash;4,060 sq ft.",
+    "cta": "North of Del Mar Heights Road guide"
+   },
+   {
+    "href": "/north-of-del-mar-heights-road-homes-for-sale/",
+    "img": "",
+    "alt": "",
+    "name": "Heights",
+    "meta": "12-mo median $2.7M",
+    "desc": "Next door to Santa Fe Summit. Homes about 2,128&ndash;3,900 sq ft.",
+    "cta": "North of Del Mar Heights Road guide"
+   },
+   {
+    "href": "/north-of-del-mar-heights-road-homes-for-sale/",
+    "img": "",
+    "alt": "",
+    "name": "Vista Santa Barbara",
+    "meta": "12-mo median $3.2M",
+    "desc": "Next door to Santa Fe Summit. Homes about 3,736&ndash;3,922 sq ft.",
+    "cta": "North of Del Mar Heights Road guide"
+   }
+  ]
+ },
+ "fit": {
+  "good": [
+   [
+    "Buyers who need bedrooms",
+    "Most homes have four to six bedrooms and well over 3,000 sq ft."
+   ],
+   [
+    "Families planning around schools",
+    "One assigned path from elementary through high school, with lottery options for Canyon Crest and San Dieguito Academy."
+   ],
+   [
+    "Buyers watching carrying costs",
+    "Reported HOA dues are about $80&ndash;$147 a month, and Mello-Roos runs roughly $1,000&ndash;$1,500 a year."
+   ]
+  ],
+  "weigh": [
+   [
+    "Few homes for sale",
+    "Only a handful sell each year, so the right floor plan can take a while to come up."
+   ],
+   [
+    "Established houses",
+    "These are not new builds. Look closely at roofs, windows, plumbing and HVAC, and price in updates where a home hasn&rsquo;t been remodeled."
+   ],
+   [
+    "Quick decisions",
+    "Half of the last year&rsquo;s sales went under contract within about 4 days. Have a pre-approval in hand before you tour."
+   ]
+  ]
+ },
+ "faq_h2": "Santa Fe Summit Homes for Sale: Common Questions",
+ "faq": [
+  {
+   "q": "What do Santa Fe Summit homes sell for?",
+   "a": "<p>Four single-family homes closed in Santa Fe Summit in the last 12 months, from $2.58M to $3.68M, with a median of $3.14M. The size cards and recent-sales list on this page break that down by home size.</p>"
+  },
+  {
+   "q": "How many homes are in Santa Fe Summit, and who built them?",
+   "a": "<p>The home count and the original builder haven&rsquo;t been confirmed yet, so this page doesn&rsquo;t guess. Ask me about a specific street and I&rsquo;ll pull the county records.</p>"
+  },
+  {
+   "q": "Is Santa Fe Summit gated?",
+   "a": "<p>That isn&rsquo;t confirmed yet. Ask me before you tour and I&rsquo;ll check for the homes you&rsquo;re considering.</p>"
+  },
+  {
+   "q": "Which schools serve Santa Fe Summit?",
+   "a": "<p>Solana Highlands Elementary (Solana Beach School District), then Carmel Valley Middle School and Torrey Pines High School (San Dieguito Union High School District). Canyon Crest Academy and San Dieguito Academy are open by lottery. Boundaries can change, so confirm the address with each district.</p>"
+  },
+  {
+   "q": "How quickly do Santa Fe Summit homes sell?",
+   "a": "<p>Over the last 12 months the typical home was on the market about 4 days before going under contract. Expect well-priced homes to move in the first week.</p>"
+  },
+  {
+   "q": "What is my Santa Fe Summit home worth?",
+   "a": "<p>With only a few sales a year, each one shifts the numbers. I can price your home against the latest Santa Fe Summit sales, the size of your floor plan and the homes you&rsquo;d be competing with today.</p>"
+  },
+  {
+   "q": "Where is Santa Fe Summit in Carmel Valley?",
+   "a": "<p>North of Del Mar Heights Road, beside Promontory, Heights and Vista Santa Barbara. It is drawn as two separate pieces; the map on this page shows both.</p>"
+  }
+ ],
+ "contact_lead": "Looking at Santa Fe Summit, or thinking of selling there? I follow every sale in the neighborhood and can show you the comps behind any price.",
+ "hoa": {
+  "status": "yes",
+  "fee_low": 80,
+  "fee_high": 147,
+  "mello": "yes",
+  "source": "amounts reported by 13 homes (HOA) and 11 homes (Mello-Roos), December 2026",
+  "intro": "What owners report paying, monthly for the HOA and yearly for Mello-Roos.",
+  "note": "Thirteen homes here reported monthly dues between $80 and $147 (median $115) as of December 2026. What the dues pay for hasn&rsquo;t been confirmed yet; the seller&rsquo;s HOA documents spell it out.",
+  "mello_note": "Eleven homes reported a special tax of $1,008&ndash;$1,478 a year (median $1,244). It sits on the property tax bill as its own line and isn&rsquo;t the same for every house."
+ },
+ "llm": "Santa Fe Summit: single-family neighborhood north of Del Mar Heights Road in Carmel Valley, Solana Highlands Elementary area - listings, prices by home size, HOA and Mello-Roos, schools, map, FAQs.",
+ "schools_note": "School assignments can change. Confirm the address with Solana Beach School District and <a href=\"https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/\" target=\"_blank\" rel=\"noopener\">San Dieguito Union HSD</a> before relying on it for a purchase decision."
+}

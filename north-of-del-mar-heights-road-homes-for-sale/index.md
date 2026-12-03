@@ -30,7 +30,7 @@ This search shows all of 92130. Zoom the map to North of Del Mar Heights Road, o
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
 | Heights — 566 homes · built 1984–1989 | 11 | $2.5M–$3.44M |
-| Santa Fe Summit — 187 homes · built 1991–1995 | 4 | $2.58M–$3.68M |
+| [Santa Fe Summit](https://carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/) — 187 homes · built 1991–1995 | 4 | $2.58M–$3.68M |
 | Alta Mar — 216 homes · built 1986–1989 | 4 | $2.02M–$2.61M |
 | Promontory — 190 homes · built 1995–2002 | 2 | $3.2M–$3.43M |
 | Torrey Glen — 151 homes · built 1986–1987 | 2 | $1.7M–$2.04M |
@@ -75,7 +75,7 @@ This search shows all of 92130. Zoom the map to North of Del Mar Heights Road, o
 
 2 sales · about $855/sq ft · last sold $2.87M, Oct 2026
 
-29 single-family sales inside North of Del Mar Heights Road, last 12 months, as of November 30, 2026.
+29 single-family sales inside North of Del Mar Heights Road, last 12 months, as of December 3, 2026.
 
 ## Elementary schools
 
