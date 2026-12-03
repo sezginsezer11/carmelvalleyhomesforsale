@@ -739,8 +739,8 @@
  "schools_note": "School assignments can change. Confirm the address with Solana Beach School District and <a href=\"https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/\" target=\"_blank\" rel=\"noopener\">San Dieguito Union HSD</a> before relying on it for a purchase decision.",
  "floor_plans": {
   "h2": "Santa Fe Summit Floor Plans",
-  "intro": "Santa Fe Summit was built with four two-story plans, from about 2,800 to 3,732 sq ft. Every plan has a bedroom on the main floor, and Plan 2 puts the primary bedroom there. Sizes below are the original builder plans; some homes have since been added onto or remodeled, which is why homes sold on the MLS range from 2,605 to 4,215 sq ft.",
-  "note": "Bedroom counts are the most each plan allows: some count a den or bonus room the builder offered as an extra bedroom. Bathroom counts aren&rsquo;t listed because they haven&rsquo;t been confirmed. Check the listing for the home you&rsquo;re considering.",
+  "intro": "Santa Fe Summit was built with four two-story plans, from about 2,800 to 3,732 sq ft. Every plan has a bedroom on the main floor, and Plan 2 puts the primary bedroom there. Sizes below are estimated from the original floor plans, not measured from the homes; some homes have since been added onto or remodeled, which is why homes sold on the MLS range from 2,605 to 4,215 sq ft.",
+  "note": "<strong>Estimates only.</strong> Sizes and bedroom counts are estimated from the original floor plans. Bedroom counts are the most each plan allows: some count a den or bonus room the builder offered as an extra bedroom. Bathroom counts aren&rsquo;t listed because they haven&rsquo;t been confirmed. Check the listing for the home you&rsquo;re considering.",
   "plans": [
    {
     "plan": "Plan 1",

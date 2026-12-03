@@ -109,16 +109,16 @@ Closed MLS sales: up to 4 most recent per plan from the last 2 years (5 years wh
 
 ## Santa Fe Summit Floor Plans
 
-Santa Fe Summit was built with four two-story plans, from about 2,800 to 3,732 sq ft. Every plan has a bedroom on the main floor, and Plan 2 puts the primary bedroom there. Sizes below are the original builder plans; some homes have since been added onto or remodeled, which is why homes sold on the MLS range from 2,605 to 4,215 sq ft.
+Santa Fe Summit was built with four two-story plans, from about 2,800 to 3,732 sq ft. Every plan has a bedroom on the main floor, and Plan 2 puts the primary bedroom there. Sizes below are estimated from the original floor plans, not measured from the homes; some homes have since been added onto or remodeled, which is why homes sold on the MLS range from 2,605 to 4,215 sq ft.
 
-| Plan | Original size | Bedrooms | Stories | On the main floor |
+| Plan | Est. size | Bedrooms | Stories | On the main floor |
 |---|---|---|---|---|
 | **Plan 1** | About 2,800 sq ft | Up to 4 | 2 | A bedroom |
 | **Plan 2** | About 2,881 sq ft | Up to 4 | 2 | Primary bedroom |
 | **Plan 3** | About 3,295 sq ft | Up to 4 | 2 | A bedroom |
 | **Plan 4** | About 3,732 sq ft | Up to 5 | 2 | A bedroom |
 
-Bedroom counts are the most each plan allows: some count a den or bonus room the builder offered as an extra bedroom. Bathroom counts aren’t listed because they haven’t been confirmed. Check the listing for the home you’re considering.
+**Estimates only.** Sizes and bedroom counts are estimated from the original floor plans. Bedroom counts are the most each plan allows: some count a den or bonus room the builder offered as an extra bedroom. Bathroom counts aren’t listed because they haven’t been confirmed. Check the listing for the home you’re considering.
 
 ## Life at Santa Fe Summit
 

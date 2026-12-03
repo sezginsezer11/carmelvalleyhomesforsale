@@ -387,7 +387,7 @@ def render_floor_plans(c):
             f'    <div class="sec-head">\n      <div class="eyebrow">Floor Plans</div>\n      <h2>{fp["h2"]}</h2>\n    </div>\n'
             f'    <p class="glance-lede">{fp["intro"]}</p>\n'
             f'    <div class="sold-table-wrap" style="overflow-x:auto">\n      <table class="sold-table">\n'
-            f'        <thead><tr><th scope="col">Plan</th><th scope="col">Original size</th><th scope="col">Bedrooms</th>'
+            f'        <thead><tr><th scope="col">Plan</th><th scope="col">Est. size</th><th scope="col">Bedrooms</th>'
             f'<th scope="col">Stories</th><th scope="col">On the main floor</th></tr></thead>\n        <tbody>\n{rows}\n        </tbody>\n      </table>\n    </div>\n'
             f'    <p class="data-stamp">{fp["note"]}</p>\n  </div>\n</section>\n')
 
