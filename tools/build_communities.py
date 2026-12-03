@@ -348,6 +348,31 @@ def render_analysis_panel(c):
     </div>'''
 
 
+def render_floor_plans(c):
+    """Original builder plans, when the page has them (from content-brain's floor_plans). Words and a
+    table only: plan drawings are copyrighted and never reproduced."""
+    fp = c.get("floor_plans")
+    if not fp or not fp.get("plans"):
+        return ""
+    def main_floor(p):
+        if p.get("primary_on_main_floor"):
+            return "Primary bedroom"
+        return "A bedroom" if p.get("bedroom_on_main_floor") else "&mdash;"
+    def size(p):
+        lo, hi = p["sqft_min"], p.get("sqft_max") or p["sqft_min"]
+        return f"About {lo:,}" + (f"&ndash;{hi:,}" if hi != lo else "") + " sq ft"
+    rows = "\n".join(
+        f'        <tr><td><strong>{p["plan"]}</strong></td><td>{size(p)}</td><td>Up to {p["beds"]}</td>'
+        f'<td>{p["stories"]}</td><td>{main_floor(p)}</td></tr>' for p in fp["plans"])
+    return (f'<!-- ============ FLOOR PLANS ============ -->\n<section class="floor-plans" id="floor-plans">\n  <div class="wrap">\n'
+            f'    <div class="sec-head">\n      <div class="eyebrow">Floor Plans</div>\n      <h2>{fp["h2"]}</h2>\n    </div>\n'
+            f'    <p class="glance-lede">{fp["intro"]}</p>\n'
+            f'    <div class="sold-table-wrap" style="overflow-x:auto">\n      <table class="sold-table">\n'
+            f'        <thead><tr><th scope="col">Plan</th><th scope="col">Original size</th><th scope="col">Bedrooms</th>'
+            f'<th scope="col">Stories</th><th scope="col">On the main floor</th></tr></thead>\n        <tbody>\n{rows}\n        </tbody>\n      </table>\n    </div>\n'
+            f'    <p class="data-stamp">{fp["note"]}</p>\n  </div>\n</section>\n')
+
+
 def render_fit(items):
     return "\n".join(f'          <li><h4>{h}</h4><p>{p}</p></li>' for h, p in items)
 
@@ -668,6 +693,7 @@ def build(slug):
         "schools_note": c.get("schools_note", SCHOOLS_NOTE),
         "glance_h2": glance_h2, "glance_lede": glance_lede, "glance_stamp": glance_stamp, "glance_cta": glance_cta,
         "glance_cards_html": glance_cards_html, "glance_n": glance_n, "glance_after_html": glance_after,
+        "floor_plans_html": render_floor_plans(c),
         "life_html": render_life(c), "hoa_html": render_hoa(c, near),
         "similar_h2": c["similar"]["h2"], "similar_intro": c["similar"]["intro"], "similar_aria": c["similar"]["h2"],
         "similar_cards_html": render_similar(c),

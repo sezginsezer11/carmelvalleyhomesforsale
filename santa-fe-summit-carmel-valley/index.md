@@ -126,6 +126,21 @@ Santa Fe Summit homes come in a few floor-plan sizes. Each card shows the most r
 
 Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 3, 2026.
 
+*Floor Plans*
+
+## Santa Fe Summit Floor Plans
+
+Santa Fe Summit was built with four two-story plans, from about 2,800 to 3,732 sq ft. Every plan has a bedroom on the main floor, and Plan 2 puts the primary bedroom there. Sizes below are the original builder plans; some homes have since been added onto or remodeled, which is why homes sold on the MLS range from 2,605 to 4,215 sq ft.
+
+| Plan | Original size | Bedrooms | Stories | On the main floor |
+|---|---|---|---|---|
+| **Plan 1** | About 2,800 sq ft | Up to 4 | 2 | A bedroom |
+| **Plan 2** | About 2,881 sq ft | Up to 4 | 2 | Primary bedroom |
+| **Plan 3** | About 3,295 sq ft | Up to 4 | 2 | A bedroom |
+| **Plan 4** | About 3,732 sq ft | Up to 5 | 2 | A bedroom |
+
+Bedroom counts are the most each plan allows: some count a den or bonus room the builder offered as an extra bedroom. Bathroom counts aren’t listed because they haven’t been confirmed. Check the listing for the home you’re considering.
+
 ## Life at Santa Fe Summit
 
 Santa Fe Summit is a neighborhood of detached homes north of Del Mar Heights Road. The houses that have sold on the MLS range from 2,605 to 4,215 sq ft with four to six bedrooms, lots are on the larger side for Carmel Valley, and only a few homes change hands in a typical year.
@@ -303,6 +318,10 @@ Who it suits best, and the honest tradeoffs to weigh before you buy.
 ### What do Santa Fe Summit homes sell for?
 
 Four single-family homes closed in Santa Fe Summit in the last 12 months, from $2.58M to $3.68M, with a median of $3.14M. The size cards and recent-sales list on this page break that down by home size.
+
+### What floor plans are in Santa Fe Summit?
+
+Four original two-story plans of about 2,800, 2,881, 3,295 and 3,732 sq ft, with up to four or five bedrooms. All four have a bedroom on the main floor, and Plan 2 has the primary bedroom downstairs. Some homes have been expanded or remodeled since, so check the size of the home you’re looking at.
 
 ### How many homes are in Santa Fe Summit, and who built them?
 

@@ -57,7 +57,7 @@ Every page listed below has a clean Markdown version at the same path (index.md)
 - [Carmel Valley Luxury Homes for Sale - FAQs](https://carmelvalleyhomesforsale.com/carmel-valley-luxury-homes-for-sale/index.md): 6 questions and answers (the FAQ section near the end of https://carmelvalleyhomesforsale.com/carmel-valley-luxury-homes-for-sale/).
 - [Lexington Homes for Sale - FAQs](https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/index.md): 8 questions and answers (the FAQ section near the end of https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/).
 - [Palacio Del Mar Carmel Valley: Prices & HOA - FAQs](https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/index.md): 8 questions and answers (the FAQ section near the end of https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/).
-- [Santa Fe Summit Carmel Valley Homes for Sale - FAQs](https://carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/index.md): 10 questions and answers (the FAQ section near the end of https://carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/).
+- [Santa Fe Summit Carmel Valley Homes for Sale - FAQs](https://carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/index.md): 11 questions and answers (the FAQ section near the end of https://carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/).
 
 ## Contact
 
