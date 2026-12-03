@@ -359,7 +359,7 @@ Homes here come in a few floor-plan sizes: about 1,950 sq ft ($2M to $2.2M); abo
 
 Buying or selling in Palacio Del Mar? I track every sale here and can tell you what a home is really worth, with the comps to back it up.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

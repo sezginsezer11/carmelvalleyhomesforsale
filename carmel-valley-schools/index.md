@@ -118,7 +118,7 @@ Tap the school on the map, then See homes. Each school page lists the neighborho
 
 Tell me which school you want and your budget, and I’ll send you every home that comes up inside that boundary, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

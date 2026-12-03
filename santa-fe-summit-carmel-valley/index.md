@@ -342,7 +342,7 @@ Santa Fe Summit was built with 4 floor plans, and recent sales by plan were: Pla
 
 Looking at Santa Fe Summit, or thinking of selling there? I follow every sale in the neighborhood and can show you the comps behind any price.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

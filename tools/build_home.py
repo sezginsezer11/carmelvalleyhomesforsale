@@ -316,7 +316,7 @@ def main():
 {chapters}
 
 <section class="sez-hello"><div class="wrap">
-<img src="/images/sez-sezer-carmel-valley-realtor.jpg" alt="Sez Sezer, Keller Williams Realty" width="112" height="112" decoding="async">
+<img src="/images/sez-sezer-carmel-valley-realtor.jpg?v=2" alt="Sez Sezer, Keller Williams Realty" width="112" height="112" decoding="async">
 <p class="hello-line">Ask me anything about buying a house in Carmel Valley.</p>
 <p class="hello-who">Sez Sezer &middot; Keller Williams Realty</p>
 <div class="ctas"><a class="btn" href="sms:+18584366585">Text Sez</a><a class="btn ghost" href="tel:+18584366585">Call 858-436-6585</a></div>

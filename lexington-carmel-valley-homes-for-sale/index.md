@@ -308,7 +308,7 @@ Homes here come in a few floor-plan sizes: about 3,850 sq ft ($2.8M to $3.7M); a
 
 Buying or selling in Lexington? I track every sale here and can tell you what a home is really worth, with the comps to back it up.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

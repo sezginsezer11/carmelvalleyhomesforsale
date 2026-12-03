@@ -22,7 +22,7 @@ Source page: https://carmelvalleyhomesforsale.com/
 
 [Talk to Sez](https://carmelvalleyhomesforsale.com/#contact)
 
-![Sez Sezer, Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Ask me anything about buying a house in Carmel Valley.
 
@@ -183,7 +183,7 @@ No. This site covers single-family homes only. For condos and townhomes, includi
 
 Tell me your budget, school area and must-haves (pool, single-story, yard, commute) and I’ll send you the homes that fit, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

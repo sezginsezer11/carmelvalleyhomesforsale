@@ -76,7 +76,7 @@ Tap the neighborhood on the map or its card below. Where there is a guide, it sh
 
 Tell me what matters to you (budget, school area, lot size, single-story, commute) and I’ll point you to the neighborhoods that fit, with current listings and recent sales for each.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

@@ -128,7 +128,7 @@ Over the last 12 months, the median home sold in 8 days on market. Homes in soug
 
 Tell me your budget and must-haves and I’ll send you every home that comes up inside the Ocean Air Elementary boundary, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 
