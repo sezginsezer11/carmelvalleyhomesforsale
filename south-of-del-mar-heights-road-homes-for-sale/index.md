@@ -81,11 +81,11 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 
 6 sales · about $799/sq ft · last sold $3.44M, Sep 2026
 
-45 single-family sales inside South of Del Mar Heights Road, last 12 months, as of December 3, 2026.
+45 single-family sales inside South of Del Mar Heights Road, last 12 months, as of December 4, 2026.
 
 ## Elementary schools
 
-- [Ashley Falls Elementary](https://carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) — 40% of sales
+- [Ashley Falls Elementary](https://carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) — 41% of sales
 - Carmel Del Mar Elementary — 19% of sales
 - [Sycamore Ridge Elementary](https://carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 6% of sales
 - Other schools, mostly Solana Beach School District — 34% of sales
@@ -123,7 +123,7 @@ Homes that sold in the last 5 years were built between 1984 and 2002, with a med
 
 ### What schools serve South of Del Mar Heights Road?
 
-Elementary school depends on the street: Ashley Falls Elementary (40% of recent sales), Carmel Del Mar Elementary (19% of recent sales), Sycamore Ridge Elementary (6% of recent sales), and Solana Beach School District schools for much of the rest. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with the district.
+Elementary school depends on the street: Ashley Falls Elementary (41% of recent sales), Carmel Del Mar Elementary (19% of recent sales), Sycamore Ridge Elementary (6% of recent sales), and Solana Beach School District schools for much of the rest. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with the district.
 
 ### How fast do homes sell in South of Del Mar Heights Road?
 

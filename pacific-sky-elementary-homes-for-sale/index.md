@@ -60,7 +60,7 @@ From where homes sold in the last 12 months.
 
 3 sales · about $773/sq ft · last sold $2.39M, Nov 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 3, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 4, 2026.
 
 ## Recently sold in the Pacific Sky area
 

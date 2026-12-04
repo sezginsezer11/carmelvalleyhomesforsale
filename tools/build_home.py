@@ -70,14 +70,14 @@ def photo_src(path, w, q=80):
 
 
 V = "pacific-highlands-ranch/video/phr-"
-CHAPTERS = [  # one line and one button per screen
-    (V + "panorama", "Aerial view of The Village at Pacific Highlands Ranch in Carmel Valley",
+CHAPTERS = [  # one title-card line, one headline and one button per screen
+    (V + "panorama", "Aerial view of The Village at Pacific Highlands Ranch in Carmel Valley", "Carmel Valley &middot; San Diego",
      "<h1>Carmel Valley Homes for Sale</h1>", "#listings", "Search homes"),
-    (V + "homes", "Aerial view across Pacific Highlands Ranch toward the Carmel Valley hills",
+    (V + "homes", "Aerial view across Pacific Highlands Ranch toward the Carmel Valley hills", "The neighborhoods",
      "<h2>Every neighborhood, priced by home size</h2>", "/carmel-valley-neighborhoods/", "Explore neighborhoods"),
-    (V + "village", "The Village at Pacific Highlands Ranch and nearby homes from above",
+    (V + "village", "The Village at Pacific Highlands Ranch and nearby homes from above", "The schools",
      "<h2>Find homes near the school you want</h2>", "/carmel-valley-schools/", "Homes by school"),
-    (V + "street", "Clock tower at The Village at Pacific Highlands Ranch from above",
+    (V + "street", "Clock tower at The Village at Pacific Highlands Ranch from above", "Sez Sezer &middot; Keller Williams",
      "<h2>Questions about Carmel Valley? Ask Sez.</h2>", "#contact", "Talk to Sez"),
 ]
 
@@ -85,7 +85,7 @@ CHAPTERS = [  # one line and one button per screen
 def chapters_html():
     n = len(CHAPTERS)
     media, texts, panels = [], [], []
-    for i, (k, alt, text, href, cta) in enumerate(CHAPTERS):
+    for i, (k, alt, kicker, text, href, cta) in enumerate(CHAPTERS):
         pk, pp = k + "-poster.jpg", k + "-portrait-poster.jpg"
         ss = ", ".join(f"{photo_src(pk, w, 60)} {w}w" for w in (800, 1200, 1600, 2000))
         sp = ", ".join(f"{photo_src(pp, w, 60)} {w}w" for w in (540, 810, 1080))
@@ -94,7 +94,8 @@ def chapters_html():
                + (f'<img src="{photo_src(pk, 1200, 60)}" srcset="{ss}" sizes="100vw" fetchpriority="high"' if i == 0
                   else f'<img data-src="{photo_src(pk, 1200, 60)}" data-srcset="{ss}" sizes="100vw"'))
         media.append(f'<div class="ch-media{" on" if i == 0 else ""}">{img} width="1920" height="1080" alt="{alt}" decoding="async"></picture></div>')
-        texts.append(f'<section class="ch-slide" style="top:{i * 100}%" aria-label="Part {i + 1} of {n}"><div class="ch-text">{text}'
+        texts.append(f'<section class="ch-slide{" on" if i == 0 else ""}" style="top:{i * 100}%" aria-label="Part {i + 1} of {n}"><div class="ch-text">'
+                     f'<p class="ch-kicker">{kicker}</p>{text}'
                      f'<div class="ctas"><a class="btn" href="{href}">{cta}</a></div></div></section>')
         panels.append('<div class="chapter"></div>')
     dots = "".join(f'<button type="button" class="ch-dot{" on" if j == 0 else ""}" data-ch="{j}" aria-label="Go to part {j + 1} of {n}"'
@@ -240,10 +241,10 @@ def main():
 <link rel="alternate" type="text/markdown" href="{SITE}/index.md">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="/assets/rs-embed.css?v=3">
 <script src="/assets/rs-embed.js?v=3" defer></script>
-<script src="/assets/chapters.js?v=1" defer></script>
+<script src="/assets/chapters.js?v=2" defer></script>
 {og_image}
 <style>{css}
   /* ============ HOME ============ */

@@ -103,7 +103,7 @@ Built at about 3,732 sq ft · up to 5 bed. Sales recorded at 3,482–4,215 sq ft
 
 4 most recent sales, last 2 years
 
-Closed MLS sales: up to 4 most recent per plan from the last 2 years (5 years when a plan has fewer than 2 recent sales). As of Dec 3, 2026.
+Closed MLS sales: up to 4 most recent per plan from the last 2 years (5 years when a plan has fewer than 2 recent sales). As of Dec 4, 2026.
 
 *Floor Plans*
 
@@ -201,7 +201,7 @@ Next door to Santa Fe Summit. Homes about 3,736–3,922 sq ft.
 
 ## Santa Fe Summit Prices & Sales
 
-In the last 12 months, 4 Santa Fe Summit homes sold, at a median of $3,137,000 ($925/sq ft). They sold for between $2,575,000 and $3,675,000. The most recent sale was a 4-bedroom, 3,307 sq ft home that closed at $3,149,000 on Jul 7, 2026. MLS closed sales as of Dec 3, 2026.
+In the last 12 months, 4 Santa Fe Summit homes sold, at a median of $3,137,000 ($925/sq ft). They sold for between $2,575,000 and $3,675,000. The most recent sale was a 4-bedroom, 3,307 sq ft home that closed at $3,149,000 on Jul 7, 2026. MLS closed sales as of Dec 4, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 

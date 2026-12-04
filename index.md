@@ -6,17 +6,25 @@ Source page: https://carmelvalleyhomesforsale.com/
 
 ![Aerial view of The Village at Pacific Highlands Ranch in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1200,format=auto,quality=60,metadata=keep/pacific-highlands-ranch/video/phr-panorama-poster.jpg)
 
+Carmel Valley · San Diego
+
 ## Carmel Valley Homes for Sale
 
 [Search homes](https://carmelvalleyhomesforsale.com/#listings)
+
+The neighborhoods
 
 ## Every neighborhood, priced by home size
 
 [Explore neighborhoods](https://carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/)
 
+The schools
+
 ## Find homes near the school you want
 
 [Homes by school](https://carmelvalleyhomesforsale.com/carmel-valley-schools/)
+
+Sez Sezer · Keller Williams
 
 ## Questions about Carmel Valley? Ask Sez.
 
@@ -96,7 +104,7 @@ Median per sq ft
 
 Median on market
 
-Single-family closed sales, ZIP 92130, as of December 3, 2026.
+Single-family closed sales, ZIP 92130, as of December 4, 2026.
 
 ### Under $2M
 

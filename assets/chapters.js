@@ -44,6 +44,7 @@
     if (i === active && !force) return; active = i;
     poster(i); poster(i + 1);
     media.forEach(function (m, j) { m.classList.toggle('on', j === i); video(j, j === i); });
+    slides.forEach(function (sl, j) { sl.classList.toggle('on', j === i); });
     dots.forEach(function (d, j) { d.classList.toggle('on', j === i); if (j === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); });
   }
   function current() { // the headline nearest the middle of the screen

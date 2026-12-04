@@ -96,7 +96,7 @@ Lexington homes come in a few floor-plan sizes. Each card shows the most recent 
 
 4 most recent sales, last 2 years
 
-Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 3, 2026.
+Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 4, 2026.
 
 ## Life at Lexington
 
@@ -163,7 +163,7 @@ Next door in Carmel Country Highlands. Homes about 3,470–3,927 sq ft, built 20
 
 ## Lexington Prices & Sales
 
-In the last 12 months, 10 Lexington homes sold, at a median of $3,325,000 ($811/sq ft). They sold for between $3,100,825 and $3,700,000. The most recent sale was a 6-bedroom, 4,454 sq ft home that closed at $3,500,000 on Oct 30, 2026. MLS closed sales as of Dec 3, 2026.
+In the last 12 months, 10 Lexington homes sold, at a median of $3,325,000 ($811/sq ft). They sold for between $3,100,825 and $3,700,000. The most recent sale was a 6-bedroom, 4,454 sq ft home that closed at $3,500,000 on Oct 30, 2026. MLS closed sales as of Dec 4, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
