@@ -73,7 +73,7 @@ SKIP_TAGS = {"script", "style", "svg", "noscript", "button", "template",
              "nav", "select", "textarea", "input", "label", "canvas"}
 SKIP_CLASSES = {"fs-bar", "map-click-catch", "map-expand-hint", "quick-rail",
                 "bottom-nav", "hero-ctas", "listings-tag", "cl-open",
-                "cl-closed", "cl-icon", "trend-legend", "loc-map-tools", "am-num", "tour-num", "vp-num", "masthead"}
+                "cl-closed", "cl-icon", "trend-legend", "loc-map-tools", "am-num", "tour-num", "vp-num", "masthead", "skip-link"}
 # Placeholders that JavaScript replaces with live MLS data on the HTML page.
 LIVE_CLASSES = {"snap-state", "sold-state", "trend-state"}
 # Two-part "value + label" widgets rendered as one "Label: value" line.
@@ -569,6 +569,8 @@ def main():
     top_nav.main()
     import theme  # site-wide look: links assets/theme.css after each page's own styles
     theme.main()
+    import a11y  # skip link and <main> landmark on every page
+    a11y.main()
     results = []
     for path, section, blurb in PAGES:
         if add_alternate_link(path):

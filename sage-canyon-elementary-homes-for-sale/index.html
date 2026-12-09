@@ -848,9 +848,10 @@
     .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
   }
 </style>
-<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=3">
+<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=4">
 </head>
 <body>
+<a class="skip-link" id="a11y-skip" href="#main">Skip to content</a>
 
 <!-- ============ PRIMARY NAVIGATION ============ -->
 <header class="masthead">
@@ -884,6 +885,7 @@
     </nav>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <div class="wrap"><a href="/">Home</a><span class="sep">/</span><span class="current">Sage Canyon Elementary Area</span></div>
@@ -970,7 +972,7 @@
 <section id="sold" style="padding-top:8px">
   <div class="wrap">
     <h2 class="h3">Recently sold in the Sage Canyon area</h2>
-    <div class="scroll"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Sq ft</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
+    <div class="scroll" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Sq ft</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
     <tbody><tr><td class="addr">10636 Briarlake Woods Drive<span>Steeplechase</span></td><td class="num">5 / 3</td><td class="num">2,597</td><td class="num price">$2,282,000</td><td class="num">Nov 23, 2026</td></tr><tr><td class="addr">5227 Ruette De Mer<span>Palacio Del Mar</span></td><td class="num">5 / 4</td><td class="num">2,991</td><td class="num price">$2,425,000</td><td class="num">Nov 9, 2026</td></tr><tr><td class="addr">5439 Harvest Run Dr<span>Lexington</span></td><td class="num">6 / 6</td><td class="num">4,454</td><td class="num price">$3,500,000</td><td class="num">Oct 30, 2026</td></tr><tr><td class="addr">5722 Brittany Forrest<span>Lexington</span></td><td class="num">5 / 5</td><td class="num">3,827</td><td class="num price">$3,100,825</td><td class="num">Oct 23, 2026</td></tr><tr><td class="addr">10785 Cherry Hill Drive<span>Derby Hill</span></td><td class="num">5 / 5</td><td class="num">4,598</td><td class="num price">$4,100,000</td><td class="num">Oct 15, 2026</td></tr><tr><td class="addr">5355 Caminito Exquisito<span>Palacio Del Mar</span></td><td class="num">5 / 4</td><td class="num">2,935</td><td class="num price">$2,340,151</td><td class="num">Oct 13, 2026</td></tr><tr><td class="addr">5529 Caminito Mundano<span>Palacio Del Mar</span></td><td class="num">4 / 3</td><td class="num">2,478</td><td class="num price">$2,325,000</td><td class="num">Sep 18, 2026</td></tr><tr><td class="addr">12436 Caminito Valioso<span>Palacio Del Mar</span></td><td class="num">4 / 3</td><td class="num">1,912</td><td class="num price">$2,110,000</td><td class="num">Sep 8, 2026</td></tr><tr><td class="addr">5259 Meadows Del Mar<span>Meadows Del Mar</span></td><td class="num">5 / 6</td><td class="num">4,941</td><td class="num price">$4,275,000</td><td class="num">Aug 28, 2026</td></tr><tr><td class="addr">10902 Cloverhurst Way<span>Belmont</span></td><td class="num">5 / 3</td><td class="num">2,763</td><td class="num price">$2,500,000</td><td class="num">Aug 18, 2026</td></tr></tbody></table></div>
   </div>
 </section>
@@ -1025,6 +1027,8 @@
   </div>
 </section>
 
+</main><!-- /main -->
+
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
   <div class="wrap">
@@ -1065,6 +1069,8 @@
     <div class="footer-bottom">
       <div>&copy; 2026 Carmel Valley Homes for Sale &middot; Sez Sezer, Keller Williams Realty</div>
       <nav class="secondary-nav">
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
         <a href="/sitemap.xml">Sitemap</a>
       </nav>
     </div>

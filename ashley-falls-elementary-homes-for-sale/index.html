@@ -848,9 +848,10 @@
     .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
   }
 </style>
-<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=3">
+<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=4">
 </head>
 <body>
+<a class="skip-link" id="a11y-skip" href="#main">Skip to content</a>
 
 <!-- ============ PRIMARY NAVIGATION ============ -->
 <header class="masthead">
@@ -884,6 +885,7 @@
     </nav>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <div class="wrap"><a href="/">Home</a><span class="sep">/</span><span class="current">Ashley Falls Elementary Area</span></div>
@@ -963,7 +965,7 @@
 <section id="sold" style="padding-top:8px">
   <div class="wrap">
     <h2 class="h3">Recently sold in the Ashley Falls area</h2>
-    <div class="scroll"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Sq ft</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
+    <div class="scroll" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Sq ft</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
     <tbody><tr><td class="addr">5012 Seagrove Cove<span>Amador</span></td><td class="num">4 / 4</td><td class="num">4,329</td><td class="num price">$3,435,000</td><td class="num">Sep 14, 2026</td></tr><tr><td class="addr">4953 McGill Way<span>Sonoma</span></td><td class="num">5 / 5</td><td class="num">3,516</td><td class="num price">$2,650,000</td><td class="num">Sep 4, 2026</td></tr><tr><td class="addr">12797 Jordan Ridge Ct<span>Estates</span></td><td class="num">5 / 3</td><td class="num">2,969</td><td class="num price">$2,570,000</td><td class="num">Sep 4, 2026</td></tr><tr><td class="addr">12699 Brubaker Ct<span>Palisades</span></td><td class="num">4 / 3</td><td class="num">2,449</td><td class="num price">$2,250,000</td><td class="num">Sep 2, 2026</td></tr><tr><td class="addr">4893 Almondwood Way<span>Palisades</span></td><td class="num">5 / 3</td><td class="num">2,844</td><td class="num price">$2,335,000</td><td class="num">Jul 20, 2026</td></tr><tr><td class="addr">12705 Sandy Crest Court<span>Sonoma</span></td><td class="num">5 / 4</td><td class="num">3,358</td><td class="num price">$2,725,000</td><td class="num">Jun 30, 2026</td></tr><tr><td class="addr">4939 Riding Ridge Road<span>Palisades</span></td><td class="num">3 / 3</td><td class="num">2,844</td><td class="num price">$2,600,000</td><td class="num">Jun 22, 2026</td></tr><tr><td class="addr">4874 Alberson<span>Sonoma</span></td><td class="num">5 / 5</td><td class="num">4,130</td><td class="num price">$3,300,000</td><td class="num">Jun 3, 2026</td></tr><tr><td class="addr">5012 Pearlman Way<span>Provence</span></td><td class="num">5 / 4</td><td class="num">3,521</td><td class="num price">$2,980,000</td><td class="num">Jun 1, 2026</td></tr><tr><td class="addr">4913 Smith Canyon Ct<span>Sonoma</span></td><td class="num">4 / 4</td><td class="num">3,221</td><td class="num price">$2,995,000</td><td class="num">May 29, 2026</td></tr></tbody></table></div>
   </div>
 </section>
@@ -1018,6 +1020,8 @@
   </div>
 </section>
 
+</main><!-- /main -->
+
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
   <div class="wrap">
@@ -1058,6 +1062,8 @@
     <div class="footer-bottom">
       <div>&copy; 2026 Carmel Valley Homes for Sale &middot; Sez Sezer, Keller Williams Realty</div>
       <nav class="secondary-nav">
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
         <a href="/sitemap.xml">Sitemap</a>
       </nav>
     </div>

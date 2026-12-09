@@ -766,9 +766,10 @@
     .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
   }
 </style>
-<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=3">
+<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=4">
 </head>
 <body>
+<a class="skip-link" id="a11y-skip" href="#main">Skip to content</a>
 
 <!-- ============ PRIMARY NAVIGATION ============ -->
 <header class="masthead">
@@ -802,6 +803,7 @@
     </nav>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <div class="wrap"><a href="/">Home</a><span class="sep">/</span><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><span class="sep">/</span><span class="current">Torrey Highlands</span></div>
@@ -869,7 +871,7 @@
     </div>
     <div id="sold">
       <h2 class="h3">Recently sold in Torrey Highlands</h2>
-      <div class="scroll"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
+      <div class="scroll" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
       <tbody><tr><td class="addr">13834 Kerry Lane<span>Palma Real</span></td><td class="num">4 / 5</td><td class="num price">$2,210,000</td><td class="num">Nov 12, 2026</td></tr><tr><td class="addr">7652 Marker Rd<span>Villamontes</span></td><td class="num">3 / 3</td><td class="num price">$1,950,000</td><td class="num">Sep 21, 2026</td></tr><tr><td class="addr">14045 Caminito Vistana<span>Fairbanks Highlands</span></td><td class="num">5 / 5</td><td class="num price">$4,200,000</td><td class="num">Jun 17, 2026</td></tr><tr><td class="addr">7687 Marker Road<span>Villamontes</span></td><td class="num">4 / 3</td><td class="num price">$1,755,000</td><td class="num">Jun 8, 2026</td></tr><tr><td class="addr">13800 Torrey Del Mar Dr<span>Palma Real</span></td><td class="num">4 / 5</td><td class="num price">$2,150,000</td><td class="num">Nov 21, 2025</td></tr><tr><td class="addr">14058 Caminito Vistana<span>Fairbanks Highlands</span></td><td class="num">5 / 6</td><td class="num price">$4,750,000</td><td class="num">Sep 22, 2025</td></tr><tr><td class="addr">14182 Caminito Vistana<span>Fairbanks Highlands</span></td><td class="num">5 / 6</td><td class="num price">$3,695,000</td><td class="num">Sep 5, 2025</td></tr><tr><td class="addr">13944 Kerry Lane<span>Villamontes</span></td><td class="num">3 / 3</td><td class="num price">$1,610,000</td><td class="num">Aug 22, 2025</td></tr><tr><td class="addr">7563 Mona Lane<span>Villamontes</span></td><td class="num">5 / 3</td><td class="num price">$2,755,000</td><td class="num">Apr 14, 2025</td></tr><tr><td class="addr">7589 Mona Lane<span>Terrazzo</span></td><td class="num">5 / 5</td><td class="num price">$2,320,000</td><td class="num">Jan 14, 2025</td></tr></tbody></table></div>
     </div>
   </div>
@@ -913,6 +915,8 @@
   </div>
 </section>
 
+</main><!-- /main -->
+
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
   <div class="wrap">
@@ -953,6 +957,8 @@
     <div class="footer-bottom">
       <div>&copy; 2026 Carmel Valley Homes for Sale &middot; Sez Sezer, Keller Williams Realty</div>
       <nav class="secondary-nav">
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
         <a href="/sitemap.xml">Sitemap</a>
       </nav>
     </div>

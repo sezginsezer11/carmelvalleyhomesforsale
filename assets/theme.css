@@ -209,3 +209,14 @@ h2,h3{color:var(--ink)}
   .tile-title{left:18px;right:18px;bottom:16px;font-size:1.5rem}
 }
 @media (prefers-reduced-motion: reduce){.tile-img img,.tile:hover .tile-img img{transition:none;transform:none}}
+
+/* ============ ACCESSIBILITY (tools/a11y.py adds the skip link and <main>) ============ */
+.skip-link{position:absolute;left:12px;top:-60px;z-index:10000;background:#1c2b33;color:#fff;font-weight:700;font-size:15px;padding:10px 16px;border-radius:8px;text-decoration:none;transition:top .15s}
+.skip-link:focus{top:12px;outline:3px solid #fff;outline-offset:2px}
+main:focus{outline:none}
+/* links inside sentences are underlined, not shown by color alone (WCAG 1.4.1) */
+:where(p,.note,.nm,.reasons li,.legal li,.faq-a,dd) a:not([class]){text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+/* grey captions on the light blue fee box: darker for 4.5:1 contrast */
+.hoa-fee .hf-amt span,.hoa-fee .data-stamp{color:#46555f}
+/* count under the selected map tab: white on blue for 4.5:1 contrast */
+.lv-tabs button[aria-selected="true"] small{color:#fff}

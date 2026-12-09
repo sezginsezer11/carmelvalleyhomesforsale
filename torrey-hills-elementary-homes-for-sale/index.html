@@ -848,9 +848,10 @@
     .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
   }
 </style>
-<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=3">
+<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=4">
 </head>
 <body>
+<a class="skip-link" id="a11y-skip" href="#main">Skip to content</a>
 
 <!-- ============ PRIMARY NAVIGATION ============ -->
 <header class="masthead">
@@ -884,6 +885,7 @@
     </nav>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <div class="wrap"><a href="/">Home</a><span class="sep">/</span><span class="current">Torrey Hills Elementary Area</span></div>
@@ -963,7 +965,7 @@
 <section id="sold" style="padding-top:8px">
   <div class="wrap">
     <h2 class="h3">Recently sold in the Torrey Hills area</h2>
-    <div class="scroll"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Sq ft</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
+    <div class="scroll" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Sq ft</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
     <tbody><tr><td class="addr">4654 Vereda Mar Del Sol<span>St. Augustine</span></td><td class="num">4 / 3</td><td class="num">2,683</td><td class="num price">$2,495,000</td><td class="num">Aug 18, 2026</td></tr><tr><td class="addr">3709 Torrey View Court<span>Torrey View</span></td><td class="num">4 / 4</td><td class="num">2,721</td><td class="num price">$2,440,000</td><td class="num">Aug 13, 2026</td></tr><tr><td class="addr">3993 Via Cangrejo<span>Torrey Point</span></td><td class="num">4 / 3</td><td class="num">2,796</td><td class="num price">$2,450,000</td><td class="num">Apr 21, 2026</td></tr><tr><td class="addr">10495 Abalone Landing<span>La Strada</span></td><td class="num">4 / 4</td><td class="num">3,924</td><td class="num price">$3,100,000</td><td class="num">Feb 20, 2026</td></tr><tr><td class="addr">3596 Torrey View Court<span>Torrey View</span></td><td class="num">4 / 4</td><td class="num">2,996</td><td class="num price">$2,600,000</td><td class="num">Jan 2, 2026</td></tr><tr><td class="addr">10553 Sand Crab Place<span>Vantage Point</span></td><td class="num">4 / 4</td><td class="num">3,093</td><td class="num price">$2,300,000</td><td class="num">Dec 24, 2025</td></tr><tr><td class="addr">3767 Torrey View Court<span>Torrey View</span></td><td class="num">4 / 4</td><td class="num">2,541</td><td class="num price">$1,949,000</td><td class="num">Dec 17, 2025</td></tr><tr><td class="addr">4691 Terraza Mar Marvelosa<span>Searidge</span></td><td class="num">4 / 4</td><td class="num">3,005</td><td class="num price">$2,322,000</td><td class="num">Nov 21, 2025</td></tr><tr><td class="addr">4261 Corte Langostino<span>Shores</span></td><td class="num">4 / 3</td><td class="num">2,630</td><td class="num price">$2,000,000</td><td class="num">Oct 10, 2025</td></tr><tr><td class="addr">10586 Abalone Landing Terrace<span>Vantage Point</span></td><td class="num">5 / 4</td><td class="num">3,275</td><td class="num price">$2,560,000</td><td class="num">Sep 16, 2025</td></tr></tbody></table></div>
   </div>
 </section>
@@ -1018,6 +1020,8 @@
   </div>
 </section>
 
+</main><!-- /main -->
+
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
   <div class="wrap">
@@ -1058,6 +1062,8 @@
     <div class="footer-bottom">
       <div>&copy; 2026 Carmel Valley Homes for Sale &middot; Sez Sezer, Keller Williams Realty</div>
       <nav class="secondary-nav">
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
         <a href="/sitemap.xml">Sitemap</a>
       </nav>
     </div>

@@ -766,9 +766,10 @@
     .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
   }
 </style>
-<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=3">
+<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=4">
 </head>
 <body>
+<a class="skip-link" id="a11y-skip" href="#main">Skip to content</a>
 
 <!-- ============ PRIMARY NAVIGATION ============ -->
 <header class="masthead">
@@ -802,6 +803,7 @@
     </nav>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <div class="wrap"><a href="/">Home</a><span class="sep">/</span><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><span class="sep">/</span><span class="current">Del Mar Mesa</span></div>
@@ -875,7 +877,7 @@
     </div>
     <div id="sold">
       <h2 class="h3">Recently sold in Del Mar Mesa</h2>
-      <div class="scroll"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
+      <div class="scroll" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
       <tbody><tr><td class="addr">6442 Mesa Norte Drive<span>Paso Fino</span></td><td class="num">4 / 4</td><td class="num price">$4,000,000</td><td class="num">Nov 13, 2026</td></tr><tr><td class="addr">6539 Mesa Norte Dr.<span>Paso Fino</span></td><td class="num">4 / 4</td><td class="num price">$3,785,875</td><td class="num">Sep 1, 2026</td></tr><tr><td class="addr">5259 Meadows Del Mar<span>Meadows Del Mar</span></td><td class="num">5 / 6</td><td class="num price">$4,275,000</td><td class="num">Aug 28, 2026</td></tr><tr><td class="addr">5171 Del Mar Mesa Road<span></span></td><td class="num">8 / 9</td><td class="num price">$5,250,000</td><td class="num">Aug 17, 2026</td></tr><tr><td class="addr">10911 Equestrian Ridge Ct<span>Alta Del Mar</span></td><td class="num">5 / 5</td><td class="num price">$4,500,000</td><td class="num">Jul 2, 2026</td></tr><tr><td class="addr">12380 Angouleme Ct<span>Whitehorse</span></td><td class="num">5 / 6</td><td class="num price">$4,600,000</td><td class="num">May 28, 2026</td></tr><tr><td class="addr">6676 Mower Pl<span>Bougainvillea</span></td><td class="num">5 / 6</td><td class="num price">$3,950,000</td><td class="num">May 26, 2026</td></tr><tr><td class="addr">5848 Meadows Del Mar<span>Meadows Del Mar</span></td><td class="num">3 / 4</td><td class="num price">$3,625,000</td><td class="num">Apr 30, 2026</td></tr><tr><td class="addr">5560 Meadows Del Mar<span>Meadows Del Mar</span></td><td class="num">6 / 7</td><td class="num price">$4,750,000</td><td class="num">Mar 27, 2026</td></tr><tr><td class="addr">10871 Cadence Isle Ct<span>Alta Del Mar</span></td><td class="num">4 / 5</td><td class="num price">$5,100,000</td><td class="num">Feb 19, 2026</td></tr></tbody></table></div>
     </div>
   </div>
@@ -921,6 +923,8 @@
   </div>
 </section>
 
+</main><!-- /main -->
+
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
   <div class="wrap">
@@ -961,6 +965,8 @@
     <div class="footer-bottom">
       <div>&copy; 2026 Carmel Valley Homes for Sale &middot; Sez Sezer, Keller Williams Realty</div>
       <nav class="secondary-nav">
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
         <a href="/sitemap.xml">Sitemap</a>
       </nav>
     </div>

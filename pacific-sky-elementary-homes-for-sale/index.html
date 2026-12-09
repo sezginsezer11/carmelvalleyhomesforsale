@@ -848,9 +848,10 @@
     .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
   }
 </style>
-<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=3">
+<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=4">
 </head>
 <body>
+<a class="skip-link" id="a11y-skip" href="#main">Skip to content</a>
 
 <!-- ============ PRIMARY NAVIGATION ============ -->
 <header class="masthead">
@@ -884,6 +885,7 @@
     </nav>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <div class="wrap"><a href="/">Home</a><span class="sep">/</span><span class="current">Pacific Sky Elementary Area</span></div>
@@ -963,7 +965,7 @@
 <section id="sold" style="padding-top:8px">
   <div class="wrap">
     <h2 class="h3">Recently sold in the Pacific Sky area</h2>
-    <div class="scroll"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Sq ft</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
+    <div class="scroll" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Sq ft</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
     <tbody><tr><td class="addr">13486 Peach Tree Way<span>Elms</span></td><td class="num">5 / 4</td><td class="num">3,178</td><td class="num price">$2,388,000</td><td class="num">Nov 5, 2026</td></tr><tr><td class="addr">13551 Morado Tr<span>Canterra</span></td><td class="num">4 / 3</td><td class="num">2,348</td><td class="num price">$1,760,100</td><td class="num">Nov 2, 2026</td></tr><tr><td class="addr">13572 Tierra Vista Circle<span>Verana</span></td><td class="num">4 / 4</td><td class="num">3,138</td><td class="num price">$2,425,000</td><td class="num">Oct 22, 2026</td></tr><tr><td class="addr">13138 Caminito Mendiola<span>Rancho Glens Estates</span></td><td class="num">4 / 5</td><td class="num">5,329</td><td class="num price">$4,150,000</td><td class="num">Oct 19, 2026</td></tr><tr><td class="addr">6710 Monterra Trail<span>Casabella</span></td><td class="num">5 / 5</td><td class="num">2,824</td><td class="num price">$2,265,000</td><td class="num">Oct 5, 2026</td></tr><tr><td class="addr">13950 Baileyana Lane<span>Casabella</span></td><td class="num">4 / 3</td><td class="num">2,656</td><td class="num price">$2,145,000</td><td class="num">Oct 5, 2026</td></tr><tr><td class="addr">13580 Lavender Way<span>Costa Del Sol</span></td><td class="num">4 / 3</td><td class="num">2,007</td><td class="num price">$1,693,000</td><td class="num">Jul 28, 2026</td></tr><tr><td class="addr">13278 Caminito Mendiola<span>Rancho Glens Estates</span></td><td class="num">3 / 3</td><td class="num">3,841</td><td class="num price">$3,250,000</td><td class="num">Jul 21, 2026</td></tr><tr><td class="addr">13554 Rancho Del Azaleas Way<span>Villa Andalucia</span></td><td class="num">3 / 3</td><td class="num">1,712</td><td class="num price">$1,550,000</td><td class="num">Jul 10, 2026</td></tr><tr><td class="addr">6732 Monterra Trl<span>Casabella</span></td><td class="num">5 / 3</td><td class="num">2,441</td><td class="num price">$2,155,000</td><td class="num">Jun 25, 2026</td></tr></tbody></table></div>
   </div>
 </section>
@@ -1018,6 +1020,8 @@
   </div>
 </section>
 
+</main><!-- /main -->
+
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
   <div class="wrap">
@@ -1058,6 +1062,8 @@
     <div class="footer-bottom">
       <div>&copy; 2026 Carmel Valley Homes for Sale &middot; Sez Sezer, Keller Williams Realty</div>
       <nav class="secondary-nav">
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
         <a href="/sitemap.xml">Sitemap</a>
       </nav>
     </div>

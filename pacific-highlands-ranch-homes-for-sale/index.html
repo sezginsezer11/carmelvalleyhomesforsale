@@ -766,9 +766,10 @@
     .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
   }
 </style>
-<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=3">
+<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=4">
 </head>
 <body>
+<a class="skip-link" id="a11y-skip" href="#main">Skip to content</a>
 
 <!-- ============ PRIMARY NAVIGATION ============ -->
 <header class="masthead">
@@ -802,6 +803,7 @@
     </nav>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <div class="wrap"><a href="/">Home</a><span class="sep">/</span><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><span class="sep">/</span><span class="current">Pacific Highlands Ranch</span></div>
@@ -869,7 +871,7 @@
     </div>
     <div id="sold">
       <h2 class="h3">Recently sold in Pacific Highlands Ranch</h2>
-      <div class="scroll"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
+      <div class="scroll" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
       <tbody><tr><td class="addr">13486 Peach Tree Way<span>Elms</span></td><td class="num">5 / 4</td><td class="num price">$2,388,000</td><td class="num">Nov 5, 2026</td></tr><tr><td class="addr">13551 Morado Tr<span>Canterra</span></td><td class="num">4 / 3</td><td class="num price">$1,760,100</td><td class="num">Nov 2, 2026</td></tr><tr><td class="addr">13572 Tierra Vista Circle<span>Verana</span></td><td class="num">4 / 4</td><td class="num price">$2,425,000</td><td class="num">Oct 22, 2026</td></tr><tr><td class="addr">13138 Caminito Mendiola<span>Rancho Glens Estates</span></td><td class="num">4 / 5</td><td class="num price">$4,150,000</td><td class="num">Oct 19, 2026</td></tr><tr><td class="addr">6710 Monterra Trail<span>Casabella</span></td><td class="num">5 / 5</td><td class="num price">$2,265,000</td><td class="num">Oct 5, 2026</td></tr><tr><td class="addr">13950 Baileyana Lane<span>Casabella</span></td><td class="num">4 / 3</td><td class="num price">$2,145,000</td><td class="num">Oct 5, 2026</td></tr><tr><td class="addr">13500 Moonflower Meadows Trl<span>Arabella</span></td><td class="num">4 / 3</td><td class="num price">$2,152,800</td><td class="num">Sep 28, 2026</td></tr><tr><td class="addr">5359 Sweetwater Trl<span>Vista Del Mar</span></td><td class="num">6 / 7</td><td class="num price">$4,491,100</td><td class="num">Sep 25, 2026</td></tr><tr><td class="addr">6431 Meadowbrush<span>Artesana</span></td><td class="num">4 / 5</td><td class="num price">$3,730,000</td><td class="num">Sep 21, 2026</td></tr><tr><td class="addr">6096 Roselle Meadows Trl<span>Portico</span></td><td class="num">3 / 3</td><td class="num price">$1,945,000</td><td class="num">Sep 10, 2026</td></tr></tbody></table></div>
     </div>
   </div>
@@ -914,6 +916,8 @@
   </div>
 </section>
 
+</main><!-- /main -->
+
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
   <div class="wrap">
@@ -954,6 +958,8 @@
     <div class="footer-bottom">
       <div>&copy; 2026 Carmel Valley Homes for Sale &middot; Sez Sezer, Keller Williams Realty</div>
       <nav class="secondary-nav">
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
         <a href="/sitemap.xml">Sitemap</a>
       </nav>
     </div>

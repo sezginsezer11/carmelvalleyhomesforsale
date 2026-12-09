@@ -705,9 +705,10 @@
     .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
   }
 </style>
-<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=3">
+<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=4">
 </head>
 <body>
+<a class="skip-link" id="a11y-skip" href="#main">Skip to content</a>
 
 <!-- ============ PRIMARY NAVIGATION ============ -->
 <header class="masthead">
@@ -741,6 +742,7 @@
     </nav>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <!-- ============ BREADCRUMB ============ -->
 <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -1058,7 +1060,7 @@
     <div class="px-panel" role="tabpanel" id="px-sold" aria-labelledby="tab-sold" hidden>
       <p class="px-intro">The most recent closed sales, grouped by bedroom count.</p>
       <div id="soldWrap">
-        <div id="soldState"><div class="sold-group"><div class="sold-group-head"><h3>4 Bedroom</h3><span class="cnt">2 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">12536 Grevillea Place</td><td class="num">4 / 5</td><td class="num">4,311</td><td class="num">2002</td><td class="price">$3,290,000</td><td class="num">Jun 21, 2021</td></tr><tr><td class="addr">6621 Santolina Ct</td><td class="num">4 / 4</td><td class="num">3,928</td><td class="num">2002</td><td class="price">$2,375,000</td><td class="num">Dec 1, 2020</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>5 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">6676 Mower Pl</td><td class="num">5 / 6</td><td class="num">4,982</td><td class="num">2003</td><td class="price">$3,950,000</td><td class="num">May 26, 2026</td></tr><tr><td class="addr">12804 Toyon Mesa Ct</td><td class="num">5 / 6</td><td class="num">4,982</td><td class="num">2003</td><td class="price">$4,300,000</td><td class="num">Apr 17, 2025</td></tr><tr><td class="addr">12535 Grevillea Place</td><td class="num">5 / 5</td><td class="num">4,560</td><td class="num">2003</td><td class="price">$4,350,000</td><td class="num">Mar 17, 2025</td></tr><tr><td class="addr">12510 Grevillea Place</td><td class="num">5 / 5</td><td class="num">4,560</td><td class="num">2003</td><td class="price">$3,954,000</td><td class="num">Feb 28, 2022</td></tr><tr><td class="addr">6605 Santolina Ct</td><td class="num">5 / 6</td><td class="num">4,982</td><td class="num">2002</td><td class="price">$2,515,000</td><td class="num">Sep 24, 2020</td></tr><tr><td class="addr">6632 Santolina Ct</td><td class="num">5 / 4</td><td class="num">3,928</td><td class="num">2002</td><td class="price">$2,374,888</td><td class="num">Apr 23, 2019</td></tr><tr><td class="addr">6611 Lavandula Ct</td><td class="num">5 / 5</td><td class="num">4,560</td><td class="num">2002</td><td class="price">$2,250,000</td><td class="num">Mar 14, 2019</td></tr><tr><td class="addr">12794 Toyon Mesa Ct</td><td class="num">5 / 4</td><td class="num">3,928</td><td class="num">2003</td><td class="price">$2,530,000</td><td class="num">Mar 29, 2018</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>6 Bedroom</h3><span class="cnt">3 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">12824 Silver Acacia Pl</td><td class="num">6 / 5</td><td class="num">4,560</td><td class="num">2003</td><td class="price">$4,300,000</td><td class="num">May 15, 2023</td></tr><tr><td class="addr">6648 Lavandula Ct</td><td class="num">6 / 6</td><td class="num">5,000</td><td class="num">2002</td><td class="price">$2,650,000</td><td class="num">Aug 14, 2020</td></tr><tr><td class="addr">6660 Mower Place</td><td class="num">6 / 6</td><td class="num">4,982</td><td class="num">2003</td><td class="price">$2,645,600</td><td class="num">May 22, 2020</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>7 Bedroom</h3><span class="cnt">1 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">6629 Santolina</td><td class="num">7 / 7</td><td class="num">5,000</td><td class="num">2002</td><td class="price">$2,850,000</td><td class="num">Mar 5, 2020</td></tr></tbody></table></div></div></div>
+        <div id="soldState"><div class="sold-group"><div class="sold-group-head"><h3>4 Bedroom</h3><span class="cnt">2 most recent</span></div><div class="sold-table-wrap" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">12536 Grevillea Place</td><td class="num">4 / 5</td><td class="num">4,311</td><td class="num">2002</td><td class="price">$3,290,000</td><td class="num">Jun 21, 2021</td></tr><tr><td class="addr">6621 Santolina Ct</td><td class="num">4 / 4</td><td class="num">3,928</td><td class="num">2002</td><td class="price">$2,375,000</td><td class="num">Dec 1, 2020</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>5 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">6676 Mower Pl</td><td class="num">5 / 6</td><td class="num">4,982</td><td class="num">2003</td><td class="price">$3,950,000</td><td class="num">May 26, 2026</td></tr><tr><td class="addr">12804 Toyon Mesa Ct</td><td class="num">5 / 6</td><td class="num">4,982</td><td class="num">2003</td><td class="price">$4,300,000</td><td class="num">Apr 17, 2025</td></tr><tr><td class="addr">12535 Grevillea Place</td><td class="num">5 / 5</td><td class="num">4,560</td><td class="num">2003</td><td class="price">$4,350,000</td><td class="num">Mar 17, 2025</td></tr><tr><td class="addr">12510 Grevillea Place</td><td class="num">5 / 5</td><td class="num">4,560</td><td class="num">2003</td><td class="price">$3,954,000</td><td class="num">Feb 28, 2022</td></tr><tr><td class="addr">6605 Santolina Ct</td><td class="num">5 / 6</td><td class="num">4,982</td><td class="num">2002</td><td class="price">$2,515,000</td><td class="num">Sep 24, 2020</td></tr><tr><td class="addr">6632 Santolina Ct</td><td class="num">5 / 4</td><td class="num">3,928</td><td class="num">2002</td><td class="price">$2,374,888</td><td class="num">Apr 23, 2019</td></tr><tr><td class="addr">6611 Lavandula Ct</td><td class="num">5 / 5</td><td class="num">4,560</td><td class="num">2002</td><td class="price">$2,250,000</td><td class="num">Mar 14, 2019</td></tr><tr><td class="addr">12794 Toyon Mesa Ct</td><td class="num">5 / 4</td><td class="num">3,928</td><td class="num">2003</td><td class="price">$2,530,000</td><td class="num">Mar 29, 2018</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>6 Bedroom</h3><span class="cnt">3 most recent</span></div><div class="sold-table-wrap" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">12824 Silver Acacia Pl</td><td class="num">6 / 5</td><td class="num">4,560</td><td class="num">2003</td><td class="price">$4,300,000</td><td class="num">May 15, 2023</td></tr><tr><td class="addr">6648 Lavandula Ct</td><td class="num">6 / 6</td><td class="num">5,000</td><td class="num">2002</td><td class="price">$2,650,000</td><td class="num">Aug 14, 2020</td></tr><tr><td class="addr">6660 Mower Place</td><td class="num">6 / 6</td><td class="num">4,982</td><td class="num">2003</td><td class="price">$2,645,600</td><td class="num">May 22, 2020</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>7 Bedroom</h3><span class="cnt">1 most recent</span></div><div class="sold-table-wrap" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">6629 Santolina</td><td class="num">7 / 7</td><td class="num">5,000</td><td class="num">2002</td><td class="price">$2,850,000</td><td class="num">Mar 5, 2020</td></tr></tbody></table></div></div></div>
       </div>
       <p class="sold-note" id="soldNote" style="display:none"></p>
     </div>
@@ -1309,7 +1311,7 @@
       var rows = allRows.toSorted(function(a,b){ return new Date(b.close_date) - new Date(a.close_date); });
 
       function tableFor(groupRows){
-        var html = '<div class="sold-table-wrap"><table class="sold-table"><thead><tr>' +
+        var html = '<div class="sold-table-wrap" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="sold-table"><thead><tr>' +
           '<th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th>' +
           '</tr></thead><tbody>';
         groupRows.forEach(function(r){
@@ -1422,7 +1424,7 @@
       var maxYrMedian = Math.max.apply(null, years.map(function(yr){ return median(byYear[yr].map(function(r){ return r.close_price; })); }));
 
       var tableHtml = '<p class="snap-caption">Price by Year, last 5 years (' + years[years.length - 1] + ' and ' + currentYear + ' are partial years)</p>' +
-        '<div class="hist-table-wrap"><table class="hist"><thead><tr>' +
+        '<div class="hist-table-wrap" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="hist"><thead><tr>' +
         '<th>Year</th><th>Median</th><th>Sales</th><th>$/Sq Ft</th><th>Avg. DOM</th>' +
         '</tr></thead><tbody>';
       years.toReversed().forEach(function(yr){
@@ -1572,6 +1574,8 @@
   </div>
 </section>
 
+</main><!-- /main -->
+
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
   <div class="wrap">
@@ -1612,6 +1616,8 @@
     <div class="footer-bottom">
       <div>&copy; 2026 Carmel Valley Homes for Sale &middot; Sez Sezer, Keller Williams Realty</div>
       <nav class="secondary-nav">
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
         <a href="/sitemap.xml">Sitemap</a>
       </nav>
     </div>

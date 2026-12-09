@@ -81,7 +81,7 @@ CSS = """
   .lv-tabs button{flex:1;border:0;background:none;border-radius:7px;font:600 14px var(--sans);padding:9px 4px;cursor:pointer;color:#37404a;display:flex;flex-direction:column;align-items:center;gap:1px;line-height:1.2}
   .lv-tabs button small{font-size:11.5px;font-weight:500;color:var(--label)}
   .lv-tabs button[aria-selected="true"]{background:var(--lake);color:#fff;box-shadow:0 1px 3px rgba(0,0,0,.15)}
-  .lv-tabs button[aria-selected="true"] small{color:#dbeaf4}
+  .lv-tabs button[aria-selected="true"] small{color:#fff}
   .ax[hidden]{display:none}
   @media(max-width:979px){
     .map-sec{padding:6px 0 0}
