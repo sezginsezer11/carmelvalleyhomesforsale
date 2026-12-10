@@ -2,7 +2,7 @@
 
 > Map of 127 Carmel Valley single-family neighborhoods by area, with home counts and what homes sold for. San Diego 92130.
 
-Source page: https://carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/
+Source page: https://www.carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/
 
 ## Carmel Valley Neighborhoods Single-family homes by area
 
@@ -14,37 +14,37 @@ Every single-family neighborhood in Carmel Valley, grouped by area. Open an area
 
 ### North of Del Mar Heights Road19
 
-- [Guide to Santa Fe Summit →](https://carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/)
+- [Guide to Santa Fe Summit →](https://www.carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/)
 
-[North of Del Mar Heights Road area guide →](https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
+[North of Del Mar Heights Road area guide →](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
 
 ### South of Del Mar Heights Road25
 
-[South of Del Mar Heights Road area guide →](https://carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/)
+[South of Del Mar Heights Road area guide →](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/)
 
 ### Carmel Country Highlands8
 
-- [Guide to Lexington →](https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/)
+- [Guide to Lexington →](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/)
 
-[Carmel Country Highlands area guide →](https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
+[Carmel Country Highlands area guide →](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
 
 ### Pacific Highlands Ranch36
 
-[Pacific Highlands Ranch area guide →](https://carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/)
+[Pacific Highlands Ranch area guide →](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/)
 
 ### Torrey Highlands7
 
-[Torrey Highlands area guide →](https://carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/)
+[Torrey Highlands area guide →](https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/)
 
 ### Torrey Hills17
 
-[Torrey Hills area guide →](https://carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
+[Torrey Hills area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
 
 ### Del Mar Mesa14
 
-- [Guide to Palacio Del Mar →](https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/)
+- [Guide to Palacio Del Mar →](https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/)
 
-[Del Mar Mesa area guide →](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
+[Del Mar Mesa area guide →](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
 
 ### Rancho Pacifica1
 
@@ -76,7 +76,7 @@ Tap the neighborhood on the map or its card below. Where there is a guide, it sh
 
 Tell me what matters to you (budget, school area, lot size, single-story, commute) and I’ll point you to the neighborhoods that fit, with current listings and recent sales for each.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

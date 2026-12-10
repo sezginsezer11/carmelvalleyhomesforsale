@@ -32,4 +32,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://carmelvalleyhomesforsale.com/sitemap.xml
+Sitemap: https://www.carmelvalleyhomesforsale.com/sitemap.xml

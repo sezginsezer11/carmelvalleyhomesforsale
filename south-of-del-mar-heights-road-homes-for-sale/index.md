@@ -2,7 +2,7 @@
 
 > South of Del Mar Heights Road single-family homes in Carmel Valley: 12-month median $2.34M, 25 neighborhoods, sold prices, schools and a map.
 
-Source page: https://carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/
+Source page: https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/
 
 *Carmel Valley · San Diego 92130*
 
@@ -85,9 +85,9 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 
 ## Elementary schools
 
-- [Ashley Falls Elementary](https://carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) — 41% of sales
+- [Ashley Falls Elementary](https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) — 41% of sales
 - Carmel Del Mar Elementary — 19% of sales
-- [Sycamore Ridge Elementary](https://carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 6% of sales
+- [Sycamore Ridge Elementary](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 6% of sales
 - Other schools, mostly Solana Beach School District — 34% of sales
 
 Share of the last 5 years of sales inside each attendance area. High school is Torrey Pines High; Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with [Del Mar Union](https://www.dmusd.org/Page/191), Solana Beach SD or [San Dieguito Union HSD](https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/).
@@ -133,7 +133,7 @@ Over the last 12 months, the median home sold in 9 days on market.
 
 Tell me your budget and must-haves and I’ll send you the South of Del Mar Heights Road homes that fit, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

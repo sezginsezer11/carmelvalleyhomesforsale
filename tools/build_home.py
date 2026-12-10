@@ -21,7 +21,7 @@ import sys
 sys.path.insert(0, TOOLS)
 from sold_data import load_sales, area_of, AREA_LABELS  # noqa: E402
 
-SITE = "https://carmelvalleyhomesforsale.com"
+SITE = "https://www.carmelvalleyhomesforsale.com"
 e = html.escape
 
 # Pages that exist (or are being built in this first batch). Chips and links only point here.

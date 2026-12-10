@@ -25,7 +25,7 @@ from sold_data import load_raw, load_sales, is_condo_community, SFR  # noqa: E40
 
 PATH = "/carmel-valley-neighborhoods/"
 OUT = os.path.join(ROOT, "carmel-valley-neighborhoods", "index.html")
-SITE = "https://carmelvalleyhomesforsale.com"
+SITE = "https://www.carmelvalleyhomesforsale.com"
 COLORS = {"n": "#0d8f84", "s": "#0b5c8c", "cch": "#c27a0e", "phr": "#e0691c", "tdm": "#3f9a2a",
           "th": "#d0346f", "dmm": "#7a4ce0", "rp": "#64748b"}
 SHORT = {"n": "North of Del Mar Hts Rd", "s": "South of Del Mar Hts Rd"}

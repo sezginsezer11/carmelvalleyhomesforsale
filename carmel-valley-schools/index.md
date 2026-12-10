@@ -2,7 +2,7 @@
 
 > Map of Carmel Valley elementary school attendance areas, with the neighborhoods in each and what homes sell for. San Diego 92130.
 
-Source page: https://carmelvalleyhomesforsale.com/carmel-valley-schools/
+Source page: https://www.carmelvalleyhomesforsale.com/carmel-valley-schools/
 
 ## Carmel Valley Schools Homes by school area
 
@@ -14,12 +14,12 @@ Carmel Valley school attendance areas. Pick Elementary, Middle or High, open a d
 
 ### Del Mar Union School District7
 
-- [Guide to Sage Canyon Elementary →](https://carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/)
-- [Guide to Pacific Sky Elementary →](https://carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/)
-- [Guide to Ocean Air Elementary →](https://carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/)
-- [Guide to Ashley Falls Elementary →](https://carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/)
-- [Guide to Sycamore Ridge Elementary →](https://carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/)
-- [Guide to Torrey Hills Elementary →](https://carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/)
+- [Guide to Sage Canyon Elementary →](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/)
+- [Guide to Pacific Sky Elementary →](https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/)
+- [Guide to Ocean Air Elementary →](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/)
+- [Guide to Ashley Falls Elementary →](https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/)
+- [Guide to Sycamore Ridge Elementary →](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/)
+- [Guide to Torrey Hills Elementary →](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/)
 
 ### Solana Beach School District4
 
@@ -34,17 +34,17 @@ Elementary areas from the Del Mar Union School District map and the Solana Beach
 | School | Neighborhoods | Median, 12 mo | Sold, 12 mo |
 |---|---|---|---|
 | Del Mar Union School District |  |  |  |
-| [Sage Canyon Elementary](https://carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) | 16 | $3.12M | 37 |
+| [Sage Canyon Elementary](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) | 16 | $3.12M | 37 |
 | Alta Del Mar, Belmont, Breakers, Bridle Ridge, Carriage Run, Derby Hill, Lexington, Meadows Del Mar, and more |  |  |  |
-| [Pacific Sky Elementary](https://carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) | 13 | $2.18M | 16 |
+| [Pacific Sky Elementary](https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) | 13 | $2.18M | 16 |
 | Canterra, Casabella, Cassavia, Costa Del Sol, Costa Del Sol West, Elms, Ivy, Portofino, and more |  |  |  |
-| [Ocean Air Elementary](https://carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) | 10 | $2.7M | 19 |
+| [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) | 10 | $2.7M | 19 |
 | Coves, Derby Hill, Gables, Greenbriar, Monte Claire, Montecito, Sands, Sansonnet, and more |  |  |  |
-| [Ashley Falls Elementary](https://carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) | 11 | $2.8M | 17 |
+| [Ashley Falls Elementary](https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) | 11 | $2.8M | 17 |
 | Amador, Carmel Village, Estates, Huntington Heights, Palisades, Palma Del Mar, Private Collection, Promontory, and more |  |  |  |
-| [Sycamore Ridge Elementary](https://carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) | 13 | $3.04M | 9 |
+| [Sycamore Ridge Elementary](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) | 13 | $3.04M | 9 |
 | Arabella, Bordeaux, Bougainvillea, Del Mar Mesa Estates, Duck Pond Ranch, Hunt Club, Paso Fino, Soleil at Bordeaux, and more |  |  |  |
-| [Torrey Hills Elementary](https://carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) | 8 | $2.45M | 7 |
+| [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) | 8 | $2.45M | 7 |
 | La Strada, Sea Country, Searidge, Shores, St. Augustine, Torrey Point, Torrey View, Vantage Point |  |  |  |
 | Carmel Del Mar Elementary | 6 | $2.13M | 11 |
 | Bayshore, Cantamar, Creek Park, Pines, Seabridge, Verona |  |  |  |
@@ -118,7 +118,7 @@ Tap the school on the map, then See homes. Each school page lists the neighborho
 
 Tell me which school you want and your budget, and I’ll send you every home that comes up inside that boundary, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

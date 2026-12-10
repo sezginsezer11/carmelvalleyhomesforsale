@@ -2,7 +2,7 @@
 
 > Luxury homes for sale in Carmel Valley, San Diego, with the neighborhoods where they sit and recent top sales, from luxury agent Sez Sezer.
 
-Source page: https://carmelvalleyhomesforsale.com/carmel-valley-luxury-homes-for-sale/
+Source page: https://www.carmelvalleyhomesforsale.com/carmel-valley-luxury-homes-for-sale/
 
 *Carmel Valley · San Diego 92130 · $3M and up*
 
@@ -25,19 +25,19 @@ Live single-family listings in 92130. Set **Price Min** to $3,000,000 to see onl
 
 | Area | $3M+ sold | Price range |
 |---|---|---|
-| [Pacific Highlands Ranch](https://carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/) — 39% of its sales | 22 | $3.1M–$5.38M |
-| [Carmel Country Highlands](https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/) — 68% of its sales | 13 | $3.1M–$4.1M |
-| [Del Mar Mesa](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/) — 100% of its sales | 11 | $3.63M–$5.25M |
-| [South of Del Mar Heights Road](https://carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/) — 20% of its sales | 9 | $3.01M–$3.84M |
-| [North of Del Mar Heights Road](https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) — 24% of its sales | 7 | $3.13M–$3.7M |
-| [Torrey Hills](https://carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) — 15% of its sales | 4 | $3.1M–$4.8M |
-| [Torrey Highlands](https://carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/) — 25% of its sales | 1 | $4.2M |
+| [Pacific Highlands Ranch](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/) — 39% of its sales | 22 | $3.1M–$5.38M |
+| [Carmel Country Highlands](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/) — 68% of its sales | 13 | $3.1M–$4.1M |
+| [Del Mar Mesa](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/) — 100% of its sales | 11 | $3.63M–$5.25M |
+| [South of Del Mar Heights Road](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/) — 20% of its sales | 9 | $3.01M–$3.84M |
+| [North of Del Mar Heights Road](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) — 24% of its sales | 7 | $3.13M–$3.7M |
+| [Torrey Hills](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) — 15% of its sales | 4 | $3.1M–$4.8M |
+| [Torrey Highlands](https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/) — 25% of its sales | 1 | $4.2M |
 
 Single-family sales of $3 million or more in the last 12 months, and their share of each area’s sales, as of December 4, 2026. 5 more were in parts of 92130 outside these areas.
 
 ## Neighborhoods with the most $3M+ sales
 
-### [Lexington](https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/)
+### [Lexington](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/)
 
 **$3.1M–$3.7M**
 
@@ -79,7 +79,7 @@ Single-family sales of $3 million or more in the last 12 months, and their share
 
 3 sales of $3M+ in the last 12 months · median $6.35M
 
-### [Santa Fe Summit](https://carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/)
+### [Santa Fe Summit](https://www.carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/)
 
 **$3.13M–$3.68M**
 
@@ -128,18 +128,18 @@ For a larger lot, start with Del Mar Mesa: every one of its 11 sales in the last
 
 ## Elementary schools for $3M+ homes
 
-- [Sage Canyon Elementary](https://carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) — 21 of 72 sales
-- [Sycamore Ridge Elementary](https://carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 5 of 72 sales
-- [Ashley Falls Elementary](https://carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) — 5 of 72 sales
-- [Ocean Air Elementary](https://carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) — 3 of 72 sales
-- [Pacific Sky Elementary](https://carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) — 2 of 72 sales
-- [Torrey Hills Elementary](https://carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) — 1 of 72 sales
+- [Sage Canyon Elementary](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) — 21 of 72 sales
+- [Sycamore Ridge Elementary](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 5 of 72 sales
+- [Ashley Falls Elementary](https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) — 5 of 72 sales
+- [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) — 3 of 72 sales
+- [Pacific Sky Elementary](https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) — 2 of 72 sales
+- [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) — 1 of 72 sales
 
 Attendance area of each $3M+ sale, last 12 months. Confirm any address with the school district.
 
 ## Buying a luxury home in Carmel Valley
 
-Most $3M+ buyers here are choosing between a school area and a lot size. Compare the [Sage Canyon Elementary area](https://carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/), which had the most luxury sales, with the larger lots of [Del Mar Mesa](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/), then see every neighborhood on the [Carmel Valley neighborhoods map](https://carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/).
+Most $3M+ buyers here are choosing between a school area and a lot size. Compare the [Sage Canyon Elementary area](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/), which had the most luxury sales, with the larger lots of [Del Mar Mesa](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/), then see every neighborhood on the [Carmel Valley neighborhoods map](https://www.carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/).
 
 ## Carmel Valley luxury homes: common questions
 
@@ -171,7 +171,7 @@ Sage Canyon Elementary served the most $3M+ sales (21 of 72). High school for mo
 
 Tell me the area, size and budget you have in mind and I’ll send the $3M+ homes that fit, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

@@ -2,7 +2,7 @@
 
 > Lexington homes for sale in Carmel Valley 92130: live listings, sold prices by bedroom, school area, map and FAQs.
 
-Source page: https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/
+Source page: https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/
 
 *Carmel Country Highlands · Single-family*
 
@@ -28,7 +28,7 @@ Source page: https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-
 
 ## Where Lexington Sits in Carmel Valley
 
-Lexington is in [Carmel Country Highlands](https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/). Its closest neighbors are Steeplechase, Belmont, Breakers.
+Lexington is in [Carmel Country Highlands](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/). Its closest neighbors are Steeplechase, Belmont, Breakers.
 
 [Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.92851%2C-117.201067)
 
@@ -106,7 +106,7 @@ Lexington is a neighborhood of 265 homes built 1998–2003 in Carmel Country Hig
 
 - **Big floor plans.** The median home here has 4,537 sq ft, and 5-bedroom homes are the most common.
 - **Bigger lots.** The median lot is about 8,448 sq ft, larger than the Carmel Valley median of 6,977.
-- **School area.** Homes here are in the [Sage Canyon Elementary](https://carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) attendance area.
+- **School area.** Homes here are in the [Sage Canyon Elementary](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) attendance area.
 - **Homes sell quickly.** Over the last 12 months the median home sold in 8 days, versus 10 across Carmel Valley.
 
 *HOA & Mello-Roos*
@@ -133,7 +133,7 @@ Worth comparing if you like Lexington's location.
 
 Next door in Carmel Country Highlands. Homes about 2,507–3,049 sq ft, built 1999–2001.
 
-[Carmel Country Highlands guide →](https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
+[Carmel Country Highlands guide →](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
 
 ### Belmont
 
@@ -141,7 +141,7 @@ Next door in Carmel Country Highlands. Homes about 2,507–3,049 sq ft, built 19
 
 Next door in Carmel Country Highlands. Homes about 2,720–4,670 sq ft, built 1999–2011.
 
-[Carmel Country Highlands guide →](https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
+[Carmel Country Highlands guide →](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
 
 ### Breakers
 
@@ -149,7 +149,7 @@ Next door in Carmel Country Highlands. Homes about 2,720–4,670 sq ft, built 19
 
 Next door in Carmel Country Highlands. Homes about 3,470–3,927 sq ft, built 2000–2001.
 
-[Carmel Country Highlands guide →](https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
+[Carmel Country Highlands guide →](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
 
 ### Alta Del Mar
 
@@ -157,7 +157,7 @@ Next door in Carmel Country Highlands. Homes about 3,470–3,927 sq ft, built 20
 
 0.1 miles away in Del Mar Mesa. Homes about 4,191–6,235 sq ft, built 2013–2016.
 
-[Del Mar Mesa guide →](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
+[Del Mar Mesa guide →](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
 
 *Sold Data · Last 5 Years*
 
@@ -167,7 +167,7 @@ In the last 12 months, 10 Lexington homes sold, at a median of $3,325,000 ($811/
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
-*Live MLS data: this section loads current closed-sale figures on the web page. See https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/#sold-data*
+*Live MLS data: this section loads current closed-sale figures on the web page. See https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/#sold-data*
 
 The most recent closed sales, grouped by bedroom count.
 
@@ -228,7 +228,7 @@ The most recent closed sales, grouped by bedroom count.
 
 Every closed sale over the last 5 years, plotted by close date and price.
 
-*Live MLS data: this section loads current closed-sale figures on the web page. See https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/#sold-data*
+*Live MLS data: this section loads current closed-sale figures on the web page. See https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/#sold-data*
 
 *Thinking of Selling?*
 
@@ -248,7 +248,7 @@ Closed in the last 12 months
 
 Your home's value depends on its size, lot, floor plan, view and updates, not just the community median. I track every Lexington sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
-[Get my Lexington home value](https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/#contact) [Call Sez · (858) 436-6585](tel:+18584366585)
+[Get my Lexington home value](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/#contact) [Call Sez · (858) 436-6585](tel:+18584366585)
 
 *Find Your Fit*
 
@@ -308,7 +308,7 @@ Homes here come in a few floor-plan sizes: about 3,850 sq ft ($2.8M to $3.7M); a
 
 Buying or selling in Lexington? I track every sale here and can tell you what a home is really worth, with the comps to back it up.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

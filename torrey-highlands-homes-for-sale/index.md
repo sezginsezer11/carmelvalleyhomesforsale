@@ -2,7 +2,7 @@
 
 > Torrey Highlands single-family homes in Carmel Valley: 12-month median $2.08M, 7 neighborhoods, sold prices, schools and a map.
 
-Source page: https://carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/
+Source page: https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/
 
 *Carmel Valley · San Diego 92130*
 
@@ -94,7 +94,7 @@ Over the last 12 months, the median home sold in 8 days on market.
 
 Tell me your budget and must-haves and I’ll send you the Torrey Highlands homes that fit, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

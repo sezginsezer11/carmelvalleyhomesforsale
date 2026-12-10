@@ -2,7 +2,7 @@
 
 > Carmel Valley houses in the Sage Canyon Elementary attendance area: 12-month median $3.12M, neighborhoods in the boundary, sold prices and a map.
 
-Source page: https://carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/
+Source page: https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/
 
 ## Sage Canyon Elementary Homes for Sale Del Mar Union School District
 
@@ -14,15 +14,15 @@ The single-family neighborhoods inside the Sage Canyon Elementary attendance bou
 
 ### Carmel Country Highlands8
 
-- [Guide to Lexington →](https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/)
+- [Guide to Lexington →](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/)
 
-[Carmel Country Highlands area guide →](https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
+[Carmel Country Highlands area guide →](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
 
 ### Del Mar Mesa8
 
-- [Guide to Palacio Del Mar →](https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/)
+- [Guide to Palacio Del Mar →](https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/)
 
-[Del Mar Mesa area guide →](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
+[Del Mar Mesa area guide →](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
 
 Dashed line: the Sage Canyon Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
 
@@ -41,8 +41,8 @@ This search shows all of 92130. Ask me which listings are inside the Sage Canyon
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| [Lexington](https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/) | 10 | $3.1M–$3.7M |
-| [Palacio Del Mar](https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/) | 10 | $1.98M–$2.43M |
+| [Lexington](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/) | 10 | $3.1M–$3.7M |
+| [Palacio Del Mar](https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/) | 10 | $1.98M–$2.43M |
 | Alta Del Mar | 3 | $4.21M–$5.1M |
 | Belmont | 3 | $2.5M–$3.1M |
 | Meadows Del Mar | 3 | $3.63M–$4.75M |
@@ -150,7 +150,7 @@ Over the last 12 months, the median home sold in 9 days on market. Homes in soug
 
 Tell me your budget and must-haves and I’ll send you every home that comes up inside the Sage Canyon Elementary boundary, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

@@ -2,7 +2,7 @@
 
 > Single-family homes for sale in Carmel Valley, San Diego 92130. Median $2.61M over the last 12 months. Search by price, neighborhood and school area.
 
-Source page: https://carmelvalleyhomesforsale.com/
+Source page: https://www.carmelvalleyhomesforsale.com/
 
 ![Aerial view of The Village at Pacific Highlands Ranch in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1200,format=auto,quality=60,metadata=keep/pacific-highlands-ranch/video/phr-panorama-poster.jpg)
 
@@ -10,33 +10,33 @@ Carmel Valley · San Diego
 
 ## Carmel Valley Homes for Sale
 
-[Search homes](https://carmelvalleyhomesforsale.com/#listings)
+[Search homes](https://www.carmelvalleyhomesforsale.com/#listings)
 
 The neighborhoods
 
 ## Every neighborhood, priced by home size
 
-[Explore neighborhoods](https://carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/)
+[Explore neighborhoods](https://www.carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/)
 
 The schools
 
 ## Find homes near the school you want
 
-[Homes by school](https://carmelvalleyhomesforsale.com/carmel-valley-schools/)
+[Homes by school](https://www.carmelvalleyhomesforsale.com/carmel-valley-schools/)
 
 Sez Sezer · Keller Williams
 
 ## Questions about Carmel Valley? Ask Sez.
 
-[Talk to Sez](https://carmelvalleyhomesforsale.com/#contact)
+[Talk to Sez](https://www.carmelvalleyhomesforsale.com/#contact)
 
-![Sez Sezer, Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Ask me anything about buying a house in Carmel Valley.
 
 Sez Sezer · Keller Williams Realty
 
-[Text Sez](https://carmelvalleyhomesforsale.com/sms:+18584366585)[Call 858-436-6585](tel:+18584366585)
+[Text Sez](https://www.carmelvalleyhomesforsale.com/sms:+18584366585)[Call 858-436-6585](tel:+18584366585)
 
 ## Carmel Valley houses for sale now
 
@@ -48,37 +48,37 @@ Sez Sezer · Keller Williams Realty
 
 Pacific Highlands Ranch
 
-[Carmel Valley’s newest homes, east of the SR-56.](https://carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/)
+[Carmel Valley’s newest homes, east of the SR-56.](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/)
 
 ![Tree-lined street with a trail sign in Del Mar Mesa](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/del-mar-mesa/neighborhood/del-mar-mesa-san-diego-07.jpg)
 
 Del Mar Mesa
 
-[Estate homes on large lots, with horse trails.](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
+[Estate homes on large lots, with horse trails.](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
 
 ![Torrey Hills entrance sign and trees](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/torrey-hills/neighborhood/torrey-hills-san-diego-09.jpg)
 
 Torrey Hills
 
-[Its own valley with parks and shopping, south of the SR-56.](https://carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
+[Its own valley with parks and shopping, south of the SR-56.](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
 
 ![Homes behind the Carmel Country Highlands entrance wall](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/carmel-country-highlands/carmel-country-highlands-carmel-valley-06.jpg)
 
 Carmel Country Highlands
 
-[Larger 1990s and 2000s homes on bigger lots.](https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
+[Larger 1990s and 2000s homes on bigger lots.](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
 
 ![Road into Torrey Highlands with hills and blue sky](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/torrey-highlands/neighborhood/torrey-highlands-san-diego-02.jpg)
 
 Torrey Highlands
 
-[Newer homes at the eastern edge, near Del Sur.](https://carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/)
+[Newer homes at the eastern edge, near Del Sur.](https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/)
 
 ![Ashley Falls Elementary School in Carmel Valley](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=960,format=auto,quality=80,metadata=keep/carmel-valley/schools/ashley-falls-elementary-school.jpg)
 
 Homes by school
 
-[Houses grouped by elementary school area.](https://carmelvalleyhomesforsale.com/carmel-valley-schools/)
+[Houses grouped by elementary school area.](https://www.carmelvalleyhomesforsale.com/carmel-valley-schools/)
 
 *By Price*
 
@@ -130,7 +130,7 @@ Single-family closed sales, ZIP 92130, as of December 4, 2026.
 
 10% of sales · median $4.53M
 
-Shopping above $3 million? See [Carmel Valley luxury homes, $3M and up](https://carmelvalleyhomesforsale.com/carmel-valley-luxury-homes-for-sale/): where they sit and the top sales.
+Shopping above $3 million? See [Carmel Valley luxury homes, $3M and up](https://www.carmelvalleyhomesforsale.com/carmel-valley-luxury-homes-for-sale/): where they sit and the top sales.
 
 *By Area*
 
@@ -140,16 +140,16 @@ Each part of Carmel Valley has its own age of homes, lot sizes and price range. 
 
 | Area | Sold, 12 mo | Median price |
 |---|---|---|
-| North of Del Mar Heights Road [Area guide →](https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) | 34 | $2.62M |
-| South of Del Mar Heights Road [Area guide →](https://carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/) | 50 | $2.33M |
-| Carmel Country Highlands [Area guide →](https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/) | 19 | $3.23M |
-| Pacific Highlands Ranch [Area guide →](https://carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/) | 24 | $2.17M |
-| Torrey Highlands [Area guide →](https://carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/) | 4 | $2.08M |
-| Torrey Hills [Area guide →](https://carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) | 24 | $2.47M |
-| Del Mar Mesa [Area guide →](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/) | 10 | $4.24M |
+| North of Del Mar Heights Road [Area guide →](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) | 34 | $2.62M |
+| South of Del Mar Heights Road [Area guide →](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/) | 50 | $2.33M |
+| Carmel Country Highlands [Area guide →](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/) | 19 | $3.23M |
+| Pacific Highlands Ranch [Area guide →](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/) | 24 | $2.17M |
+| Torrey Highlands [Area guide →](https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/) | 4 | $2.08M |
+| Torrey Hills [Area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) | 24 | $2.47M |
+| Del Mar Mesa [Area guide →](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/) | 10 | $4.24M |
 | Rancho Pacifica | 3 | $6.35M |
 
-Sales without a neighborhood name are counted in the totals above but not in this table. [See every neighborhood on the map →](https://carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/)
+Sales without a neighborhood name are counted in the totals above but not in this table. [See every neighborhood on the map →](https://www.carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/)
 
 ## Looking for Something Else?
 
@@ -191,7 +191,7 @@ No. This site covers single-family homes only. For condos and townhomes, includi
 
 Tell me your budget, school area and must-haves (pool, single-story, yard, commute) and I’ll send you the homes that fit, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

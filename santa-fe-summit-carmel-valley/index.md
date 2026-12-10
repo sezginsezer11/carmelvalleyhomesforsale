@@ -2,7 +2,7 @@
 
 > Santa Fe Summit homes for sale in Carmel Valley, San Diego: listings, Quick Facts, schools and recent sales from Sez Sezer, Keller Williams Realty.
 
-Source page: https://carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/
+Source page: https://www.carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/
 
 *North of Del Mar Heights Road · Single-family*
 
@@ -28,7 +28,7 @@ A single-family neighborhood in two parts on the north side of Carmel Valley, zo
 
 ## Where Santa Fe Summit Sits in Carmel Valley
 
-Santa Fe Summit is in the [North of Del Mar Heights Road](https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) part of Carmel Valley. Sez’s neighborhood map draws it as two separate pieces under one name: a larger section and a small pocket to the west. Promontory, Heights and Vista Santa Barbara border it.
+Santa Fe Summit is in the [North of Del Mar Heights Road](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) part of Carmel Valley. Sez’s neighborhood map draws it as two separate pieces under one name: a larger section and a small pocket to the west. Promontory, Heights and Vista Santa Barbara border it.
 
 [Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.963989%2C-117.217003)
 
@@ -155,7 +155,7 @@ Other single-family pockets north of Del Mar Heights Road worth a look alongside
 
 North of Del Mar Heights Road. Homes about 2,302–3,782 sq ft.
 
-[North of Del Mar Heights Road guide →](https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
+[North of Del Mar Heights Road guide →](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
 
 ### Stratford
 
@@ -163,7 +163,7 @@ North of Del Mar Heights Road. Homes about 2,302–3,782 sq ft.
 
 North of Del Mar Heights Road. Homes about 2,658–3,362 sq ft.
 
-[North of Del Mar Heights Road guide →](https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
+[North of Del Mar Heights Road guide →](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
 
 ### Alta Mar
 
@@ -171,7 +171,7 @@ North of Del Mar Heights Road. Homes about 2,658–3,362 sq ft.
 
 North of Del Mar Heights Road. Homes about 1,620–2,554 sq ft.
 
-[North of Del Mar Heights Road guide →](https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
+[North of Del Mar Heights Road guide →](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
 
 ### Promontory
 
@@ -179,7 +179,7 @@ North of Del Mar Heights Road. Homes about 1,620–2,554 sq ft.
 
 Next door to Santa Fe Summit. Homes about 3,124–4,060 sq ft.
 
-[North of Del Mar Heights Road guide →](https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
+[North of Del Mar Heights Road guide →](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
 
 ### Heights
 
@@ -187,7 +187,7 @@ Next door to Santa Fe Summit. Homes about 3,124–4,060 sq ft.
 
 Next door to Santa Fe Summit. Homes about 2,128–3,900 sq ft.
 
-[North of Del Mar Heights Road guide →](https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
+[North of Del Mar Heights Road guide →](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
 
 ### Vista Santa Barbara
 
@@ -195,7 +195,7 @@ Next door to Santa Fe Summit. Homes about 2,128–3,900 sq ft.
 
 Next door to Santa Fe Summit. Homes about 3,736–3,922 sq ft.
 
-[North of Del Mar Heights Road guide →](https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
+[North of Del Mar Heights Road guide →](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/)
 
 *Sold Data · Last 5 Years*
 
@@ -205,7 +205,7 @@ In the last 12 months, 4 Santa Fe Summit homes sold, at a median of $3,137,000 (
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
-*Live MLS data: this section loads current closed-sale figures on the web page. See https://carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/#sold-data*
+*Live MLS data: this section loads current closed-sale figures on the web page. See https://www.carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/#sold-data*
 
 The most recent closed sales, grouped by bedroom count.
 
@@ -250,7 +250,7 @@ The most recent closed sales, grouped by bedroom count.
 
 Every closed sale over the last 5 years, plotted by close date and price.
 
-*Live MLS data: this section loads current closed-sale figures on the web page. See https://carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/#sold-data*
+*Live MLS data: this section loads current closed-sale figures on the web page. See https://www.carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/#sold-data*
 
 *Thinking of Selling?*
 
@@ -270,7 +270,7 @@ Closed in the last 12 months
 
 Your home's value depends on its size, lot, floor plan, view and updates, not just the community median. I track every Santa Fe Summit sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
-[Get my Santa Fe Summit home value](https://carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/#contact) [Call Sez · (858) 436-6585](tel:+18584366585)
+[Get my Santa Fe Summit home value](https://www.carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/#contact) [Call Sez · (858) 436-6585](tel:+18584366585)
 
 *Find Your Fit*
 
@@ -342,7 +342,7 @@ Santa Fe Summit was built with 4 floor plans, and recent sales by plan were: Pla
 
 Looking at Santa Fe Summit, or thinking of selling there? I follow every sale in the neighborhood and can show you the comps behind any price.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

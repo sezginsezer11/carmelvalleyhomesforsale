@@ -26,7 +26,7 @@ from build_communities_hub import load as load_communities  # noqa: E402
 from explorer import explorer  # noqa: E402
 from fetch_sbsd import simplify_ring  # noqa: E402
 
-SITE = "https://carmelvalleyhomesforsale.com"
+SITE = "https://www.carmelvalleyhomesforsale.com"
 SBSD_URL = "https://www.schoolsitelocator.com/apps/solanabeach/"
 # Carmel Valley schools in Del Mar Union SD (Del Mar Heights Elementary serves Del Mar, not 92130)
 SCHOOLS = [

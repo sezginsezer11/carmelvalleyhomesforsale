@@ -2,7 +2,7 @@
 
 > Carmel Valley houses in the Torrey Hills Elementary attendance area: 12-month median $2.45M, neighborhoods in the boundary, sold prices and a map.
 
-Source page: https://carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/
+Source page: https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/
 
 ## Torrey Hills Elementary Homes for Sale Del Mar Union School District
 
@@ -14,7 +14,7 @@ The single-family neighborhoods inside the Torrey Hills Elementary attendance bo
 
 ### Torrey Hills8
 
-[Torrey Hills area guide →](https://carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
+[Torrey Hills area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
 
 Dashed line: the Torrey Hills Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
 
@@ -120,7 +120,7 @@ Over the last 12 months, the median home sold in 26 days on market. Homes in sou
 
 Tell me your budget and must-haves and I’ll send you every home that comes up inside the Torrey Hills Elementary boundary, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

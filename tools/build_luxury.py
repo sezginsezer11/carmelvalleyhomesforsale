@@ -25,7 +25,7 @@ from schools import _inside, elementary_for  # noqa: E402
 from make_neighborhood import NEIGHBORHOOD_PAGES, SCHOOL_PAGES  # noqa: E402
 from build_area import area_shapes, area_path, years_ago, short, money, med, span, fmt_date  # noqa: E402
 
-SITE = "https://carmelvalleyhomesforsale.com"
+SITE = "https://www.carmelvalleyhomesforsale.com"
 PATH = "/carmel-valley-luxury-homes-for-sale/"
 FLOOR = 3_000_000
 AREA_PAGES = {"phr", "th", "tdm", "dmm", "cch", "n", "s"}  # areas that have their own page

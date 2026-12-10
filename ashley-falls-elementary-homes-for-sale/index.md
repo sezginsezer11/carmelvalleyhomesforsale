@@ -2,7 +2,7 @@
 
 > Carmel Valley houses in the Ashley Falls Elementary attendance area: 12-month median $2.8M, neighborhoods in the boundary, sold prices and a map.
 
-Source page: https://carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/
+Source page: https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/
 
 ## Ashley Falls Elementary Homes for Sale Del Mar Union School District
 
@@ -14,7 +14,7 @@ The single-family neighborhoods inside the Ashley Falls Elementary attendance bo
 
 ### South of Del Mar Heights Road11
 
-[South of Del Mar Heights Road area guide →](https://carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/)
+[South of Del Mar Heights Road area guide →](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/)
 
 Dashed line: the Ashley Falls Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
 
@@ -128,7 +128,7 @@ Over the last 12 months, the median home sold in 10 days on market. Homes in sou
 
 Tell me your budget and must-haves and I’ll send you every home that comes up inside the Ashley Falls Elementary boundary, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

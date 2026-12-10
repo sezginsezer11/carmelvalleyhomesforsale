@@ -25,7 +25,7 @@ from make_neighborhood import NEIGHBORHOOD_PAGES, SCHOOL_PAGES, AREA_PAGES, slug
 from build_communities_hub import load as load_communities, COLORS  # noqa: E402
 from explorer import explorer  # noqa: E402
 
-SITE = "https://carmelvalleyhomesforsale.com"
+SITE = "https://www.carmelvalleyhomesforsale.com"
 e = html.escape
 
 

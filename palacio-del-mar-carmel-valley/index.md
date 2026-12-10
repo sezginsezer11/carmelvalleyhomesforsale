@@ -2,7 +2,7 @@
 
 > Palacio Del Mar in Del Mar Mesa, Carmel Valley: what homes sell for by size, HOA dues, Mello-Roos, schools and recent sales, from Sez Sezer, Keller Williams Realty.
 
-Source page: https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/
+Source page: https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/
 
 *Del Mar Mesa · Single-family*
 
@@ -28,7 +28,7 @@ Source page: https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/
 
 ## Where Palacio Del Mar Sits in Carmel Valley
 
-Palacio Del Mar is in [Del Mar Mesa](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/). Its closest neighbors are Ridge, Watercolors, Palisades.
+Palacio Del Mar is in [Del Mar Mesa](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/). Its closest neighbors are Ridge, Watercolors, Palisades.
 
 [Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.944781%2C-117.206376)
 
@@ -138,7 +138,7 @@ Palacio Del Mar is a neighborhood of 422 homes built 1989–2020 in Del Mar Mesa
 ### Why buyers choose Palacio Del Mar
 
 - **Family-sized homes.** 4-bedroom homes are the most common, around 2,475 sq ft.
-- **School area.** Homes here are in the [Sage Canyon Elementary](https://carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) attendance area.
+- **School area.** Homes here are in the [Sage Canyon Elementary](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) attendance area.
 
 *HOA & Mello-Roos*
 
@@ -173,7 +173,7 @@ Worth comparing if you like Palacio Del Mar's location.
 
 Next door in Del Mar Mesa. Homes about 5,631–8,992 sq ft, built 2003–2020.
 
-[Del Mar Mesa guide →](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
+[Del Mar Mesa guide →](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
 
 ### Watercolors
 
@@ -181,7 +181,7 @@ Next door in Del Mar Mesa. Homes about 5,631–8,992 sq ft, built 2003–2020.
 
 Next door in South of Del Mar Heights Road. Homes about 2,239–3,014 sq ft, built 1995–1997.
 
-[South of Del Mar Heights Road guide →](https://carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/)
+[South of Del Mar Heights Road guide →](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/)
 
 ### Palisades
 
@@ -189,7 +189,7 @@ Next door in South of Del Mar Heights Road. Homes about 2,239–3,014 sq ft, bui
 
 Next door in South of Del Mar Heights Road. Homes about 2,449–3,020 sq ft, built 1995–1997.
 
-[South of Del Mar Heights Road guide →](https://carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/)
+[South of Del Mar Heights Road guide →](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/)
 
 ### Whitehorse
 
@@ -197,7 +197,7 @@ Next door in South of Del Mar Heights Road. Homes about 2,449–3,020 sq ft, bui
 
 0.1 miles away in Del Mar Mesa. Homes about 5,163–7,980 sq ft, built 2003–2004.
 
-[Del Mar Mesa guide →](https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
+[Del Mar Mesa guide →](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/)
 
 ### Sonoma
 
@@ -205,7 +205,7 @@ Next door in South of Del Mar Heights Road. Homes about 2,449–3,020 sq ft, bui
 
 0.1 miles away in South of Del Mar Heights Road. Homes about 3,020–4,130 sq ft, built 1990–1997.
 
-[South of Del Mar Heights Road guide →](https://carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/)
+[South of Del Mar Heights Road guide →](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/)
 
 *Sold Data · Last 5 Years*
 
@@ -215,7 +215,7 @@ In the last 12 months, 10 Palacio Del Mar homes sold, at a median of $2,230,000 
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
-*Live MLS data: this section loads current closed-sale figures on the web page. See https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/#sold-data*
+*Live MLS data: this section loads current closed-sale figures on the web page. See https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/#sold-data*
 
 The most recent closed sales, grouped by bedroom count.
 
@@ -281,7 +281,7 @@ The most recent closed sales, grouped by bedroom count.
 
 Every closed sale over the last 5 years, plotted by close date and price.
 
-*Live MLS data: this section loads current closed-sale figures on the web page. See https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/#sold-data*
+*Live MLS data: this section loads current closed-sale figures on the web page. See https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/#sold-data*
 
 *Thinking of Selling?*
 
@@ -301,7 +301,7 @@ Closed in the last 12 months
 
 Your home's value depends on its size, lot, floor plan, view and updates, not just the community median. I track every Palacio Del Mar sale and can tell you what yours would likely sell for today, with the comps to back it up.
 
-[Get my Palacio Del Mar home value](https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/#contact) [Call Sez · (858) 436-6585](tel:+18584366585)
+[Get my Palacio Del Mar home value](https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/#contact) [Call Sez · (858) 436-6585](tel:+18584366585)
 
 *Find Your Fit*
 
@@ -359,7 +359,7 @@ Homes here come in a few floor-plan sizes: about 1,950 sq ft ($2M to $2.2M); abo
 
 Buying or selling in Palacio Del Mar? I track every sale here and can tell you what a home is really worth, with the comps to back it up.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

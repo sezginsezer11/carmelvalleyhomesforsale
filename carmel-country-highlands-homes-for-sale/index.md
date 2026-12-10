@@ -2,7 +2,7 @@
 
 > Carmel Country Highlands single-family homes in Carmel Valley: 12-month median $3.23M, 8 neighborhoods, sold prices, schools and a map.
 
-Source page: https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/
+Source page: https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/
 
 *Carmel Valley · San Diego 92130*
 
@@ -29,7 +29,7 @@ This search shows all of 92130. Zoom the map to Carmel Country Highlands, or ask
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| [Lexington](https://carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/) — 265 homes · built 1998–2003 | 10 | $3.1M–$3.7M |
+| [Lexington](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/) — 265 homes · built 1998–2003 | 10 | $3.1M–$3.7M |
 | Belmont — 316 homes · built 1999–2011 | 3 | $2.5M–$3.1M |
 | Steeplechase — 193 homes · built 1999–2001 | 3 | $2.28M–$2.42M |
 | Derby Hill — 172 homes · built 2005–2009 | 2 | $3.23M–$4.1M |
@@ -62,8 +62,8 @@ This search shows all of 92130. Zoom the map to Carmel Country Highlands, or ask
 
 ## Elementary schools
 
-- [Sage Canyon Elementary](https://carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) — 91% of sales
-- [Ocean Air Elementary](https://carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) — 9% of sales
+- [Sage Canyon Elementary](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) — 91% of sales
+- [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) — 9% of sales
 
 Share of the last 5 years of sales inside each attendance area. High school is Torrey Pines High; Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with [Del Mar Union](https://www.dmusd.org/Page/191), Solana Beach SD or [San Dieguito Union HSD](https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/).
 
@@ -108,7 +108,7 @@ Over the last 12 months, the median home sold in 6 days on market.
 
 Tell me your budget and must-haves and I’ll send you the Carmel Country Highlands homes that fit, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

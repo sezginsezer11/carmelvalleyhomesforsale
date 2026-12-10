@@ -20,7 +20,7 @@ import re
 import sys
 from html.parser import HTMLParser
 
-SITE = "https://carmelvalleyhomesforsale.com"
+SITE = "https://www.carmelvalleyhomesforsale.com"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Key pages, in the order they appear in llms.txt / llms-full.txt.

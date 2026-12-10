@@ -2,7 +2,7 @@
 
 > North of Del Mar Heights Road single-family homes in Carmel Valley: 12-month median $2.68M, 19 neighborhoods, sold prices, schools and a map.
 
-Source page: https://carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/
+Source page: https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/
 
 *Carmel Valley · San Diego 92130*
 
@@ -30,7 +30,7 @@ This search shows all of 92130. Zoom the map to North of Del Mar Heights Road, o
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
 | Heights — 566 homes · built 1984–1989 | 11 | $2.5M–$3.44M |
-| [Santa Fe Summit](https://carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/) — 187 homes · built 1991–1995 | 4 | $2.58M–$3.68M |
+| [Santa Fe Summit](https://www.carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/) — 187 homes · built 1991–1995 | 4 | $2.58M–$3.68M |
 | Alta Mar — 216 homes · built 1986–1989 | 4 | $2.02M–$2.61M |
 | Promontory — 190 homes · built 1995–2002 | 2 | $3.2M–$3.43M |
 | Torrey Glen — 151 homes · built 1986–1987 | 2 | $1.7M–$2.04M |
@@ -124,7 +124,7 @@ Over the last 12 months, the median home sold in 9 days on market.
 
 Tell me your budget and must-haves and I’ll send you the North of Del Mar Heights Road homes that fit, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

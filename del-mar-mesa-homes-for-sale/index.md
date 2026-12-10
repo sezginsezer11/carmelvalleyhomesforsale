@@ -2,7 +2,7 @@
 
 > Del Mar Mesa single-family homes in Carmel Valley: 12-month median $4.28M, 14 neighborhoods, sold prices, schools and a map.
 
-Source page: https://carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/
+Source page: https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/
 
 *Carmel Valley · San Diego 92130*
 
@@ -41,7 +41,7 @@ This search shows all of 92130. Zoom the map to Del Mar Mesa, or ask me for ever
 | Del Mar Mesa Estates — built 2024 | — | — |
 | Ridge Estates — 19 homes · built 2015 | — | — |
 | Three Canyons — 12 homes · built 2007 | — | — |
-| [Palacio Del Mar](https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/) — 422 homes | — | — |
+| [Palacio Del Mar](https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/) — 422 homes | — | — |
 | Silver Oaks Estates / Anderson Estates — 8 homes | — | — |
 
 ## Prices by home size
@@ -62,7 +62,7 @@ This search shows all of 92130. Zoom the map to Del Mar Mesa, or ask me for ever
 
 ## Every community in Del Mar Mesa: HOA, sizes and last sale
 
-### [Palacio Del Mar](https://carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/)
+### [Palacio Del Mar](https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/)
 
 **HOA $484–$505/mo**
 
@@ -178,8 +178,8 @@ Sizes and last sale come from single-family MLS sales (all years on record). HOA
 
 ## Elementary schools
 
-- [Sage Canyon Elementary](https://carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) — 74% of sales
-- [Sycamore Ridge Elementary](https://carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 26% of sales
+- [Sage Canyon Elementary](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) — 74% of sales
+- [Sycamore Ridge Elementary](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 26% of sales
 
 Share of the last 5 years of sales inside each attendance area. High school is Torrey Pines High; Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with [Del Mar Union](https://www.dmusd.org/Page/191), Solana Beach SD or [San Dieguito Union HSD](https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/).
 
@@ -234,7 +234,7 @@ Over the last 12 months, the median home sold in 38 days on market.
 
 Tell me your budget and must-haves and I’ll send you the Del Mar Mesa homes that fit, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

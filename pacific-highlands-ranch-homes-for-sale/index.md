@@ -2,7 +2,7 @@
 
 > Pacific Highlands Ranch single-family homes in Carmel Valley: 12-month median $2.49M, 36 neighborhoods, sold prices, schools and a map.
 
-Source page: https://carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/
+Source page: https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/
 
 *Carmel Valley · San Diego 92130*
 
@@ -96,8 +96,8 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 
 ## Elementary schools
 
-- [Pacific Sky Elementary](https://carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) — 32% of sales
-- [Sycamore Ridge Elementary](https://carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 8% of sales
+- [Pacific Sky Elementary](https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) — 32% of sales
+- [Sycamore Ridge Elementary](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 8% of sales
 - Other schools, mostly Solana Beach School District — 60% of sales
 
 Share of the last 5 years of sales inside each attendance area. High school is Torrey Pines High; Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with [Del Mar Union](https://www.dmusd.org/Page/191), Solana Beach SD or [San Dieguito Union HSD](https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/).
@@ -149,7 +149,7 @@ Over the last 12 months, the median home sold in 13 days on market.
 
 Tell me your budget and must-haves and I’ll send you the Pacific Highlands Ranch homes that fit, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

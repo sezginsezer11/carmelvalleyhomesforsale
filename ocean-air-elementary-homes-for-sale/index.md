@@ -2,7 +2,7 @@
 
 > Carmel Valley houses in the Ocean Air Elementary attendance area: 12-month median $2.7M, neighborhoods in the boundary, sold prices and a map.
 
-Source page: https://carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/
+Source page: https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/
 
 ## Ocean Air Elementary Homes for Sale Del Mar Union School District
 
@@ -14,11 +14,11 @@ The single-family neighborhoods inside the Ocean Air Elementary attendance bound
 
 ### Carmel Country Highlands1
 
-[Carmel Country Highlands area guide →](https://carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
+[Carmel Country Highlands area guide →](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/)
 
 ### Torrey Hills9
 
-[Torrey Hills area guide →](https://carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
+[Torrey Hills area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
 
 Dashed line: the Ocean Air Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
 
@@ -128,7 +128,7 @@ Over the last 12 months, the median home sold in 8 days on market. Homes in soug
 
 Tell me your budget and must-haves and I’ll send you every home that comes up inside the Ocean Air Elementary boundary, including ones that haven’t hit the market yet.
 
-![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 
 Sez Sezer
 

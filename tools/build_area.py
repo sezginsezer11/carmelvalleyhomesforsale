@@ -29,7 +29,7 @@ from schools import _placemarks, _inside, elementary_for, DMUSD_URL, SDUHSD_URL 
 from make_neighborhood import NEIGHBORHOOD_PAGES, SCHOOL_PAGES, slug  # noqa: E402
 from build_communities_hub import load as load_hub, AREA_TEXT, COLORS  # noqa: E402
 
-SITE = "https://carmelvalleyhomesforsale.com"
+SITE = "https://www.carmelvalleyhomesforsale.com"
 HUB = "/carmel-valley-neighborhoods/"
 e = html.escape
 
