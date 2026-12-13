@@ -257,7 +257,12 @@ def size_groups(c, rows):
                 continue
             sizes = [r["living_area"] for r in g]
             rng = f"{min(sizes):,}&ndash;{max(sizes):,}" if max(sizes) > min(sizes) else f"{min(sizes):,}"
-            groups.append((p["plan"], f'Built at about {p["sqft_min"]:,} sq ft &middot; up to {p["beds"]} bed.'
+            if p.get("beds"):
+                beds = f'up to {p["beds"]} bed'
+            else:  # plan sheet gives no bedroom count: say what the MLS sales of this plan usually had
+                bc = [r["beds_total"] for r in g if r.get("beds_total")]
+                beds = f'usually {statistics.mode(bc)} bed' if bc else ""
+            groups.append((p["plan"], f'Built at about {p["sqft_min"]:,} sq ft' + (f' &middot; {beds}' if beds else '') + '.'
                            f'<br>Sales recorded at {rng} sq ft', g))
         if left:
             sizes = [r["living_area"] for r in left]
@@ -380,15 +385,27 @@ def render_floor_plans(c):
     def size(p):
         lo, hi = p["sqft_min"], p.get("sqft_max") or p["sqft_min"]
         return f"About {lo:,}" + (f"&ndash;{hi:,}" if hi != lo else "") + " sq ft"
-    rows = "\n".join(
-        f'        <tr><td><strong>{p["plan"]}</strong></td><td>{size(p)}</td><td>Up to {p["beds"]}</td>'
-        f'<td>{p["stories"]}</td><td>{main_floor(p)}</td></tr>' for p in fp["plans"])
+    # columns the plan sheets don't state for any plan are left out rather than shown empty
+    has_beds = any(p.get("beds") for p in fp["plans"])
+    has_stories = any(p.get("stories") for p in fp["plans"])
+    has_main = any(p.get("primary_on_main_floor") is not None or p.get("bedroom_on_main_floor") is not None for p in fp["plans"])
+    def row(p):
+        cells = [f'<td><strong>{p["plan"]}</strong></td>', f'<td>{size(p)}</td>']
+        if has_beds:
+            cells.append(f'<td>Up to {p["beds"]}</td>' if p.get("beds") else '<td>&mdash;</td>')
+        if has_stories:
+            cells.append(f'<td>{p["stories"]}</td>' if p.get("stories") else '<td>&mdash;</td>')
+        if has_main:
+            cells.append(f'<td>{main_floor(p)}</td>')
+        return '        <tr>' + ''.join(cells) + '</tr>'
+    rows = "\n".join(row(p) for p in fp["plans"])
+    head = '<th scope="col">Plan</th><th scope="col">Est. size</th>' + ('<th scope="col">Bedrooms</th>' if has_beds else '') \
+        + ('<th scope="col">Stories</th>' if has_stories else '') + ('<th scope="col">On the main floor</th>' if has_main else '')
     return (f'<!-- ============ FLOOR PLANS ============ -->\n<section class="floor-plans" id="floor-plans">\n  <div class="wrap">\n'
             f'    <div class="sec-head">\n      <div class="eyebrow">Floor Plans</div>\n      <h2>{fp["h2"]}</h2>\n    </div>\n'
             f'    <p class="glance-lede">{fp["intro"]}</p>\n'
             f'    <div class="sold-table-wrap" style="overflow-x:auto">\n      <table class="sold-table">\n'
-            f'        <thead><tr><th scope="col">Plan</th><th scope="col">Est. size</th><th scope="col">Bedrooms</th>'
-            f'<th scope="col">Stories</th><th scope="col">On the main floor</th></tr></thead>\n        <tbody>\n{rows}\n        </tbody>\n      </table>\n    </div>\n'
+            f'        <thead><tr>{head}</tr></thead>\n        <tbody>\n{rows}\n        </tbody>\n      </table>\n    </div>\n'
             f'    <p class="data-stamp">{fp["note"]}</p>\n  </div>\n</section>\n')
 
 
@@ -679,7 +696,8 @@ def build(slug):
         if not glance_n:
             by_size = False
     if by_size:
-        glance_h2 = f'What a {c["name"]} Home Costs by Size'
+        art = "an" if c["name"][:1].lower() in "aeiou" else "a"
+        glance_h2 = c["glance"].get("size_h2") or f'What {art} {c["name"]} Home Costs by Size'
         glance_lede = (f'{c["name"]} was built with {len(c["floor_plans"]["plans"])} floor plans. Each card shows the most recent sales of one plan, so you can compare like with like. '
                        f'Sales are matched to a plan by the size recorded on the MLS, which can differ a little from the builder&rsquo;s size.'
                        if mode == "plans" else
