@@ -1,0 +1,45 @@
+{
+  "reviewed": "2026-12-14",
+  "lead": "Ocean Air Elementary, on Canter Heights Drive, serves the southern edge of Carmel Valley: most of Torrey Hills plus Derby Hill and a few nearby tracts. Most homes here are four-bedroom tract houses from around 2000, a step down in size from the five-bedroom homes that dominate the Sage Canyon and Ashley Falls areas.",
+  "sections": [
+    {
+      "h2": "The homes in the Ocean Air attendance area",
+      "paras": [
+        "The bulk of recent sales came from Torrey Hills tracts such as Trilogy, Sands, Torrey Woods Estates, Sansonnet and Greenbriar, along with Derby Hill. The typical home sold in the last year had about 2,900 sq ft and four bedrooms on a lot of roughly 7,000 sq ft.",
+        "Over the last 12 months, {n12} houses sold here at a median of {m12}, against {cv_m12} for Carmel Valley as a whole. The range ran from {lo} to {hi}, with the top sales coming from the few larger homes on bigger lots."
+      ]
+    },
+    {
+      "h2": "Parks, shopping and getting around",
+      "paras": [
+        "Ocean Air Community Park and Recreation Center, an 18.6-acre city park on Fairport Avenue, has two ballfields, two multipurpose fields and a recreation building, and it is the main park for families in this school area. Torrey Hills Neighborhood Park is close by as well.",
+        "Daily errands are covered by Torrey Hills Center, and the I-5 and SR-56 are a few minutes away, which is a big reason this area appeals to people working in Sorrento Valley, UTC and Torrey Pines Mesa."
+      ]
+    },
+    {
+      "h2": "Ocean Air or Torrey Hills Elementary?",
+      "paras": [
+        "Torrey Hills is split between Ocean Air and <a href=\"/torrey-hills-elementary-homes-for-sale/\">Torrey Hills Elementary</a>, and the two areas sit side by side with similar homes and prices. If you are set on one school, filter by address rather than by neighborhood name; see the <a href=\"/torrey-hills-homes-for-sale/\">Torrey Hills area guide</a> for how the neighborhood divides.",
+        "Homes sell quickly here: half of the sales in the last 12 months went under contract within about a week. Being ready to see a home on its first weekend matters."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "How much are homes near Ocean Air Elementary?",
+      "In the last 12 months, {n12} single-family homes in the Ocean Air attendance area sold at a median of {m12}, about {psf} per square foot. Sales ranged from {lo} to {hi}."
+    ],
+    [
+      "Which neighborhoods are zoned for Ocean Air Elementary?",
+      "Mostly Torrey Hills tracts, including Trilogy, Sands, Torrey Woods Estates, Sansonnet and Greenbriar, plus Derby Hill. Part of Torrey Hills goes to Torrey Hills Elementary instead, so confirm the address with the Del Mar Union School District."
+    ],
+    [
+      "What high school do Ocean Air students attend?",
+      "Torrey Pines High, in the San Dieguito Union High School District, with Canyon Crest Academy and San Dieguito Academy available by lottery. Middle school depends on the address."
+    ],
+    [
+      "How quickly are homes selling in the Ocean Air area?",
+      "The median home in the last 12 months sold in {dom} days, and about half went under contract within a week."
+    ]
+  ]
+}

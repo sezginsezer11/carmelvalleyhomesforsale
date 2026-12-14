@@ -20,6 +20,12 @@ TOOLS = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(TOOLS)
 sys.path.insert(0, TOOLS)
 from sold_data import size_cards, load_sales  # noqa: E402
+import guides  # noqa: E402
+
+
+def slug_of(path):
+    return path.strip('/').split('/')[-1]
+
 from schools import elementary_for, school_boundary, share_inside, DMUSD, DMUSD_URL, SDUHSD_URL  # noqa: E402
 from make_neighborhood import NEIGHBORHOOD_PAGES, SCHOOL_PAGES, AREA_PAGES, slug  # noqa: E402
 from build_communities_hub import load as load_communities, COLORS  # noqa: E402
@@ -141,6 +147,12 @@ def build(school):
         (f"How fast do homes sell in the {school} area?",
          f"Over the last 12 months, the median home sold in {round(dom)} days on market. Homes in sought-after school areas often go under contract in the first week."),
     ]
+    guide = guides.load(slug_of(path))
+    if guide:
+        p12 = [r["close_price"] for r in t12]
+        stats = {"m12": money(m12), "m12s": short(m12), "psf": money(psf), "n12": len(t12), "dom": round(dom),
+                 "cv_m12": money(cv_m12), "lo": money(min(p12)), "hi": money(max(p12)), "comms": len(inside)}
+        faqs = guides.faqs(guide, stats)
     faq_html = "\n".join(f'      <details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in faqs)
     ld = [
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -184,7 +196,8 @@ def build(school):
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous" referrerpolicy="no-referrer">
 <link rel="stylesheet" href="/assets/rs-embed.css?v=3">
 <script src="/assets/rs-embed.js?v=3" defer></script>
-<style>{css}
+<style>{css}{guides.CSS}
+  .hub-intro .lead{{font-size:16px;line-height:1.6;color:#3f4852;margin-top:10px;max-width:760px}}
 {x["css"]}
   /* ============ SCHOOL AREA ============ */
   .hub-intro{{padding:18px 0 4px}}
@@ -240,6 +253,7 @@ def build(school):
     <h1>{e(school)} Homes for Sale <span>{DMUSD}</span></h1>
     <p class="hub-stats">{len(inside)} neighborhoods{f" &middot; {map_homes:,}+ homes" if map_homes else ""} &middot; median {short(m12)}</p>
   </div>
+  {('<div class="wrap"><p class="lead">' + guides.fill(guide["lead"], stats) + '</p>' + guides.byline(guide) + '</div>') if guide else ""}
 </section>
 
 {x["html"]}
@@ -252,6 +266,8 @@ def build(school):
     <div class="fact"><div class="num">{round(dom)} days</div><div class="lbl">On market, last 12 mo</div></div>
   </div>
 </section>
+
+{guides.sections_html(guide, stats) if guide else ""}
 
 <section class="listings" id="listings" style="padding-top:12px;padding-bottom:16px">
   <div class="wrap">

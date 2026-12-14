@@ -1,12 +1,16 @@
 # Homes for Sale in the Sage Canyon Elementary Area | Carmel Valley 92130
 
-> Carmel Valley houses in the Sage Canyon Elementary attendance area: 12-month median $3.12M, neighborhoods in the boundary, sold prices and a map.
+> Carmel Valley houses in the Sage Canyon Elementary attendance area: 12-month median $3.11M, neighborhoods in the boundary, sold prices and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/
 
 ## Sage Canyon Elementary Homes for Sale Del Mar Union School District
 
-16 neighborhoods · 2,264+ homes · median $3.12M
+16 neighborhoods · 2,264+ homes · median $3.11M
+
+Sage Canyon Elementary sits on Harvest Run Drive on the south-east side of Carmel Valley, and its attendance area has some of the larger single-family homes among the Del Mar Union schools. Five bedrooms is the most common size sold here, and the area reaches from tracts like [Lexington](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/), Belmont and Steeplechase up to [Palacio Del Mar](https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/) and the western edge of Del Mar Mesa.
+
+By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
 ## Sage Canyon neighborhoods
 
@@ -26,10 +30,28 @@ The single-family neighborhoods inside the Sage Canyon Elementary attendance bou
 
 Dashed line: the Sage Canyon Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
 
-- **Median sale, last 12 mo:** $3.12M
-- **Sold, last 12 mo:** 37
-- **Per sq ft, last 12 mo:** $867
-- **On market, last 12 mo:** 9 days
+- **Median sale, last 12 mo:** $3.11M
+- **Sold, last 12 mo:** 36
+- **Per sq ft, last 12 mo:** $873
+- **On market, last 12 mo:** 8 days
+
+## Who buys in the Sage Canyon area
+
+Most buyers here want room: a home office, a guest suite, a bedroom for every child, and often a bigger yard than a standard tract lot. The median home sold in the last 12 months had about 3,400 sq ft, and a meaningful share had six bedrooms or more.
+
+That size shows up in the price. The median sale over the last 12 months was $3,109,860, against $2,606,800 for all Carmel Valley houses, with sales running from $1,980,000 to $5,250,000. The low end is mostly smaller 1990s homes, several of them in Palacio Del Mar; the top end is the newer, larger homes in Meadows Del Mar, Alta Del Mar and Whitehorse, toward Del Mar Mesa.
+
+## The school and the park next door
+
+The school shares its block with Sage Canyon Neighborhood Park, which opened in 1998 and has 11.6 acres with four ballfields, five full basketball courts, sand volleyball and three play areas. For families in the surrounding tracts, school drop-off and weekend games can happen in the same place, often within walking distance.
+
+After Sage Canyon, students go on to a San Dieguito Union middle school that depends on the address, then Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy open by lottery.
+
+## What to check before you buy here
+
+The attendance line does not follow neighborhood names. A few tracts are split, and some homes that look close to the school are assigned elsewhere, so confirm the exact address with the Del Mar Union locator before writing an offer.
+
+Homes in this area range from about 1996 to 2011 construction for most sales, so the age of the roof, HVAC and windows varies a lot from street to street. Many homes also carry an HOA and a Mello-Roos line; check the tax bill and HOA documents on every listing.
 
 ## Carmel Valley houses for sale now
 
@@ -43,10 +65,10 @@ This search shows all of 92130. Ask me which listings are inside the Sage Canyon
 |---|---|---|
 | [Lexington](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/) | 10 | $3.1M–$3.7M |
 | [Palacio Del Mar](https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/) | 10 | $1.98M–$2.43M |
-| Alta Del Mar | 3 | $4.21M–$5.1M |
 | Belmont | 3 | $2.5M–$3.1M |
 | Meadows Del Mar | 3 | $3.63M–$4.75M |
 | Steeplechase | 3 | $2.28M–$2.42M |
+| Alta Del Mar | 2 | $4.5M–$5.1M |
 | Derby Hill | 2 | $3.23M–$4.1M |
 | Carriage Run | 1 | $2.13M |
 | Whitehorse | 1 | $4.6M |
@@ -83,9 +105,9 @@ From where homes sold in the last 12 months. 1 more sales had no neighborhood na
 
 **$3.63M–$5.25M**
 
-6 sales · about $811/sq ft · last sold $5.25M, Aug 2026
+5 sales · about $742/sq ft · last sold $5.25M, Aug 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 4, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
 
 ## Recently sold in the Sage Canyon area
 
@@ -126,25 +148,25 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 ## Sage Canyon Elementary Area Homes: Common Questions
 
-### How much does a house in the Sage Canyon Elementary area cost?
+### What do homes near Sage Canyon Elementary cost?
 
-In the last 12 months, 37 single-family homes in the Sage Canyon Elementary attendance area sold at a median of $3,118,896 (about $867 per sq ft), versus $2,608,400 for all Carmel Valley houses. They sold for between $1,980,000 and $5,250,000.
+Over the last 12 months, 36 single-family homes in the Sage Canyon attendance area sold, at a median of $3,109,860 (about $873 per square foot). Prices ran from $1,980,000 to $5,250,000.
 
-### Which neighborhoods are in the Sage Canyon Elementary area?
+### Which neighborhoods go to Sage Canyon Elementary?
 
-Based on where homes have sold, the area includes Palacio Del Mar, Belmont, Lexington, Meadows Del Mar, Steeplechase, Alta Del Mar, Derby Hill, Breakers, and more. Palacio Del Mar has had the most sales. Boundaries can split a neighborhood, so check the exact address.
+Based on recent sales, the largest are Palacio Del Mar, Belmont, Lexington, Meadows Del Mar and Steeplechase, plus parts of a few others. Boundaries can split a neighborhood, so check the exact address with the district.
 
-### What middle and high school go with Sage Canyon Elementary?
+### Are homes in the Sage Canyon area bigger than elsewhere in Carmel Valley?
 
-High school is Torrey Pines High (San Dieguito Union HSD); Canyon Crest Academy and San Dieguito Academy are available by lottery. Middle school depends on the address, so confirm it with San Dieguito Union HSD.
+Generally, yes. The typical home sold in the last year had about 3,400 sq ft and five bedrooms, larger than most Carmel Valley school areas.
 
-### How do I confirm a home is in the Sage Canyon Elementary boundary?
+### Where do Sage Canyon students go for middle and high school?
 
-Use the Del Mar Union School District school locator with the exact address before you make an offer. Boundaries change, and this map is for research only.
+Middle school depends on the address, in the San Dieguito Union High School District. High school is Torrey Pines High, and Canyon Crest Academy and San Dieguito Academy are open by lottery.
 
-### How fast do homes sell in the Sage Canyon Elementary area?
+### How fast do homes sell in the Sage Canyon area?
 
-Over the last 12 months, the median home sold in 9 days on market. Homes in sought-after school areas often go under contract in the first week.
+The median home in the last 12 months sold in 8 days, and many well-priced homes go under contract in the first week.
 
 ## Looking in the Sage Canyon Area?
 

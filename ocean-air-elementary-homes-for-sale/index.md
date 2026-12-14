@@ -1,12 +1,16 @@
 # Homes for Sale in the Ocean Air Elementary Area | Carmel Valley 92130
 
-> Carmel Valley houses in the Ocean Air Elementary attendance area: 12-month median $2.7M, neighborhoods in the boundary, sold prices and a map.
+> Carmel Valley houses in the Ocean Air Elementary attendance area: 12-month median $2.72M, neighborhoods in the boundary, sold prices and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/
 
 ## Ocean Air Elementary Homes for Sale Del Mar Union School District
 
-10 neighborhoods · 1,134+ homes · median $2.7M
+10 neighborhoods · 1,134+ homes · median $2.72M
+
+Ocean Air Elementary, on Canter Heights Drive, serves the southern edge of Carmel Valley: most of Torrey Hills plus Derby Hill and a few nearby tracts. Most homes here are four-bedroom tract houses from around 2000, a step down in size from the five-bedroom homes that dominate the Sage Canyon and Ashley Falls areas.
+
+By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
 ## Ocean Air neighborhoods
 
@@ -22,10 +26,28 @@ The single-family neighborhoods inside the Ocean Air Elementary attendance bound
 
 Dashed line: the Ocean Air Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
 
-- **Median sale, last 12 mo:** $2.7M
-- **Sold, last 12 mo:** 19
-- **Per sq ft, last 12 mo:** $861
+- **Median sale, last 12 mo:** $2.72M
+- **Sold, last 12 mo:** 18
+- **Per sq ft, last 12 mo:** $867
 - **On market, last 12 mo:** 8 days
+
+## The homes in the Ocean Air attendance area
+
+The bulk of recent sales came from Torrey Hills tracts such as Trilogy, Sands, Torrey Woods Estates, Sansonnet and Greenbriar, along with Derby Hill. The typical home sold in the last year had about 2,900 sq ft and four bedrooms on a lot of roughly 7,000 sq ft.
+
+Over the last 12 months, 18 houses sold here at a median of $2,723,000, against $2,606,800 for Carmel Valley as a whole. The range ran from $1,600,667 to $4,800,000, with the top sales coming from the few larger homes on bigger lots.
+
+## Parks, shopping and getting around
+
+Ocean Air Community Park and Recreation Center, an 18.6-acre city park on Fairport Avenue, has two ballfields, two multipurpose fields and a recreation building, and it is the main park for families in this school area. Torrey Hills Neighborhood Park is close by as well.
+
+Daily errands are covered by Torrey Hills Center, and the I-5 and SR-56 are a few minutes away, which is a big reason this area appeals to people working in Sorrento Valley, UTC and Torrey Pines Mesa.
+
+## Ocean Air or Torrey Hills Elementary?
+
+Torrey Hills is split between Ocean Air and [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/), and the two areas sit side by side with similar homes and prices. If you are set on one school, filter by address rather than by neighborhood name; see the [Torrey Hills area guide](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) for how the neighborhood divides.
+
+Homes sell quickly here: half of the sales in the last 12 months went under contract within about a week. Being ready to see a home on its first weekend matters.
 
 ## Carmel Valley houses for sale now
 
@@ -37,7 +59,7 @@ This search shows all of 92130. Ask me which listings are inside the Ocean Air b
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| Sands | 5 | $1.84M–$2.22M |
+| Sands | 4 | $1.84M–$2.22M |
 | Gables | 2 | $2.7M–$2.83M |
 | Monte Claire | 2 | $2.97M–$3.14M |
 | Sansonnet | 2 | $2.56M–$2.96M |
@@ -55,7 +77,7 @@ From where homes sold in the last 12 months. 2 more sales had no neighborhood na
 
 **$1.84M–$3.54M**
 
-10 sales · about $934/sq ft · last sold $1.87M, Nov 2026
+9 sales · about $934/sq ft · last sold $1.87M, Nov 2026
 
 ### 3,000–4,000 sq ft
 
@@ -63,7 +85,7 @@ From where homes sold in the last 12 months. 2 more sales had no neighborhood na
 
 7 sales · about $855/sq ft · last sold $2.97M, Oct 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 4, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
 
 ## Recently sold in the Ocean Air area
 
@@ -104,25 +126,21 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 ## Ocean Air Elementary Area Homes: Common Questions
 
-### How much does a house in the Ocean Air Elementary area cost?
+### How much are homes near Ocean Air Elementary?
 
-In the last 12 months, 19 single-family homes in the Ocean Air Elementary attendance area sold at a median of $2,701,000 (about $861 per sq ft), versus $2,608,400 for all Carmel Valley houses. They sold for between $1,600,667 and $4,800,000.
+In the last 12 months, 18 single-family homes in the Ocean Air attendance area sold at a median of $2,723,000, about $867 per square foot. Sales ranged from $1,600,667 to $4,800,000.
 
-### Which neighborhoods are in the Ocean Air Elementary area?
+### Which neighborhoods are zoned for Ocean Air Elementary?
 
-Based on where homes have sold, the area includes Trilogy, Sands, Derby Hill, Torrey Woods Estates, Sansonnet, Greenbriar, Monte Claire, Montecito, and more. Trilogy has had the most sales. Boundaries can split a neighborhood, so check the exact address.
+Mostly Torrey Hills tracts, including Trilogy, Sands, Torrey Woods Estates, Sansonnet and Greenbriar, plus Derby Hill. Part of Torrey Hills goes to Torrey Hills Elementary instead, so confirm the address with the Del Mar Union School District.
 
-### What middle and high school go with Ocean Air Elementary?
+### What high school do Ocean Air students attend?
 
-High school is Torrey Pines High (San Dieguito Union HSD); Canyon Crest Academy and San Dieguito Academy are available by lottery. Middle school depends on the address, so confirm it with San Dieguito Union HSD.
+Torrey Pines High, in the San Dieguito Union High School District, with Canyon Crest Academy and San Dieguito Academy available by lottery. Middle school depends on the address.
 
-### How do I confirm a home is in the Ocean Air Elementary boundary?
+### How quickly are homes selling in the Ocean Air area?
 
-Use the Del Mar Union School District school locator with the exact address before you make an offer. Boundaries change, and this map is for research only.
-
-### How fast do homes sell in the Ocean Air Elementary area?
-
-Over the last 12 months, the median home sold in 8 days on market. Homes in sought-after school areas often go under contract in the first week.
+The median home in the last 12 months sold in 8 days, and about half went under contract within a week.
 
 ## Looking in the Ocean Air Area?
 

@@ -1,0 +1,49 @@
+{
+  "reviewed": "2026-12-14",
+  "lead": "Sage Canyon Elementary sits on Harvest Run Drive on the south-east side of Carmel Valley, and its attendance area has some of the larger single-family homes among the Del Mar Union schools. Five bedrooms is the most common size sold here, and the area reaches from tracts like <a href=\"/lexington-carmel-valley-homes-for-sale/\">Lexington</a>, Belmont and Steeplechase up to <a href=\"/palacio-del-mar-carmel-valley/\">Palacio Del Mar</a> and the western edge of Del Mar Mesa.",
+  "sections": [
+    {
+      "h2": "Who buys in the Sage Canyon area",
+      "paras": [
+        "Most buyers here want room: a home office, a guest suite, a bedroom for every child, and often a bigger yard than a standard tract lot. The median home sold in the last 12 months had about 3,400 sq ft, and a meaningful share had six bedrooms or more.",
+        "That size shows up in the price. The median sale over the last 12 months was {m12}, against {cv_m12} for all Carmel Valley houses, with sales running from {lo} to {hi}. The low end is mostly smaller 1990s homes, several of them in Palacio Del Mar; the top end is the newer, larger homes in Meadows Del Mar, Alta Del Mar and Whitehorse, toward Del Mar Mesa."
+      ]
+    },
+    {
+      "h2": "The school and the park next door",
+      "paras": [
+        "The school shares its block with Sage Canyon Neighborhood Park, which opened in 1998 and has 11.6 acres with four ballfields, five full basketball courts, sand volleyball and three play areas. For families in the surrounding tracts, school drop-off and weekend games can happen in the same place, often within walking distance.",
+        "After Sage Canyon, students go on to a San Dieguito Union middle school that depends on the address, then Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy open by lottery."
+      ]
+    },
+    {
+      "h2": "What to check before you buy here",
+      "paras": [
+        "The attendance line does not follow neighborhood names. A few tracts are split, and some homes that look close to the school are assigned elsewhere, so confirm the exact address with the Del Mar Union locator before writing an offer.",
+        "Homes in this area range from about 1996 to 2011 construction for most sales, so the age of the roof, HVAC and windows varies a lot from street to street. Many homes also carry an HOA and a Mello-Roos line; check the tax bill and HOA documents on every listing."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "What do homes near Sage Canyon Elementary cost?",
+      "Over the last 12 months, {n12} single-family homes in the Sage Canyon attendance area sold, at a median of {m12} (about {psf} per square foot). Prices ran from {lo} to {hi}."
+    ],
+    [
+      "Which neighborhoods go to Sage Canyon Elementary?",
+      "Based on recent sales, the largest are Palacio Del Mar, Belmont, Lexington, Meadows Del Mar and Steeplechase, plus parts of a few others. Boundaries can split a neighborhood, so check the exact address with the district."
+    ],
+    [
+      "Are homes in the Sage Canyon area bigger than elsewhere in Carmel Valley?",
+      "Generally, yes. The typical home sold in the last year had about 3,400 sq ft and five bedrooms, larger than most Carmel Valley school areas."
+    ],
+    [
+      "Where do Sage Canyon students go for middle and high school?",
+      "Middle school depends on the address, in the San Dieguito Union High School District. High school is Torrey Pines High, and Canyon Crest Academy and San Dieguito Academy are open by lottery."
+    ],
+    [
+      "How fast do homes sell in the Sage Canyon area?",
+      "The median home in the last 12 months sold in {dom} days, and many well-priced homes go under contract in the first week."
+    ]
+  ]
+}

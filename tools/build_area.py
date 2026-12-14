@@ -28,6 +28,7 @@ from sold_data import size_cards, load_sales, AREA_LABELS  # noqa: E402
 from schools import _placemarks, _inside, elementary_for, DMUSD_URL, SDUHSD_URL  # noqa: E402
 from make_neighborhood import NEIGHBORHOOD_PAGES, SCHOOL_PAGES, slug  # noqa: E402
 from build_communities_hub import load as load_hub, AREA_TEXT, COLORS  # noqa: E402
+import guides  # noqa: E402
 
 SITE = "https://www.carmelvalleyhomesforsale.com"
 HUB = "/carmel-valley-neighborhoods/"
@@ -220,6 +221,12 @@ def build(key, shapes, hub_comms, all_rows):
         faqs.insert(3, (f"Do homes in {label} pay Mello-Roos?", NOTES[key][0]))
     if hoa_faq:
         faqs.insert(3, hoa_faq)
+    guide = guides.load(path.strip("/"))
+    if guide:
+        p12 = [r["close_price"] for r in t12]
+        stats = {"m12": money(m12), "m12s": short(m12), "psf": money(psf), "n12": len(t12), "dom": round(dom),
+                 "cv_m12": money(cv_m12), "lo": money(min(p12)), "hi": money(max(p12)), "comms": len(comms)}
+        faqs = guides.faqs(guide, stats)
     faq_html = "\n".join(f'      <details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in faqs)
     ld = [
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -270,7 +277,7 @@ def build(key, shapes, hub_comms, all_rows):
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous" referrerpolicy="no-referrer">
 <link rel="stylesheet" href="/assets/rs-embed.css?v=3">
 <script src="/assets/rs-embed.js?v=3" defer></script>
-<style>{css}
+<style>{css}{guides.CSS}
   /* ============ AREA PAGE ============ */
   .ar-hero{{padding:28px 0 8px}}
   .ar-hero .eyebrow{{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--lake);background:#e6f0f6;padding:5px 12px;border-radius:6px;font-weight:700;margin-bottom:12px}}
@@ -340,7 +347,8 @@ def build(key, shapes, hub_comms, all_rows):
   <div class="wrap">
     <span class="eyebrow"><i></i>Carmel Valley &middot; San Diego 92130</span>
     <h1>{e(h1)}</h1>
-    <p>{e(AREA_TEXT.get(key, ""))}</p>
+    <p>{guides.fill(guide["lead"], stats) if guide else e(AREA_TEXT.get(key, ""))}</p>
+    {guides.byline(guide) if guide else ""}
   </div>
 </section>
 
@@ -352,6 +360,8 @@ def build(key, shapes, hub_comms, all_rows):
     <div class="fact"><div class="num">{round(dom)} days</div><div class="lbl">On market, last 12 mo</div></div>
   </div>
 </section>
+
+{guides.sections_html(guide, stats) if guide else ""}
 
 <section id="map-section" style="padding-top:28px;padding-bottom:20px">
   <div class="wrap">

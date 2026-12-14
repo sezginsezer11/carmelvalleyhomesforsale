@@ -1,0 +1,51 @@
+{
+  "reviewed": "2026-12-14",
+  "lead": "Torrey Hills sits on its own south of the SR-56, between Carmel Valley and Sorrento Valley, and almost all of it was built in one burst around 1998 to 2002. That makes it one of the more uniform parts of 92130: mostly four-bedroom houses of about 2,900 sq ft on lots near 6,500 sq ft, in small tracts like Trilogy, Sands, Torrey View and Sansonnet. Not to be confused with Torrey Highlands, which is on the far east side near Del Sur.",
+  "sections": [
+    {
+      "h2": "What daily life looks like in Torrey Hills",
+      "paras": [
+        "Torrey Hills is cut off from the rest of Carmel Valley by the SR-56 and the canyons around it, so it feels like its own small town. Carmel Mountain Road is the main way through, and most streets off it are quiet tract loops.",
+        "Errands stay close: Torrey Hills Center and the smaller Torrey Corner sit at the neighborhood's edge, and Torrey Hills Neighborhood Park on Calle Mejillones has 15 acres with two ballfields, two multipurpose fields and a basketball court. On West Ocean Air Drive, the small Coast View Mini-Park adds a fitness circuit. For bigger shopping and restaurants, Del Mar Highlands Town Center and One Paseo are a short drive north across the freeway.",
+        "The location is the other draw. The I-5 and SR-56 junction is minutes away, which matters if you commute to Sorrento Valley, UTC or Torrey Pines Mesa."
+      ]
+    },
+    {
+      "h2": "The homes: what you get for the money",
+      "paras": [
+        "Over the last 12 months, {n12} houses in Torrey Hills sold, at a median of {m12}, close to the {cv_m12} median for Carmel Valley as a whole. You get less house than in the five-bedroom parts of Carmel Valley, but a newer build than most of the 1980s tracts, and a shorter drive to the I-5.",
+        "The tracts were built close together in time, so floor plans repeat and comparable sales are easy to find. That helps both sides of a deal: buyers can check a price against a near-identical house down the street, and sellers can price with confidence. The flip side is that a home that has been remodeled needs to show it clearly, because the market will compare it to the original version of the same plan.",
+        "A little over half of the homes sold here in the last five years listed an HOA, and a similar share showed a Mello-Roos line, depending on the tract. Check both on each listing; the tax bill and the HOA documents have the current amounts."
+      ]
+    },
+    {
+      "h2": "Schools in Torrey Hills: two elementary areas",
+      "paras": [
+        "Torrey Hills is split between two Del Mar Union elementary schools. Roughly six in ten recent sales were in the <a href=\"/ocean-air-elementary-homes-for-sale/\">Ocean Air Elementary</a> area and the rest in the <a href=\"/torrey-hills-elementary-homes-for-sale/\">Torrey Hills Elementary</a> area, and the line runs between tracts, so two homes a few blocks apart can go to different schools. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy open by lottery.",
+        "If a specific elementary school matters to you, check the exact address with the district before you write an offer."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "What do houses in Torrey Hills sell for?",
+      "In the last 12 months, {n12} single-family homes in Torrey Hills sold, at a median of {m12} and about {psf} per square foot. The lowest sale was {lo} and the highest {hi}."
+    ],
+    [
+      "Is Torrey Hills the same as Torrey Highlands?",
+      "No. Torrey Hills is the small valley south of the SR-56 near the I-5, built mostly around 1998 to 2002. Torrey Highlands is on the east side of Carmel Valley near Del Sur, with a different mix of homes."
+    ],
+    [
+      "Which elementary school serves Torrey Hills?",
+      "Either Ocean Air Elementary or Torrey Hills Elementary, both in the Del Mar Union School District. It depends on the street, so confirm the address with the district. High school is Torrey Pines High."
+    ],
+    [
+      "How quickly do Torrey Hills homes sell?",
+      "The median home in the last 12 months went under contract in {dom} days. Well-priced four-bedroom homes in the popular tracts often go faster."
+    ],
+    [
+      "Do Torrey Hills homes have HOA fees or Mello-Roos?",
+      "Many do, but not all; it depends on the tract. Check the HOA documents and the property tax bill on each listing for the current amounts."
+    ]
+  ]
+}

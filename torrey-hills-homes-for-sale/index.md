@@ -1,6 +1,6 @@
 # Torrey Hills Homes for Sale | Carmel Valley, San Diego 92130
 
-> Torrey Hills single-family homes in Carmel Valley: 12-month median $2.53M, 17 neighborhoods, sold prices, schools and a map.
+> Torrey Hills single-family homes in Carmel Valley: 12-month median $2.56M, 17 neighborhoods, sold prices, schools and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/
 
@@ -8,12 +8,36 @@ Source page: https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sal
 
 ## Torrey Hills Homes for Sale
 
-A self-contained valley south of the SR-56 with its own parks and shopping, and homes from the late 1990s and 2000s.
+Torrey Hills sits on its own south of the SR-56, between Carmel Valley and Sorrento Valley, and almost all of it was built in one burst around 1998 to 2002. That makes it one of the more uniform parts of 92130: mostly four-bedroom houses of about 2,900 sq ft on lots near 6,500 sq ft, in small tracts like Trilogy, Sands, Torrey View and Sansonnet. Not to be confused with Torrey Highlands, which is on the far east side near Del Sur.
 
-- **Median sale, last 12 mo:** $2.53M
-- **Sold, last 12 mo:** 26
+By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
+
+- **Median sale, last 12 mo:** $2.56M
+- **Sold, last 12 mo:** 25
 - **Neighborhoods:** 17
-- **On market, last 12 mo:** 12 days
+- **On market, last 12 mo:** 10 days
+
+## What daily life looks like in Torrey Hills
+
+Torrey Hills is cut off from the rest of Carmel Valley by the SR-56 and the canyons around it, so it feels like its own small town. Carmel Mountain Road is the main way through, and most streets off it are quiet tract loops.
+
+Errands stay close: Torrey Hills Center and the smaller Torrey Corner sit at the neighborhood's edge, and Torrey Hills Neighborhood Park on Calle Mejillones has 15 acres with two ballfields, two multipurpose fields and a basketball court. On West Ocean Air Drive, the small Coast View Mini-Park adds a fitness circuit. For bigger shopping and restaurants, Del Mar Highlands Town Center and One Paseo are a short drive north across the freeway.
+
+The location is the other draw. The I-5 and SR-56 junction is minutes away, which matters if you commute to Sorrento Valley, UTC or Torrey Pines Mesa.
+
+## The homes: what you get for the money
+
+Over the last 12 months, 25 houses in Torrey Hills sold, at a median of $2,560,000, close to the $2,606,800 median for Carmel Valley as a whole. You get less house than in the five-bedroom parts of Carmel Valley, but a newer build than most of the 1980s tracts, and a shorter drive to the I-5.
+
+The tracts were built close together in time, so floor plans repeat and comparable sales are easy to find. That helps both sides of a deal: buyers can check a price against a near-identical house down the street, and sellers can price with confidence. The flip side is that a home that has been remodeled needs to show it clearly, because the market will compare it to the original version of the same plan.
+
+A little over half of the homes sold here in the last five years listed an HOA, and a similar share showed a Mello-Roos line, depending on the tract. Check both on each listing; the tax bill and the HOA documents have the current amounts.
+
+## Schools in Torrey Hills: two elementary areas
+
+Torrey Hills is split between two Del Mar Union elementary schools. Roughly six in ten recent sales were in the [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) area and the rest in the [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) area, and the line runs between tracts, so two homes a few blocks apart can go to different schools. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy open by lottery.
+
+If a specific elementary school matters to you, check the exact address with the district before you write an offer.
 
 ## Torrey Hills neighborhoods on the map
 
@@ -29,12 +53,12 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| Sands — 107 homes · built 1999–2000 | 5 | $1.84M–$2.22M |
+| Sands — 107 homes · built 1999–2000 | 4 | $1.84M–$2.22M |
 | Torrey View — 121 homes · built 1997–1999 | 3 | $1.95M–$2.6M |
 | Torrey Woods Estates — 93 homes · built 2001–2003 | 2 | $2.75M–$2.84M |
 | Sansonnet — 183 homes · built 2000 | 2 | $2.56M–$2.96M |
-| Monte Claire — 50 homes · built 2000–2001 | 2 | $2.97M–$3.14M |
 | Gables — 44 homes · built 2001–2003 | 2 | $2.7M–$2.83M |
+| Monte Claire — 50 homes · built 2000–2001 | 2 | $2.97M–$3.14M |
 | Trilogy — 189 homes · built 1996–1999 | 1 | $1.6M |
 | Greenbriar — 107 homes · built 2001–2003 | 1 | $2.1M |
 | St. Augustine — 108 homes · built 2000–2001 | 1 | $2.5M |
@@ -53,7 +77,7 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 
 **$1.84M–$3.54M**
 
-15 sales · about $897/sq ft · last sold $1.87M, Nov 2026
+14 sales · about $917/sq ft · last sold $1.87M, Nov 2026
 
 ### 3,000–4,000 sq ft
 
@@ -61,12 +85,12 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 
 9 sales · about $804/sq ft · last sold $2.97M, Oct 2026
 
-26 single-family sales inside Torrey Hills, last 12 months, as of December 4, 2026.
+25 single-family sales inside Torrey Hills, last 12 months, as of December 14, 2026.
 
 ## Elementary schools
 
-- [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) — 63% of sales
-- [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) — 37% of sales
+- [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) — 62% of sales
+- [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) — 38% of sales
 
 Share of the last 5 years of sales inside each attendance area. High school is Torrey Pines High; Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with [Del Mar Union](https://www.dmusd.org/Page/191), Solana Beach SD or [San Dieguito Union HSD](https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/).
 
@@ -87,25 +111,25 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 ## Torrey Hills Homes: Common Questions
 
-### How much does a house in Torrey Hills cost?
+### What do houses in Torrey Hills sell for?
 
-In the last 12 months, 26 single-family homes in Torrey Hills sold at a median of $2,527,500 (about $864 per sq ft), below the Carmel Valley median of $2,608,400. They sold for between $1,600,667 and $4,800,000.
+In the last 12 months, 25 single-family homes in Torrey Hills sold, at a median of $2,560,000 and about $868 per square foot. The lowest sale was $1,600,667 and the highest $4,800,000.
 
-### Which neighborhoods are in Torrey Hills?
+### Is Torrey Hills the same as Torrey Highlands?
 
-Torrey Hills has 17 single-family neighborhoods, including Sands, Torrey View, Torrey Woods Estates, Sansonnet, Monte Claire, Gables. Among those with at least three sales in the last 12 months, Sands had the lowest median ($1.87M) and Torrey View the highest ($2.44M).
+No. Torrey Hills is the small valley south of the SR-56 near the I-5, built mostly around 1998 to 2002. Torrey Highlands is on the east side of Carmel Valley near Del Sur, with a different mix of homes.
 
-### How old are the homes in Torrey Hills?
+### Which elementary school serves Torrey Hills?
 
-Homes that sold in the last 5 years were built between 1978 and 2015, with a median year of 2000.
+Either Ocean Air Elementary or Torrey Hills Elementary, both in the Del Mar Union School District. It depends on the street, so confirm the address with the district. High school is Torrey Pines High.
 
-### What schools serve Torrey Hills?
+### How quickly do Torrey Hills homes sell?
 
-Elementary school depends on the street: Ocean Air Elementary (63% of recent sales), Torrey Hills Elementary (37% of recent sales). High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with the district.
+The median home in the last 12 months went under contract in 10 days. Well-priced four-bedroom homes in the popular tracts often go faster.
 
-### How fast do homes sell in Torrey Hills?
+### Do Torrey Hills homes have HOA fees or Mello-Roos?
 
-Over the last 12 months, the median home sold in 12 days on market.
+Many do, but not all; it depends on the tract. Check the HOA documents and the property tax bill on each listing for the current amounts.
 
 ## Looking in Torrey Hills?
 
