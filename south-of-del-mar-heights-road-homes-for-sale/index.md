@@ -8,12 +8,32 @@ Source page: https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-r
 
 ## South of Del Mar Heights Road Homes for Sale
 
-The original heart of Carmel Valley: mature trees, parks and walking paths, with homes from the late 1980s and 1990s close to Del Mar Highlands Town Center.
+South of Del Mar Heights Road is the busiest of Carmel Valley's established areas for single-family sales, and the one most people picture: late-1980s and 1990s tracts like Sonoma, Cantamar, Del Mar Place, San Remo, Seabridge and Creek Park, laid out around parks, bike paths and Del Mar Highlands Town Center.
+
+By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
 - **Median sale, last 12 mo:** $2.34M
 - **Sold, last 12 mo:** 45
 - **Neighborhoods:** 25
 - **On market, last 12 mo:** 9 days
+
+## The widest choice in Carmel Valley
+
+With 45 single-family sales in the last 12 months, only the much newer Pacific Highlands Ranch sees more homes change hands, and the range of sizes here is wide. Three, four and five bedrooms all sell in good numbers, from about 2,000 to 4,100 sq ft.
+
+That range shows in prices. The median was $2,335,000, below the $2,606,800 Carmel Valley median, with sales from $1,490,000 for an original 1985 home in the Pines to $3,835,000 for a large late-1990s home. For buyers, this is often the best place to find a first Carmel Valley house; for move-up buyers, Sonoma, Amador and Private Collection have the larger plans.
+
+## Parks, paths and shopping
+
+Carmel Valley Community Park and Recreation Center covers 18.7 acres, and Carmel Del Mar and Carmel Creek neighborhood parks add more than 11 acres each. Smaller parks are scattered through the tracts, and the Carmel Mission Trail and Carmel Del Mar bike path link many of them.
+
+Del Mar Highlands Town Center, Piazza Carmel and Carmel Country Plaza handle most errands without getting on a freeway, and the I-5 and SR-56 are close for commuting.
+
+## Schools and costs
+
+Elementary school depends on the street. Recent sales split between [Ashley Falls](https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/), Carmel Del Mar and [Sycamore Ridge](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) in the Del Mar Union district, and Solana Beach School District schools for many of the rest. High school is Torrey Pines High.
+
+Few homes here have an HOA (fewer than one in ten recent sales listed one), and about a third showed a Mello-Roos line. Many homes are now 25 to 40 years old, so inspection findings and remodel quality matter as much as the price.
 
 ## South of Del Mar Heights Road neighborhoods on the map
 
@@ -47,11 +67,11 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 | Triple Crown — 41 homes · built 2002 | 1 | $3.08M |
 | Huntington Heights — 132 homes · built 1996–1998 | — | — |
 | Granada — 73 homes · built 1991–1994 | — | — |
-| Wild Horse — 55 homes · built 2000–2002 | — | — |
 | Heights — 566 homes · built 1988–1989 | — | — |
-| Palma Del Mar — 78 homes · built 1998–1999 | — | — |
+| Wild Horse — 55 homes · built 2000–2002 | — | — |
 | Bayshore — 149 homes · built 1986–1987 | — | — |
 | Carmel Village — 51 homes · built 2000 | — | — |
+| Palma Del Mar — 78 homes · built 1998–1999 | — | — |
 | Promontory — 190 homes · built 1998 | — | — |
 | Verona — 8 homes | — | — |
 
@@ -81,14 +101,14 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 
 6 sales · about $799/sq ft · last sold $3.44M, Sep 2026
 
-45 single-family sales inside South of Del Mar Heights Road, last 12 months, as of December 4, 2026.
+45 single-family sales inside South of Del Mar Heights Road, last 12 months, as of December 14, 2026.
 
 ## Elementary schools
 
-- [Ashley Falls Elementary](https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) — 41% of sales
+- [Ashley Falls Elementary](https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) — 40% of sales
 - Carmel Del Mar Elementary — 19% of sales
 - [Sycamore Ridge Elementary](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 6% of sales
-- Other schools, mostly Solana Beach School District — 34% of sales
+- Other schools, mostly Solana Beach School District — 35% of sales
 
 Share of the last 5 years of sales inside each attendance area. High school is Torrey Pines High; Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with [Del Mar Union](https://www.dmusd.org/Page/191), Solana Beach SD or [San Dieguito Union HSD](https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/).
 
@@ -109,25 +129,25 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 ## South of Del Mar Heights Road Homes: Common Questions
 
-### How much does a house in South of Del Mar Heights Road cost?
+### What do houses south of Del Mar Heights Road sell for?
 
-In the last 12 months, 45 single-family homes in South of Del Mar Heights Road sold at a median of $2,335,000 (about $892 per sq ft), below the Carmel Valley median of $2,608,400. They sold for between $1,490,000 and $3,835,000.
+In the last 12 months, 45 single-family homes sold at a median of $2,335,000, about $892 per square foot, ranging from $1,490,000 to $3,835,000.
 
-### Which neighborhoods are in South of Del Mar Heights Road?
+### Which neighborhoods are south of Del Mar Heights Road?
 
-South of Del Mar Heights Road has 25 single-family neighborhoods, including Cantamar, Sonoma, San Remo, Del Mar Place, Seabridge, Palisades. Among those with at least three sales in the last 12 months, San Remo had the lowest median ($1.92M) and Sonoma the highest ($3M).
+The largest by number of sales are Sonoma, Cantamar, Del Mar Place, San Remo, Seabridge, Creek Park, Pines, Palisades and Huntington Heights, among about two dozen tracts.
 
-### How old are the homes in South of Del Mar Heights Road?
+### Which elementary schools serve this area?
 
-Homes that sold in the last 5 years were built between 1984 and 2002, with a median year of 1993.
+It depends on the street: Ashley Falls, Carmel Del Mar or Sycamore Ridge in the Del Mar Union School District, or a Solana Beach School District school for many other homes. Confirm by address.
 
-### What schools serve South of Del Mar Heights Road?
+### Do homes south of Del Mar Heights Road have HOA fees or Mello-Roos?
 
-Elementary school depends on the street: Ashley Falls Elementary (41% of recent sales), Carmel Del Mar Elementary (19% of recent sales), Sycamore Ridge Elementary (6% of recent sales), and Solana Beach School District schools for much of the rest. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with the district.
+Most have no HOA; fewer than one in ten recent sales listed one. About a third showed Mello-Roos. Check the tax bill and HOA documents on each listing.
 
-### How fast do homes sell in South of Del Mar Heights Road?
+### How old are the homes?
 
-Over the last 12 months, the median home sold in 9 days on market.
+Most were built between about 1986 and 1999.
 
 ## Looking in South of Del Mar Heights Road?
 

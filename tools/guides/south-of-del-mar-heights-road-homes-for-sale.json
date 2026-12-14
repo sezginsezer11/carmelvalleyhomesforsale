@@ -1,0 +1,49 @@
+{
+  "reviewed": "2026-12-14",
+  "lead": "South of Del Mar Heights Road is the busiest of Carmel Valley's established areas for single-family sales, and the one most people picture: late-1980s and 1990s tracts like Sonoma, Cantamar, Del Mar Place, San Remo, Seabridge and Creek Park, laid out around parks, bike paths and Del Mar Highlands Town Center.",
+  "sections": [
+    {
+      "h2": "The widest choice in Carmel Valley",
+      "paras": [
+        "With {n12} single-family sales in the last 12 months, only the much newer Pacific Highlands Ranch sees more homes change hands, and the range of sizes here is wide. Three, four and five bedrooms all sell in good numbers, from about 2,000 to 4,100 sq ft.",
+        "That range shows in prices. The median was {m12}, below the {cv_m12} Carmel Valley median, with sales from {lo} for an original 1985 home in the Pines to {hi} for a large late-1990s home. For buyers, this is often the best place to find a first Carmel Valley house; for move-up buyers, Sonoma, Amador and Private Collection have the larger plans."
+      ]
+    },
+    {
+      "h2": "Parks, paths and shopping",
+      "paras": [
+        "Carmel Valley Community Park and Recreation Center covers 18.7 acres, and Carmel Del Mar and Carmel Creek neighborhood parks add more than 11 acres each. Smaller parks are scattered through the tracts, and the Carmel Mission Trail and Carmel Del Mar bike path link many of them.",
+        "Del Mar Highlands Town Center, Piazza Carmel and Carmel Country Plaza handle most errands without getting on a freeway, and the I-5 and SR-56 are close for commuting."
+      ]
+    },
+    {
+      "h2": "Schools and costs",
+      "paras": [
+        "Elementary school depends on the street. Recent sales split between <a href=\"/ashley-falls-elementary-homes-for-sale/\">Ashley Falls</a>, Carmel Del Mar and <a href=\"/sycamore-ridge-elementary-homes-for-sale/\">Sycamore Ridge</a> in the Del Mar Union district, and Solana Beach School District schools for many of the rest. High school is Torrey Pines High.",
+        "Few homes here have an HOA (fewer than one in ten recent sales listed one), and about a third showed a Mello-Roos line. Many homes are now 25 to 40 years old, so inspection findings and remodel quality matter as much as the price."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "What do houses south of Del Mar Heights Road sell for?",
+      "In the last 12 months, {n12} single-family homes sold at a median of {m12}, about {psf} per square foot, ranging from {lo} to {hi}."
+    ],
+    [
+      "Which neighborhoods are south of Del Mar Heights Road?",
+      "The largest by number of sales are Sonoma, Cantamar, Del Mar Place, San Remo, Seabridge, Creek Park, Pines, Palisades and Huntington Heights, among about two dozen tracts."
+    ],
+    [
+      "Which elementary schools serve this area?",
+      "It depends on the street: Ashley Falls, Carmel Del Mar or Sycamore Ridge in the Del Mar Union School District, or a Solana Beach School District school for many other homes. Confirm by address."
+    ],
+    [
+      "Do homes south of Del Mar Heights Road have HOA fees or Mello-Roos?",
+      "Most have no HOA; fewer than one in ten recent sales listed one. About a third showed Mello-Roos. Check the tax bill and HOA documents on each listing."
+    ],
+    [
+      "How old are the homes?",
+      "Most were built between about 1986 and 1999."
+    ]
+  ]
+}

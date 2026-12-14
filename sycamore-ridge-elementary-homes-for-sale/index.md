@@ -8,6 +8,10 @@ Source page: https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-
 
 13 neighborhoods · 691+ homes · median $3.04M
 
+Sycamore Ridge Elementary, on Old Carmel Valley Road, serves the north-eastern corner of Carmel Valley where it meets Pacific Highlands Ranch and Del Mar Mesa. The homes are mostly from 2002 to 2008, in tracts like Soleil at Bordeaux, Bordeaux, Wild Horse, Hunt Club, The Preserve and Paso Fino, and many of them are large.
+
+By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
+
 ## Sycamore Ridge neighborhoods
 
 The single-family neighborhoods inside the Sycamore Ridge Elementary attendance boundary, grouped by area. Tap one to find it on the map.
@@ -30,6 +34,24 @@ Dashed line: the Sycamore Ridge Elementary attendance boundary from the Del Mar 
 - **Sold, last 12 mo:** 9
 - **Per sq ft, last 12 mo:** $857
 - **On market, last 12 mo:** 6 days
+
+## Few sales, larger homes
+
+This is one of the quietest school areas for sales: only 9 single-family homes inside the boundary sold in the last 12 months. The ones that did were big, with a typical size near 3,800 sq ft and five bedrooms the most common. The median was $3,040,000, above the $2,606,800 median for Carmel Valley.
+
+The spread is wide. Smaller homes in Arabella and Bordeaux sold near the bottom of the range at $1,880,000; the larger Paso Fino homes at the top reached $4,000,000. With so few sales, look at the individual homes rather than leaning on the median.
+
+## When something comes up, it goes fast
+
+More than half of the homes sold here in the last year went under contract within a week, and the median was 6 days. With little inventory, buyers who want this school often register for alerts and are ready to see a home on its first day.
+
+About half of recent sales listed an HOA and about half a Mello-Roos line, so the monthly cost varies a lot from tract to tract. Ask for the tax bill and the HOA dues early.
+
+## Location
+
+The Village at Pacific Highlands Ranch, with shops and restaurants, is a little over a kilometer away, and the Pacific Highlands Ranch Community Park, with its dog park and skate park, is close behind. Ashley Falls Neighborhood Park and Carmel Knolls Neighborhood Park are similar distances to the west.
+
+Neighboring attendance areas include Ashley Falls and Pacific Sky, and some tracts near the edges are split, so confirm the school by address with the Del Mar Union School District.
 
 ## Carmel Valley houses for sale now
 
@@ -65,7 +87,7 @@ From where homes sold in the last 12 months.
 
 4 sales · about $793/sq ft · last sold $4M, Nov 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 4, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
 
 ## Recently sold in the Sycamore Ridge area
 
@@ -106,25 +128,25 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 ## Sycamore Ridge Elementary Area Homes: Common Questions
 
-### How much does a house in the Sycamore Ridge Elementary area cost?
+### How much do homes cost near Sycamore Ridge Elementary?
 
-In the last 12 months, 9 single-family homes in the Sycamore Ridge Elementary attendance area sold at a median of $3,040,000 (about $857 per sq ft), versus $2,608,400 for all Carmel Valley houses. They sold for between $1,880,000 and $4,000,000.
+In the last 12 months, 9 homes in the attendance area sold at a median of $3,040,000, from $1,880,000 to $4,000,000. Sales are few, so individual homes tell you more than the median.
 
-### Which neighborhoods are in the Sycamore Ridge Elementary area?
+### Which neighborhoods go to Sycamore Ridge Elementary?
 
-Based on where homes have sold, the area includes Soleil at Bordeaux, Wild Horse, Bordeaux, Bougainvillea, Hunt Club, The Preserve, Paso Fino, Arabella, and more. Soleil at Bordeaux has had the most sales. Boundaries can split a neighborhood, so check the exact address.
+Recent sales came mostly from Soleil at Bordeaux, Bordeaux, Wild Horse, Hunt Club, The Preserve, Paso Fino, Arabella and Triple Crown. Confirm any address with the Del Mar Union School District.
 
-### What middle and high school go with Sycamore Ridge Elementary?
+### How quickly do homes sell in the Sycamore Ridge area?
 
-High school is Torrey Pines High (San Dieguito Union HSD); Canyon Crest Academy and San Dieguito Academy are available by lottery. Middle school depends on the address, so confirm it with San Dieguito Union HSD.
+Quickly. The median home in the last 12 months sold in 6 days, and more than half went under contract within a week.
 
-### How do I confirm a home is in the Sycamore Ridge Elementary boundary?
+### How old are the homes near Sycamore Ridge?
 
-Use the Del Mar Union School District school locator with the exact address before you make an offer. Boundaries change, and this map is for research only.
+Most were built between about 2002 and 2008.
 
-### How fast do homes sell in the Sycamore Ridge Elementary area?
+### What high school goes with Sycamore Ridge?
 
-Over the last 12 months, the median home sold in 6 days on market. Homes in sought-after school areas often go under contract in the first week.
+Torrey Pines High, in the San Dieguito Union High School District, with Canyon Crest Academy and San Dieguito Academy by lottery. Middle school depends on the address.
 
 ## Looking in the Sycamore Ridge Area?
 

@@ -8,6 +8,10 @@ Source page: https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-ho
 
 11 neighborhoods · 1,147+ homes · median $2.8M
 
+Ashley Falls Elementary, on Ashley Falls Drive, serves a cluster of mid-1990s tracts in north-central Carmel Valley: Sonoma, Palisades, Huntington Heights, Estates, Private Collection, Watercolors and Amador among them. Almost all of it was built between 1993 and 1999, and five bedrooms is the most common size sold.
+
+By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
+
 ## Ashley Falls neighborhoods
 
 The single-family neighborhoods inside the Ashley Falls Elementary attendance boundary, grouped by area. Tap one to find it on the map.
@@ -22,6 +26,24 @@ Dashed line: the Ashley Falls Elementary attendance boundary from the Del Mar Un
 - **Sold, last 12 mo:** 17
 - **Per sq ft, last 12 mo:** $821
 - **On market, last 12 mo:** 10 days
+
+## Mid-1990s family homes, mostly without an HOA
+
+One thing sets this school area apart: very few homes here have an HOA. Only about one in twenty homes sold in the last five years listed HOA dues, compared with roughly half in the newer tracts. Mello-Roos is a different story, with close to half of recent sales showing a Mello-Roos line, so check the tax bill on every listing.
+
+The typical home sold in the last year had about 3,400 sq ft on a lot near 7,500 sq ft. At the low end, smaller Watercolors and Palisades plans sold in the low $2 millions; at the top, larger homes in Sonoma, Amador and Private Collection reached up to $3,835,000. The median was $2,800,000.
+
+## Parks within walking distance
+
+Ashley Falls Neighborhood Park, about 400 meters from the school, has 11.7 acres with two ballfields and three basketball courts. Carmel Knolls Neighborhood Park, Vail Creek Neighborhood Park and the tiny Pearlman Mini-Park are all within about 700 meters, so most streets here have a park close by.
+
+For shopping, Del Mar Highlands Town Center and Piazza Carmel are a short drive west.
+
+## What to know before buying
+
+Homes from the mid-1990s are now around 30 years old, which is often when roofs, water heaters, HVAC and windows reach the end of their life. Original homes and remodeled ones sell far apart, so compare the condition carefully, not only the plan.
+
+Ashley Falls sits next to the Sycamore Ridge and Carmel Del Mar attendance areas, and the lines don't follow tract names. Confirm the school for the exact address with the Del Mar Union School District.
 
 ## Carmel Valley houses for sale now
 
@@ -63,7 +85,7 @@ From where homes sold in the last 12 months.
 
 4 sales · about $805/sq ft · last sold $3.44M, Sep 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 4, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
 
 ## Recently sold in the Ashley Falls area
 
@@ -104,25 +126,25 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 ## Ashley Falls Elementary Area Homes: Common Questions
 
-### How much does a house in the Ashley Falls Elementary area cost?
+### What do homes near Ashley Falls Elementary cost?
 
-In the last 12 months, 17 single-family homes in the Ashley Falls Elementary attendance area sold at a median of $2,800,000 (about $821 per sq ft), versus $2,608,400 for all Carmel Valley houses. They sold for between $2,175,000 and $3,835,000.
+Over the last 12 months, 17 single-family homes in the Ashley Falls attendance area sold at a median of $2,800,000, about $821 per square foot. Sales ranged from $2,175,000 to $3,835,000.
 
-### Which neighborhoods are in the Ashley Falls Elementary area?
+### Do homes in the Ashley Falls area have HOA fees?
 
-Based on where homes have sold, the area includes Sonoma, Palisades, Huntington Heights, Estates, Palma Del Mar, Private Collection, Watercolors, Amador, and more. Sonoma has had the most sales. Boundaries can split a neighborhood, so check the exact address.
+Very few do. Only about one in twenty homes sold in the last five years listed HOA dues. Close to half showed Mello-Roos, so check the property tax bill on each listing.
 
-### What middle and high school go with Ashley Falls Elementary?
+### Which neighborhoods are zoned for Ashley Falls Elementary?
 
-High school is Torrey Pines High (San Dieguito Union HSD); Canyon Crest Academy and San Dieguito Academy are available by lottery. Middle school depends on the address, so confirm it with San Dieguito Union HSD.
+Recent sales came mostly from Sonoma, Palisades, Huntington Heights, Estates, Private Collection, Watercolors, Amador, Provence, Carmel Village and Palma Del Mar. Confirm any address with the district.
 
-### How do I confirm a home is in the Ashley Falls Elementary boundary?
+### How big are homes in the Ashley Falls area?
 
-Use the Del Mar Union School District school locator with the exact address before you make an offer. Boundaries change, and this map is for research only.
+The typical home sold in the last year had about 3,400 sq ft and five bedrooms, on a lot of about 7,500 sq ft.
 
-### How fast do homes sell in the Ashley Falls Elementary area?
+### Where do Ashley Falls students go after sixth grade?
 
-Over the last 12 months, the median home sold in 10 days on market. Homes in sought-after school areas often go under contract in the first week.
+Middle school depends on the address, in the San Dieguito Union High School District. High school is Torrey Pines High, and Canyon Crest Academy and San Dieguito Academy are open by lottery.
 
 ## Looking in the Ashley Falls Area?
 
