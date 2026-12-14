@@ -151,8 +151,9 @@ h2,h3{color:var(--ink)}
 @media (prefers-reduced-motion: reduce){.ch-media video{display:none}.ch-media{transition-duration:.2s}.ch-media img,.ch-media.on img{transform:none;transition:none}}
 /* cinematic film look (Dec 4, 2026): soft warm grade, fine grain, a slow camera move per chapter,
    and a serif title card that fades in like an opening credit */
-.ch-media{filter:sepia(.16) saturate(.86) contrast(.9) brightness(.97)}
-.ch-stage::after{background:radial-gradient(ellipse 62% 42% at center,rgba(14,16,20,.62) 0%,rgba(14,16,20,.4) 55%,rgba(14,16,20,.22) 100%),linear-gradient(180deg,rgba(14,16,20,.18),rgba(14,16,20,0) 30%,rgba(14,16,20,0) 70%,rgba(14,16,20,.28))}
+/* Dec 14, 2026: full natural color (the faded sepia grade read as black and white); a lighter scrim keeps the titles readable */
+.ch-media{filter:saturate(1.06) contrast(1.02)}
+.ch-stage::after{background:radial-gradient(ellipse 60% 40% at center,rgba(14,16,20,.42) 0%,rgba(14,16,20,.24) 55%,rgba(14,16,20,.08) 100%),linear-gradient(180deg,rgba(14,16,20,.12),rgba(14,16,20,0) 30%,rgba(14,16,20,0) 70%,rgba(14,16,20,.22))}
 .ch-media img{transition:transform 22s cubic-bezier(.25,.1,.25,1)!important;will-change:transform}
 .ch-media:nth-child(4n+1) img{transform:scale(1.02)}
 .ch-media:nth-child(4n+1).on img{transform:scale(1.13)}

@@ -8,7 +8,7 @@ Source page: https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-r
 
 ## South of Del Mar Heights Road Homes for Sale
 
-South of Del Mar Heights Road is the busiest of Carmel Valley's established areas for single-family sales, and the one most people picture: late-1980s and 1990s tracts like Sonoma, Cantamar, Del Mar Place, San Remo, Seabridge and Creek Park, laid out around parks, bike paths and Del Mar Highlands Town Center.
+South of Del Mar Heights Road is one of the busiest parts of Carmel Valley for single-family sales, and the one most people picture: late-1980s and 1990s tracts like Sonoma, Cantamar, Del Mar Place, San Remo, Seabridge and Creek Park, laid out around parks, bike paths and Del Mar Highlands Town Center.
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
@@ -19,7 +19,7 @@ By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2
 
 ## The widest choice in Carmel Valley
 
-With 45 single-family sales in the last 12 months, only the much newer Pacific Highlands Ranch sees more homes change hands, and the range of sizes here is wide. Three, four and five bedrooms all sell in good numbers, from about 2,000 to 4,100 sq ft.
+With 45 single-family sales in the last 12 months, buyers have a lot to choose from, across a wide range of sizes. Three, four and five bedrooms all sell in good numbers, from about 2,000 to 4,100 sq ft.
 
 That range shows in prices. The median was $2,335,000, below the $2,606,800 Carmel Valley median, with sales from $1,490,000 for an original 1985 home in the Pines to $3,835,000 for a large late-1990s home. For buyers, this is often the best place to find a first Carmel Valley house; for move-up buyers, Sonoma, Amador and Private Collection have the larger plans.
 

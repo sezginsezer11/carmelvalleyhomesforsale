@@ -8,7 +8,7 @@ Source page: https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-ho
 
 ## Pacific Highlands Ranch, Carmel Valley
 
-Pacific Highlands Ranch is the newest and most active part of Carmel Valley for single-family homes. Most of what sells here was built after 2010, in dozens of small tracts like Sendero Collection, Portico, Arabella, Elms and Almeria, around The Village at Pacific Highlands Ranch.
+Pacific Highlands Ranch is the newest part of Carmel Valley and one of the busiest for single-family homes. Most of what sells here was built after 2010, in dozens of small tracts like Sendero Collection, Portico, Arabella, Elms and Almeria, around The Village at Pacific Highlands Ranch.
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
@@ -17,9 +17,9 @@ By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2
 - **Neighborhoods:** 36
 - **On market, last 12 mo:** 13 days
 
-## The most homes, the newest homes
+## Lots of homes, and the newest ones
 
-More single-family homes sell here than in any other part of Carmel Valley: 53 in the last 12 months. The median was $2,490,000, a little below the $2,606,800 Carmel Valley median, because most homes are four-bedroom plans of about 3,000 sq ft on lots near 5,700 sq ft.
+Plenty of homes come up here: 53 single-family sales in the last 12 months. The median was $2,490,000, a little below the $2,606,800 Carmel Valley median, because most homes are four-bedroom plans of about 3,000 sq ft on lots near 5,700 sq ft.
 
 The range is wide. Older 2003 homes in Villa Andalucia and Costa Del Sol sold near the bottom at $1,550,000, while the newest large homes in Vista Santa Fe, built around 2019 and 2020 on lots of a third of an acre, reached $5,380,000.
 

@@ -69,31 +69,47 @@ def photo_src(path, w, q=80):
     return f"{PHOTOS}/cdn-cgi/image/width={w},format=auto,quality={q},metadata=keep/{path}"
 
 
-V = "pacific-highlands-ranch/video/phr-"
-CHAPTERS = [  # one title-card line, one headline and one button per screen
-    (V + "panorama", "Aerial view of The Village at Pacific Highlands Ranch in Carmel Valley", "Carmel Valley &middot; San Diego",
-     "<h1>Carmel Valley Homes for Sale</h1>", "#listings", "Search homes"),
-    (V + "homes", "Aerial view across Pacific Highlands Ranch toward the Carmel Valley hills", "The neighborhoods",
-     "<h2>Every neighborhood, priced by home size</h2>", "/carmel-valley-neighborhoods/", "Explore neighborhoods"),
-    (V + "village", "The Village at Pacific Highlands Ranch and nearby homes from above", "The schools",
-     "<h2>Find homes near the school you want</h2>", "/carmel-valley-schools/", "Homes by school"),
-    (V + "street", "Clock tower at The Village at Pacific Highlands Ranch from above", "Sez Sezer &middot; Keller Williams",
-     "<h2>Questions about Carmel Valley? Ask Sez.</h2>", "#contact", "Talk to Sez"),
+PV, CV = "pacific-highlands-ranch/video/", "carmel-valley/video/"
+# One chapter per screen: (wide poster, portrait poster, alt, kicker, headline, link, button, clip or None).
+# A clip is (1080p, 720p, portrait) paths in the photo library; None keeps a still with the slow camera move.
+# Each picture matches its headline (Sez, Dec 14, 2026): homes, a neighborhood entrance, a school, the ocean view.
+CHAPTERS = [
+    (PV + "phr-value-poster.jpg", PV + "phr-value-portrait-poster.jpg",
+     "Single-family homes in Carmel Valley from above", "Carmel Valley &middot; San Diego",
+     "<h1>Carmel Valley Homes for Sale</h1>", "#listings", "Search homes",
+     (PV + "phr-value-1080.mp4", PV + "phr-value-720.mp4", PV + "phr-value-portrait.mp4")),
+    # no entrance clip in the library yet: the Palacio Del Mar entrance as a still
+    ("del-mar-mesa/palacio-del-mar/palacio-del-mar-del-mar-mesa-06.jpg", "del-mar-mesa/palacio-del-mar/palacio-del-mar-del-mar-mesa-06.jpg",
+     "Palacio Del Mar entrance sign in Carmel Valley", "The neighborhoods",
+     "<h2>Every neighborhood, priced by home size</h2>", "/carmel-valley-neighborhoods/", "Explore neighborhoods", None),
+    ("carmel-valley/schools/video/torrey-pines-high-school-hero-sign-pullback-poster.jpg",
+     "carmel-valley/schools/video/torrey-pines-high-school-hero-sign-pullback-poster.jpg",
+     "Torrey Pines High School sign from above", "The schools",
+     "<h2>Find homes near the school you want</h2>", "/carmel-valley-schools/", "Homes by school",
+     ("carmel-valley/schools/video/torrey-pines-high-school-hero-sign-pullback-1080.mp4",
+      "carmel-valley/schools/video/torrey-pines-high-school-hero-sign-pullback-720.mp4", None)),
+    (CV + "derby-hill-homes-push-in-poster.jpg", CV + "derby-hill-homes-push-in-portrait-poster.jpg",
+     "Drone view over Derby Hill homes in Carmel Valley toward the ocean", "Sez Sezer &middot; Keller Williams",
+     "<h2>Questions about Carmel Valley? Ask Sez.</h2>", "#contact", "Talk to Sez",
+     (CV + "derby-hill-homes-push-in-1080.mp4", CV + "derby-hill-homes-push-in-720.mp4", CV + "derby-hill-homes-push-in-portrait.mp4")),
 ]
 
 
 def chapters_html():
     n = len(CHAPTERS)
     media, texts, panels = [], [], []
-    for i, (k, alt, kicker, text, href, cta) in enumerate(CHAPTERS):
-        pk, pp = k + "-poster.jpg", k + "-portrait-poster.jpg"
+    for i, (pk, pp, alt, kicker, text, href, cta, clip) in enumerate(CHAPTERS):
         ss = ", ".join(f"{photo_src(pk, w, 60)} {w}w" for w in (800, 1200, 1600, 2000))
         sp = ", ".join(f"{photo_src(pp, w, 60)} {w}w" for w in (540, 810, 1080))
         a = "srcset" if i == 0 else "data-srcset"
         img = (f'<picture><source media="(max-aspect-ratio: 4/5)" {a}="{sp}" sizes="100vw">'
                + (f'<img src="{photo_src(pk, 1200, 60)}" srcset="{ss}" sizes="100vw" fetchpriority="high"' if i == 0
                   else f'<img data-src="{photo_src(pk, 1200, 60)}" data-srcset="{ss}" sizes="100vw"'))
-        media.append(f'<div class="ch-media{" on" if i == 0 else ""}">{img} width="1920" height="1080" alt="{alt}" decoding="async"></picture></div>')
+        data, vid = "", ""
+        if clip:
+            data = f' data-video="{PHOTOS}/{clip[0]}" data-video-sd="{PHOTOS}/{clip[1]}"' + (f' data-video-p="{PHOTOS}/{clip[2]}"' if clip[2] else "")
+            vid = '<video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"></video>'
+        media.append(f'<div class="ch-media{" on" if i == 0 else ""}"{data}>{img} width="1920" height="1080" alt="{alt}" decoding="async"></picture>{vid}</div>')
         texts.append(f'<section class="ch-slide{" on" if i == 0 else ""}" style="top:{i * 100}%" aria-label="Part {i + 1} of {n}"><div class="ch-text">'
                      f'<p class="ch-kicker">{kicker}</p>{text}'
                      f'<div class="ctas"><a class="btn" href="{href}">{cta}</a></div></div></section>')
@@ -105,7 +121,7 @@ def chapters_html():
            f'<button type="button" class="ch-pause" aria-pressed="false" aria-label="Pause background videos" hidden>'
            f'<span class="i-pause" aria-hidden="true"></span></button></div>'
            f'<div class="ch-panels" aria-hidden="true">{"".join(panels)}</div></div>')
-    og = photo_src(CHAPTERS[0][0] + "-poster.jpg", 1600).replace("format=auto", "format=jpeg")
+    og = photo_src(CHAPTERS[0][0], 1600).replace("format=auto", "format=jpeg")
     return out, f'<meta property="og:image" content="{og}">'
 
 
