@@ -1,0 +1,48 @@
+{
+  "reviewed": "2026-12-14",
+  "lead": "Pacific Sky Elementary, on Solterra Vista Parkway, serves the newest part of Carmel Valley: the Pacific Highlands Ranch tracts east of the SR-56, most of them built after 2010. Elms, Verana, Casabella, Cassavia and Canterra account for many of the sales, and the median home sold in the last year cost {m12}, below the {cv_m12} median for Carmel Valley.",
+  "sections": [
+    {
+      "h2": "Newer homes on smaller lots",
+      "paras": [
+        "Most homes sold here in the last five years were built between about 2003 and 2017, so buyers get modern floor plans and building systems. The trade-off is lot size: the median lot is under 5,000 sq ft, smaller than in most of Carmel Valley's older tracts.",
+        "Four bedrooms is the usual size, with a typical home of about 2,600 sq ft. The low end of the range is the older 2003 tracts such as Costa Del Sol and Villa Andalucia; the high end is the larger homes in Rancho Glens Estates."
+      ]
+    },
+    {
+      "h2": "Mello-Roos and HOA: budget for both",
+      "paras": [
+        "Newer Pacific Highlands Ranch tracts were built with Mello-Roos districts (special taxes that help pay for local infrastructure), and well over half of the homes sold here in the last five years showed a Mello-Roos line. Most also have an HOA. Together they can add meaningfully to the monthly cost, so get the current tax bill and HOA dues for any home before comparing it with an older tract elsewhere."
+      ]
+    },
+    {
+      "h2": "Trails and the community park",
+      "paras": [
+        "Robert's Ravine Trail and Lucas Rim Trail are both within about half a kilometer of the school, and the Pacific Highlands Ranch Community Park and Recreation Center, opened in 2019, adds a skate park, pickleball courts, an off-leash dog area and three play areas a little over a kilometer away.",
+        "Homes here have tended to sell a bit more slowly than in the Ocean Air and Sage Canyon areas, with a median of {dom} days on market over the last year, which gives buyers slightly more time to decide."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "How much are homes in the Pacific Sky Elementary area?",
+      "Over the last 12 months, {n12} single-family homes in the attendance area sold at a median of {m12}, about {psf} per square foot, with sales from {lo} to {hi}."
+    ],
+    [
+      "Which neighborhoods go to Pacific Sky Elementary?",
+      "Mostly Pacific Highlands Ranch tracts, including Elms, Verana, Casabella, Cassavia, Canterra, Sterling, Ivy, Portofino and Costa Del Sol. Confirm any address with the Del Mar Union School District."
+    ],
+    [
+      "Do homes near Pacific Sky Elementary pay Mello-Roos?",
+      "Many do. Well over half of recent sales listed a Mello-Roos line, and the amount differs by tract and year. Check the property tax bill on each listing."
+    ],
+    [
+      "How old are the homes in this school area?",
+      "Mostly built between about 2003 and 2017, which makes this one of the newest school areas in Carmel Valley."
+    ],
+    [
+      "How long do homes take to sell near Pacific Sky?",
+      "The median home in the last 12 months sold in {dom} days, a little slower than the Ocean Air and Sage Canyon areas."
+    ]
+  ]
+}

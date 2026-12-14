@@ -8,6 +8,10 @@ Source page: https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-hom
 
 13 neighborhoods · 198+ homes · median $2.18M
 
+Pacific Sky Elementary, on Solterra Vista Parkway, serves the newest part of Carmel Valley: the Pacific Highlands Ranch tracts east of the SR-56, most of them built after 2010. Elms, Verana, Casabella, Cassavia and Canterra account for many of the sales, and the median home sold in the last year cost $2,177,500, below the $2,606,800 median for Carmel Valley.
+
+By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
+
 ## Pacific Sky neighborhoods
 
 The single-family neighborhoods inside the Pacific Sky Elementary attendance boundary, grouped by area. Tap one to find it on the map.
@@ -22,6 +26,22 @@ Dashed line: the Pacific Sky Elementary attendance boundary from the Del Mar Uni
 - **Sold, last 12 mo:** 16
 - **Per sq ft, last 12 mo:** $805
 - **On market, last 12 mo:** 16 days
+
+## Newer homes on smaller lots
+
+Most homes sold here in the last five years were built between about 2003 and 2017, so buyers get modern floor plans and building systems. The trade-off is lot size: the median lot is under 5,000 sq ft, smaller than in most of Carmel Valley's older tracts.
+
+Four bedrooms is the usual size, with a typical home of about 2,600 sq ft. The low end of the range is the older 2003 tracts such as Costa Del Sol and Villa Andalucia; the high end is the larger homes in Rancho Glens Estates.
+
+## Mello-Roos and HOA: budget for both
+
+Newer Pacific Highlands Ranch tracts were built with Mello-Roos districts (special taxes that help pay for local infrastructure), and well over half of the homes sold here in the last five years showed a Mello-Roos line. Most also have an HOA. Together they can add meaningfully to the monthly cost, so get the current tax bill and HOA dues for any home before comparing it with an older tract elsewhere.
+
+## Trails and the community park
+
+Robert's Ravine Trail and Lucas Rim Trail are both within about half a kilometer of the school, and the Pacific Highlands Ranch Community Park and Recreation Center, opened in 2019, adds a skate park, pickleball courts, an off-leash dog area and three play areas a little over a kilometer away.
+
+Homes here have tended to sell a bit more slowly than in the Ocean Air and Sage Canyon areas, with a median of 16 days on market over the last year, which gives buyers slightly more time to decide.
 
 ## Carmel Valley houses for sale now
 
@@ -60,7 +80,7 @@ From where homes sold in the last 12 months.
 
 3 sales · about $773/sq ft · last sold $2.39M, Nov 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 4, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
 
 ## Recently sold in the Pacific Sky area
 
@@ -101,25 +121,25 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 ## Pacific Sky Elementary Area Homes: Common Questions
 
-### How much does a house in the Pacific Sky Elementary area cost?
+### How much are homes in the Pacific Sky Elementary area?
 
-In the last 12 months, 16 single-family homes in the Pacific Sky Elementary attendance area sold at a median of $2,177,500 (about $805 per sq ft), versus $2,608,400 for all Carmel Valley houses. They sold for between $1,550,000 and $4,150,000.
+Over the last 12 months, 16 single-family homes in the attendance area sold at a median of $2,177,500, about $805 per square foot, with sales from $1,550,000 to $4,150,000.
 
-### Which neighborhoods are in the Pacific Sky Elementary area?
+### Which neighborhoods go to Pacific Sky Elementary?
 
-Based on where homes have sold, the area includes Elms, Verana, Casabella, Cassavia, Canterra, Costa Del Sol, Sterling, Ivy, and more. Elms has had the most sales. Boundaries can split a neighborhood, so check the exact address.
+Mostly Pacific Highlands Ranch tracts, including Elms, Verana, Casabella, Cassavia, Canterra, Sterling, Ivy, Portofino and Costa Del Sol. Confirm any address with the Del Mar Union School District.
 
-### What middle and high school go with Pacific Sky Elementary?
+### Do homes near Pacific Sky Elementary pay Mello-Roos?
 
-High school is Torrey Pines High (San Dieguito Union HSD); Canyon Crest Academy and San Dieguito Academy are available by lottery. Middle school depends on the address, so confirm it with San Dieguito Union HSD.
+Many do. Well over half of recent sales listed a Mello-Roos line, and the amount differs by tract and year. Check the property tax bill on each listing.
 
-### How do I confirm a home is in the Pacific Sky Elementary boundary?
+### How old are the homes in this school area?
 
-Use the Del Mar Union School District school locator with the exact address before you make an offer. Boundaries change, and this map is for research only.
+Mostly built between about 2003 and 2017, which makes this one of the newest school areas in Carmel Valley.
 
-### How fast do homes sell in the Pacific Sky Elementary area?
+### How long do homes take to sell near Pacific Sky?
 
-Over the last 12 months, the median home sold in 16 days on market. Homes in sought-after school areas often go under contract in the first week.
+The median home in the last 12 months sold in 16 days, a little slower than the Ocean Air and Sage Canyon areas.
 
 ## Looking in the Pacific Sky Area?
 

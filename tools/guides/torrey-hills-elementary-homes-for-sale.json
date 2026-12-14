@@ -1,0 +1,45 @@
+{
+  "reviewed": "2026-12-14",
+  "lead": "Torrey Hills Elementary, on Calle Mar De Mariposa, has one of the smallest attendance areas in the Del Mar Union district by number of homes sold. It covers the southern half of Torrey Hills, tracts like Torrey View, Shores, Searidge, St. Augustine and La Strada, so only a handful of houses inside it come up for sale in a typical year.",
+  "sections": [
+    {
+      "h2": "A small area with few sales",
+      "paras": [
+        "Only {n12} single-family homes inside this boundary sold in the last 12 months, at a median of {m12}. With so few sales, one unusual house can move the median noticeably, so treat the figures on this page as a rough guide and look at the individual sales below.",
+        "Almost everything here was built between about 1998 and 2002, and every home sold in the last year had four bedrooms. Lots are compact, with a median near 5,700 sq ft, which keeps yard upkeep low but leaves less room for a pool or an addition."
+      ]
+    },
+    {
+      "h2": "Around the school",
+      "paras": [
+        "Torrey Hills Neighborhood Park, 15 acres with ballfields, multipurpose fields and a basketball court, is within about a kilometer of the school, and Coast View Mini-Park on West Ocean Air Drive is closer still. Torrey Corner and Torrey Hills Center handle daily shopping.",
+        "Because the area is wedged against the SR-56 and the I-5, the commute to Sorrento Valley, UTC and the coast is short."
+      ]
+    },
+    {
+      "h2": "Torrey Hills Elementary or Ocean Air?",
+      "paras": [
+        "The northern half of Torrey Hills goes to <a href=\"/ocean-air-elementary-homes-for-sale/\">Ocean Air Elementary</a> instead. The homes on both sides of the line are similar in age and size, so if you are flexible on the school you roughly double the number of homes to choose from. The <a href=\"/torrey-hills-homes-for-sale/\">Torrey Hills area guide</a> covers the whole neighborhood.",
+        "If you need this school specifically, watch for listings early and confirm the address with the district: in a small area, a single street can make the difference."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "What do homes cost near Torrey Hills Elementary?",
+      "In the last 12 months, {n12} homes inside the attendance area sold at a median of {m12}, from {lo} to {hi}. Sales are few, so the median can swing from year to year."
+    ],
+    [
+      "Which tracts are in the Torrey Hills Elementary boundary?",
+      "Recent sales came from Torrey View, Shores, Searidge, St. Augustine, Torrey Point, La Strada and Vantage Point. The rest of Torrey Hills mostly goes to Ocean Air Elementary. Confirm any address with the Del Mar Union School District."
+    ],
+    [
+      "What size are the homes in this school area?",
+      "Mostly four-bedroom homes of roughly 2,500 to 3,900 sq ft, built around 1998 to 2002, on lots of about 5,700 sq ft."
+    ],
+    [
+      "Where do Torrey Hills Elementary students go next?",
+      "Middle school depends on the address, in the San Dieguito Union High School District. High school is Torrey Pines High, and Canyon Crest Academy and San Dieguito Academy are open by lottery."
+    ]
+  ]
+}

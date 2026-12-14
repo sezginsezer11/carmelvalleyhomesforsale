@@ -8,12 +8,32 @@ Source page: https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-r
 
 ## North of Del Mar Heights Road Homes for Sale
 
-Established 1980s and 1990s neighborhoods north of Del Mar Heights Road, close to the beach, Torrey Pines and the I-5 / SR-56 interchange.
+North of Del Mar Heights Road is the older northern band of Carmel Valley, running up toward Solana Beach. Most of it was built in the late 1980s and early 1990s, in tracts like the Heights, Promontory, Torrey Glen, San Remo and [Santa Fe Summit](https://www.carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/), and its lots are bigger than in most of the newer tracts.
+
+By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
 - **Median sale, last 12 mo:** $2.68M
-- **Sold, last 12 mo:** 29
+- **Sold, last 12 mo:** 28
 - **Neighborhoods:** 19
-- **On market, last 12 mo:** 9 days
+- **On market, last 12 mo:** 8 days
+
+## Bigger lots, older homes
+
+The median lot for homes sold here in the last five years was about 8,300 sq ft, noticeably larger than in the newer tracts east of the SR-56. That extra land is why many buyers choose this side: room for a pool, a side yard or an addition.
+
+The homes themselves date mostly from 1985 to 1991, so many have been remodeled and many still need it. Prices reflect both: in the last 12 months, 28 homes sold at a median of $2,683,832, from $1,595,000 for a small original house to $3,700,000 for a large updated one. Condition matters more here than in a new-build area, so look closely at what has been redone.
+
+## Schools: Solana Beach School District
+
+This part of Carmel Valley is served by the Solana Beach School District for elementary school rather than Del Mar Union, with schools such as Solana Highlands Elementary on Long Run Drive. Middle and high school are in the San Dieguito Union High School District, with Torrey Pines High as the main high school and Canyon Crest Academy and San Dieguito Academy by lottery.
+
+Check the elementary school for the exact address: assignments within the Solana Beach district depend on the street.
+
+## Lower Mello-Roos exposure
+
+Because most of this area was built before the newer facilities districts, fewer than a quarter of homes sold here in the last five years showed a Mello-Roos line, against well over half in the newer areas. About half had an HOA. Check the tax bill and HOA documents on each listing all the same.
+
+Solana Highlands Neighborhood Park and the trails into Gonzales Canyon are close by, and the beach in Del Mar and Solana Beach is a short drive west.
 
 ## North of Del Mar Heights Road neighborhoods on the map
 
@@ -37,9 +57,9 @@ This search shows all of 92130. Zoom the map to North of Del Mar Heights Road, o
 | Vista Santa Barbara — 85 homes · built 2004–2005 | 2 | $2.78M–$3.7M |
 | San Remo — 289 homes · built 1989–1991 | 1 | $1.6M |
 | Stallions Crossing — 48 homes · built 2003–2005 | 1 | $2.21M |
-| Torrey Del Mar West — 47 homes · built 1993–1999 | 1 | $2.63M |
 | Sundowner Estates — 6 homes · built 1996 | 1 | $2.87M |
 | Lexington Summit — 14 homes · built 2003–2004 | — | — |
+| Torrey Del Mar West — 47 homes · built 1993–1999 | — | — |
 | Venezia — 42 homes · built 1999 | — | — |
 | 4x4 Construction — 4 homes · built 1996 | — | — |
 | Del Mar Summit — 5 homes · built 2021 | — | — |
@@ -61,7 +81,7 @@ This search shows all of 92130. Zoom the map to North of Del Mar Heights Road, o
 
 **$2.04M–$2.96M**
 
-12 sales · about $996/sq ft · last sold $2.61M, Sep 2026
+11 sales · about $996/sq ft · last sold $2.61M, Sep 2026
 
 ### 3,000–4,000 sq ft
 
@@ -75,7 +95,7 @@ This search shows all of 92130. Zoom the map to North of Del Mar Heights Road, o
 
 2 sales · about $855/sq ft · last sold $2.87M, Oct 2026
 
-29 single-family sales inside North of Del Mar Heights Road, last 12 months, as of December 4, 2026.
+28 single-family sales inside North of Del Mar Heights Road, last 12 months, as of December 14, 2026.
 
 ## Elementary schools
 
@@ -100,25 +120,25 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 ## North of Del Mar Heights Road Homes: Common Questions
 
-### How much does a house in North of Del Mar Heights Road cost?
+### What do houses north of Del Mar Heights Road sell for?
 
-In the last 12 months, 29 single-family homes in North of Del Mar Heights Road sold at a median of $2,680,665 (about $948 per sq ft), above the Carmel Valley median of $2,608,400. They sold for between $1,595,000 and $3,700,000.
+In the last 12 months, 28 single-family homes sold at a median of $2,683,832 and about $950 per square foot. Sales ran from $1,595,000 to $3,700,000.
 
-### Which neighborhoods are in North of Del Mar Heights Road?
+### Which neighborhoods are north of Del Mar Heights Road?
 
-North of Del Mar Heights Road has 19 single-family neighborhoods, including Heights, Santa Fe Summit, Alta Mar, Promontory, Torrey Glen, Vista Santa Barbara. Among those with at least three sales in the last 12 months, Alta Mar had the lowest median ($2.2M) and Santa Fe Summit the highest ($3.14M).
+The largest by number of sales are the Heights, Santa Fe Summit, Promontory, Alta Mar, Torrey Glen and San Remo, along with smaller tracts like Vista Santa Barbara and Stallions Crossing.
 
-### How old are the homes in North of Del Mar Heights Road?
+### Which school district serves this area?
 
-Homes that sold in the last 5 years were built between 1984 and 2021, with a median year of 1991.
+Elementary school is in the Solana Beach School District, for example Solana Highlands Elementary. Middle and high school are in the San Dieguito Union High School District, with Torrey Pines High as the main high school. Confirm by address.
 
-### What schools serve North of Del Mar Heights Road?
+### Do homes north of Del Mar Heights Road pay Mello-Roos?
 
-Most homes are served by Solana Beach School District elementary schools. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with the district.
+Most don't. Fewer than a quarter of recent sales showed a Mello-Roos line, because most of the area was built in the late 1980s. Check the tax bill on each listing.
 
-### How fast do homes sell in North of Del Mar Heights Road?
+### How old are the homes?
 
-Over the last 12 months, the median home sold in 9 days on market.
+Most were built between about 1985 and 1991, with a few newer homes from the 2000s.
 
 ## Looking in North of Del Mar Heights Road?
 

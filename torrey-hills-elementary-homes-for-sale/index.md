@@ -8,6 +8,10 @@ Source page: https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-ho
 
 8 neighborhoods · 624+ homes · median $2.45M
 
+Torrey Hills Elementary, on Calle Mar De Mariposa, has one of the smallest attendance areas in the Del Mar Union district by number of homes sold. It covers the southern half of Torrey Hills, tracts like Torrey View, Shores, Searidge, St. Augustine and La Strada, so only a handful of houses inside it come up for sale in a typical year.
+
+By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
+
 ## Torrey Hills neighborhoods
 
 The single-family neighborhoods inside the Torrey Hills Elementary attendance boundary, grouped by area. Tap one to find it on the map.
@@ -22,6 +26,24 @@ Dashed line: the Torrey Hills Elementary attendance boundary from the Del Mar Un
 - **Sold, last 12 mo:** 7
 - **Per sq ft, last 12 mo:** $868
 - **On market, last 12 mo:** 26 days
+
+## A small area with few sales
+
+Only 7 single-family homes inside this boundary sold in the last 12 months, at a median of $2,450,000. With so few sales, one unusual house can move the median noticeably, so treat the figures on this page as a rough guide and look at the individual sales below.
+
+Almost everything here was built between about 1998 and 2002, and every home sold in the last year had four bedrooms. Lots are compact, with a median near 5,700 sq ft, which keeps yard upkeep low but leaves less room for a pool or an addition.
+
+## Around the school
+
+Torrey Hills Neighborhood Park, 15 acres with ballfields, multipurpose fields and a basketball court, is within about a kilometer of the school, and Coast View Mini-Park on West Ocean Air Drive is closer still. Torrey Corner and Torrey Hills Center handle daily shopping.
+
+Because the area is wedged against the SR-56 and the I-5, the commute to Sorrento Valley, UTC and the coast is short.
+
+## Torrey Hills Elementary or Ocean Air?
+
+The northern half of Torrey Hills goes to [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) instead. The homes on both sides of the line are similar in age and size, so if you are flexible on the school you roughly double the number of homes to choose from. The [Torrey Hills area guide](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) covers the whole neighborhood.
+
+If you need this school specifically, watch for listings early and confirm the address with the district: in a small area, a single street can make the difference.
 
 ## Carmel Valley houses for sale now
 
@@ -55,7 +77,7 @@ From where homes sold in the last 12 months.
 
 2 sales · about $790/sq ft · last sold $3.1M, Feb 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 4, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
 
 ## Recently sold in the Torrey Hills area
 
@@ -96,25 +118,21 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 ## Torrey Hills Elementary Area Homes: Common Questions
 
-### How much does a house in the Torrey Hills Elementary area cost?
+### What do homes cost near Torrey Hills Elementary?
 
-In the last 12 months, 7 single-family homes in the Torrey Hills Elementary attendance area sold at a median of $2,450,000 (about $868 per sq ft), versus $2,608,400 for all Carmel Valley houses. They sold for between $1,949,000 and $3,100,000.
+In the last 12 months, 7 homes inside the attendance area sold at a median of $2,450,000, from $1,949,000 to $3,100,000. Sales are few, so the median can swing from year to year.
 
-### Which neighborhoods are in the Torrey Hills Elementary area?
+### Which tracts are in the Torrey Hills Elementary boundary?
 
-Based on where homes have sold, the area includes Torrey View, Shores, Searidge, St. Augustine, Torrey Point, La Strada, Vantage Point, Sea Country. Torrey View has had the most sales. Boundaries can split a neighborhood, so check the exact address.
+Recent sales came from Torrey View, Shores, Searidge, St. Augustine, Torrey Point, La Strada and Vantage Point. The rest of Torrey Hills mostly goes to Ocean Air Elementary. Confirm any address with the Del Mar Union School District.
 
-### What middle and high school go with Torrey Hills Elementary?
+### What size are the homes in this school area?
 
-High school is Torrey Pines High (San Dieguito Union HSD); Canyon Crest Academy and San Dieguito Academy are available by lottery. Middle school depends on the address, so confirm it with San Dieguito Union HSD.
+Mostly four-bedroom homes of roughly 2,500 to 3,900 sq ft, built around 1998 to 2002, on lots of about 5,700 sq ft.
 
-### How do I confirm a home is in the Torrey Hills Elementary boundary?
+### Where do Torrey Hills Elementary students go next?
 
-Use the Del Mar Union School District school locator with the exact address before you make an offer. Boundaries change, and this map is for research only.
-
-### How fast do homes sell in the Torrey Hills Elementary area?
-
-Over the last 12 months, the median home sold in 26 days on market. Homes in sought-after school areas often go under contract in the first week.
+Middle school depends on the address, in the San Dieguito Union High School District. High school is Torrey Pines High, and Canyon Crest Academy and San Dieguito Academy are open by lottery.
 
 ## Looking in the Torrey Hills Area?
 

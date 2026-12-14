@@ -1,0 +1,49 @@
+{
+  "reviewed": "2026-12-14",
+  "lead": "North of Del Mar Heights Road is the older northern band of Carmel Valley, running up toward Solana Beach. Most of it was built in the late 1980s and early 1990s, in tracts like the Heights, Promontory, Torrey Glen, San Remo and <a href=\"/santa-fe-summit-carmel-valley/\">Santa Fe Summit</a>, and its lots are bigger than in most of the newer tracts.",
+  "sections": [
+    {
+      "h2": "Bigger lots, older homes",
+      "paras": [
+        "The median lot for homes sold here in the last five years was about 8,300 sq ft, noticeably larger than in the newer tracts east of the SR-56. That extra land is why many buyers choose this side: room for a pool, a side yard or an addition.",
+        "The homes themselves date mostly from 1985 to 1991, so many have been remodeled and many still need it. Prices reflect both: in the last 12 months, {n12} homes sold at a median of {m12}, from {lo} for a small original house to {hi} for a large updated one. Condition matters more here than in a new-build area, so look closely at what has been redone."
+      ]
+    },
+    {
+      "h2": "Schools: Solana Beach School District",
+      "paras": [
+        "This part of Carmel Valley is served by the Solana Beach School District for elementary school rather than Del Mar Union, with schools such as Solana Highlands Elementary on Long Run Drive. Middle and high school are in the San Dieguito Union High School District, with Torrey Pines High as the main high school and Canyon Crest Academy and San Dieguito Academy by lottery.",
+        "Check the elementary school for the exact address: assignments within the Solana Beach district depend on the street."
+      ]
+    },
+    {
+      "h2": "Lower Mello-Roos exposure",
+      "paras": [
+        "Because most of this area was built before the newer facilities districts, fewer than a quarter of homes sold here in the last five years showed a Mello-Roos line, against well over half in the newer areas. About half had an HOA. Check the tax bill and HOA documents on each listing all the same.",
+        "Solana Highlands Neighborhood Park and the trails into Gonzales Canyon are close by, and the beach in Del Mar and Solana Beach is a short drive west."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "What do houses north of Del Mar Heights Road sell for?",
+      "In the last 12 months, {n12} single-family homes sold at a median of {m12} and about {psf} per square foot. Sales ran from {lo} to {hi}."
+    ],
+    [
+      "Which neighborhoods are north of Del Mar Heights Road?",
+      "The largest by number of sales are the Heights, Santa Fe Summit, Promontory, Alta Mar, Torrey Glen and San Remo, along with smaller tracts like Vista Santa Barbara and Stallions Crossing."
+    ],
+    [
+      "Which school district serves this area?",
+      "Elementary school is in the Solana Beach School District, for example Solana Highlands Elementary. Middle and high school are in the San Dieguito Union High School District, with Torrey Pines High as the main high school. Confirm by address."
+    ],
+    [
+      "Do homes north of Del Mar Heights Road pay Mello-Roos?",
+      "Most don't. Fewer than a quarter of recent sales showed a Mello-Roos line, because most of the area was built in the late 1980s. Check the tax bill on each listing."
+    ],
+    [
+      "How old are the homes?",
+      "Most were built between about 1985 and 1991, with a few newer homes from the 2000s."
+    ]
+  ]
+}
