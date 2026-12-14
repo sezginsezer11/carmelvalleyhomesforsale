@@ -1,6 +1,6 @@
 # Del Mar Mesa, Carmel Valley: Communities, Prices & HOA
 
-> Del Mar Mesa single-family homes in Carmel Valley: 12-month median $4.28M, 14 neighborhoods, sold prices, schools and a map.
+> Del Mar Mesa single-family homes in Carmel Valley: 12-month median $4.39M, 14 neighborhoods, sold prices, schools and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/
 
@@ -8,12 +8,32 @@ Source page: https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sal
 
 ## Del Mar Mesa, Carmel Valley
 
-Estate homes on large lots next to the Del Mar Mesa preserve, with horse trails and a rural feel.
+Del Mar Mesa is Carmel Valley's estate area: large custom and semi-custom homes on lots that often run half an acre or more, set around the Del Mar Mesa Preserve on the south-east side of 92130. Communities such as Meadows Del Mar, Alta Del Mar, Whitehorse and Paso Fino make up most of the sales, and very few homes change hands in a year.
 
-- **Median sale, last 12 mo:** $4.28M
-- **Sold, last 12 mo:** 11
+By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
+
+- **Median sale, last 12 mo:** $4.39M
+- **Sold, last 12 mo:** 10
 - **Neighborhoods:** 14
-- **On market, last 12 mo:** 38 days
+- **On market, last 12 mo:** 31 days
+
+## Land is the point
+
+The median lot for homes sold here in the last five years was about 21,500 sq ft, roughly three times the Carmel Valley norm, and one in ten sat on well over an acre. Homes are large too, with a typical size near 5,600 sq ft and five or six bedrooms.
+
+That shows in the price. The 10 homes sold in the last 12 months had a median of $4,387,500, from $3,625,000 to $5,250,000, far above the $2,606,800 Carmel Valley median.
+
+## A slower, more individual market
+
+Del Mar Mesa homes take longer to sell than the rest of Carmel Valley: the median in the last 12 months was 31 days on market. Each home is different enough that pricing depends on the specific lot, view, and finishes rather than on recent sales of the same plan, which leaves more room to negotiate than in the tract areas.
+
+Mello-Roos and HOA vary by community, from none to significant, so the community list on this page shows what we know for each one. Always check the tax bill and HOA documents.
+
+## Open space and schools
+
+The Del Mar Mesa Preserve and its canyon trails, including the Deer Canyon and Rim trails, sit right beside many of the homes, and Del Mar Mesa Neighborhood Park opened in 2019. For shopping, Pacific Highlands Ranch and Del Mar Highlands Town Center are a short drive.
+
+Recent sales here were split between the [Sage Canyon](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) and [Sycamore Ridge](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) elementary areas, both Del Mar Union schools. High school is Torrey Pines High.
 
 ## Del Mar Mesa neighborhoods on the map
 
@@ -30,7 +50,7 @@ This search shows all of 92130. Zoom the map to Del Mar Mesa, or ask me for ever
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
 | Meadows Del Mar — 200 homes · built 2000–2007 | 3 | $3.63M–$4.75M |
-| Alta Del Mar — 216 homes · built 2013–2016 | 3 | $4.21M–$5.1M |
+| Alta Del Mar — 216 homes · built 2013–2016 | 2 | $4.5M–$5.1M |
 | Paso Fino — 12 homes · built 2005 | 2 | $3.79M–$4M |
 | Bougainvillea — 76 homes · built 2003 | 1 | $3.95M |
 | Whitehorse — 19 homes · built 2003–2004 | 1 | $4.6M |
@@ -56,9 +76,9 @@ This search shows all of 92130. Zoom the map to Del Mar Mesa, or ask me for ever
 
 **$3.63M–$5.25M**
 
-6 sales · about $811/sq ft · last sold $5.25M, Aug 2026
+5 sales · about $742/sq ft · last sold $5.25M, Aug 2026
 
-11 single-family sales inside Del Mar Mesa, last 12 months, as of December 4, 2026.
+10 single-family sales inside Del Mar Mesa, last 12 months, as of December 14, 2026.
 
 ## Every community in Del Mar Mesa: HOA, sizes and last sale
 
@@ -202,33 +222,29 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 ## Del Mar Mesa: Common Questions
 
-### How much does a house in Del Mar Mesa cost?
+### What do homes in Del Mar Mesa cost?
 
-In the last 12 months, 11 single-family homes in Del Mar Mesa sold at a median of $4,275,000 (about $865 per sq ft), above the Carmel Valley median of $2,608,400. They sold for between $3,625,000 and $5,250,000.
+In the last 12 months, 10 single-family homes sold at a median of $4,387,500, ranging from $3,625,000 to $5,250,000. With so few sales, each home is priced largely on its own lot and finishes.
 
-### Which neighborhoods are in Del Mar Mesa?
+### How big are Del Mar Mesa lots?
 
-Del Mar Mesa has 14 single-family neighborhoods, including Meadows Del Mar, Alta Del Mar, Paso Fino, Bougainvillea, Whitehorse, Ridge. Among those with at least three sales in the last 12 months, Meadows Del Mar had the lowest median ($4.28M) and Alta Del Mar the highest ($4.5M).
+The median lot among recent sales was about 21,500 sq ft, around half an acre, and one in ten was well over an acre.
 
-### How old are the homes in Del Mar Mesa?
+### Which elementary schools serve Del Mar Mesa?
 
-Homes that sold in the last 5 years were built between 1978 and 2024, with a median year of 2004.
-
-### Do homes in Del Mar Mesa have an HOA?
-
-It depends on the community. Recent listings show HOA dues in Palacio Del Mar ($484 to $505 a month), Meadows Del Mar ($435 to $443 a month). Several of the smaller custom-home enclaves have small or no associations, so check each listing; the community list on this page shows what we know for each one.
+Sage Canyon or Sycamore Ridge Elementary in the Del Mar Union School District, depending on the street. High school is Torrey Pines High. Confirm by address.
 
 ### Do homes in Del Mar Mesa pay Mello-Roos?
 
-Some Del Mar Mesa neighborhoods pay Mello-Roos (a special tax, such as a school or facilities CFD) on top of regular property tax, and others don't. It shows as a separate line on the property tax bill, so check the bill on every listing.
+Some communities do and others don't. It shows as a separate line on the property tax bill, so check the bill on every listing.
 
-### What schools serve Del Mar Mesa?
+### Do Del Mar Mesa homes have an HOA?
 
-Elementary school depends on the street: Sage Canyon Elementary (74% of recent sales), Sycamore Ridge Elementary (26% of recent sales). High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with the district.
+It depends on the community. The community list on this page shows what we know for each one; confirm the current dues with the HOA.
 
-### How fast do homes sell in Del Mar Mesa?
+### How long do Del Mar Mesa homes take to sell?
 
-Over the last 12 months, the median home sold in 38 days on market.
+Longer than most of Carmel Valley: the median in the last 12 months was 31 days on market.
 
 ## Looking in Del Mar Mesa?
 

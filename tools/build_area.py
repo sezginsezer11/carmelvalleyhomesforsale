@@ -42,7 +42,11 @@ KML_AREA = {"Torrey Del Mar": "tdm", "Torrey Highlands": "tdm", "Pacific Highlan
 # Areas whose page lists every community with homes, sizes, HOA, Mello-Roos and last sale.
 GUIDE_AREAS = {"dmm"}
 # Another network site owns "<area> homes for sale" here, so this page leads with the area name.
-NAME_FOCUS = {"dmm": ("Del Mar Mesa, Carmel Valley: Communities, Prices &amp; HOA", "Del Mar Mesa, Carmel Valley")}
+NAME_FOCUS = {"dmm": ("Del Mar Mesa, Carmel Valley: Communities, Prices &amp; HOA", "Del Mar Mesa, Carmel Valley"),
+              # pacifichighlandsranchhomes.com owns "pacific highlands ranch homes for sale" (SEO plan, _network.md)
+              "phr": ("Pacific Highlands Ranch, Carmel Valley: Neighborhoods &amp; Sold Prices", "Pacific Highlands Ranch, Carmel Valley"),
+              # carmelvalley.com owns "torrey highlands homes for sale"
+              "tdm": ("Torrey Highlands, Carmel Valley: Neighborhoods &amp; Sold Prices", "Torrey Highlands, Carmel Valley")}
 NOTES = {
     "dmm": ["Some Del Mar Mesa neighborhoods pay Mello-Roos (a special tax, such as a school or facilities CFD) on top of regular "
             "property tax, and others don't. It shows as a separate line on the property tax bill, so check the bill on every listing."],

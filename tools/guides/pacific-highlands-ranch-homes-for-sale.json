@@ -1,0 +1,49 @@
+{
+  "reviewed": "2026-12-14",
+  "lead": "Pacific Highlands Ranch is the newest and most active part of Carmel Valley for single-family homes. Most of what sells here was built after 2010, in dozens of small tracts like Sendero Collection, Portico, Arabella, Elms and Almeria, around The Village at Pacific Highlands Ranch.",
+  "sections": [
+    {
+      "h2": "The most homes, the newest homes",
+      "paras": [
+        "More single-family homes sell here than in any other part of Carmel Valley: {n12} in the last 12 months. The median was {m12}, a little below the {cv_m12} Carmel Valley median, because most homes are four-bedroom plans of about 3,000 sq ft on lots near 5,700 sq ft.",
+        "The range is wide. Older 2003 homes in Villa Andalucia and Costa Del Sol sold near the bottom at {lo}, while the newest large homes in Vista Santa Fe, built around 2019 and 2020 on lots of a third of an acre, reached {hi}."
+      ]
+    },
+    {
+      "h2": "The Village, parks and trails",
+      "paras": [
+        "The Village at Pacific Highlands Ranch, which opened in 2015, gives the area its own center for shops, cafes and restaurants. The Pacific Highlands Ranch Community Park and Recreation Center added a skate park, pickleball courts and an off-leash dog area in 2019, and Robert's Ravine Trail, Lucas Rim Trail and the Lopelia Meadows bike path link the tracts together.",
+        "For buyers coming from older parts of Carmel Valley, the difference is the newness: modern plans and building systems throughout, but smaller yards."
+      ]
+    },
+    {
+      "h2": "Costs and schools",
+      "paras": [
+        "Pacific Highlands Ranch was built with Mello-Roos districts, and over half of recent sales showed a Mello-Roos line, along with an HOA in most tracts. The amounts vary by tract and year, so compare the full monthly cost, not just the price, against an older home elsewhere in Carmel Valley.",
+        "Elementary school depends on the street: <a href=\"/pacific-sky-elementary-homes-for-sale/\">Pacific Sky</a> and <a href=\"/sycamore-ridge-elementary-homes-for-sale/\">Sycamore Ridge</a> in the Del Mar Union district serve parts of the area, and Solana Beach School District schools serve much of the rest. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery; confirm by address."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "What do homes in Pacific Highlands Ranch sell for?",
+      "In the last 12 months, {n12} single-family homes sold at a median of {m12}, about {psf} per square foot, with sales from {lo} to {hi}."
+    ],
+    [
+      "How new are Pacific Highlands Ranch homes?",
+      "Most homes sold in the last five years were built between about 2004 and 2020, and half were built in 2016 or later."
+    ],
+    [
+      "Do Pacific Highlands Ranch homes pay Mello-Roos?",
+      "Many do. Over half of recent sales showed a Mello-Roos line, and the amount differs by tract and year. Check the property tax bill on each listing."
+    ],
+    [
+      "Which schools serve Pacific Highlands Ranch?",
+      "Pacific Sky or Sycamore Ridge Elementary in the Del Mar Union School District for some streets, and Solana Beach School District schools for much of the rest. Confirm the address with the district."
+    ],
+    [
+      "What is The Village at Pacific Highlands Ranch?",
+      "The area's shopping and dining center, opened in 2015, with shops, cafes and restaurants within walking or biking distance of many homes."
+    ]
+  ]
+}

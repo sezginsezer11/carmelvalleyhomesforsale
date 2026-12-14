@@ -1,4 +1,4 @@
-# Torrey Highlands Homes for Sale | Carmel Valley, San Diego 92130
+# Torrey Highlands, Carmel Valley: Neighborhoods & Sold Prices
 
 > Torrey Highlands single-family homes in Carmel Valley: 12-month median $2.08M, 7 neighborhoods, sold prices, schools and a map.
 
@@ -6,14 +6,32 @@ Source page: https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for
 
 *Carmel Valley · San Diego 92130*
 
-## Torrey Highlands Homes for Sale
+## Torrey Highlands, Carmel Valley
 
-Newer homes in Torrey Highlands, at the eastern edge of Carmel Valley near the SR-56 and Del Sur.
+Torrey Highlands is a small, early-2000s corner on the eastern edge of Carmel Valley, made up of a handful of communities such as Villamontes, Fairbanks Highlands, Palma Real and Collins Ranch. Nearly every home was built between 2001 and 2003, and only a few sell in a typical year. It is not the same place as Torrey Hills, which sits on the far south-west side near the I-5.
+
+By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
 - **Median sale, last 12 mo:** $2.08M
 - **Sold, last 12 mo:** 4
 - **Neighborhoods:** 7
 - **On market, last 12 mo:** 8 days
+
+## Two kinds of homes
+
+Most of Torrey Highlands is standard tract housing, with four- and five-bedroom homes of about 2,400 to 3,700 sq ft in communities like Villamontes and Palma Real. Fairbanks Highlands is different: larger homes on lots that can approach an acre, which is why the area's sale prices span such a wide range.
+
+Only 4 homes sold here in the last 12 months, at a median of $2,080,000, from $1,755,000 to $4,200,000. With so few sales, the median says little on its own; the individual sales below are a better guide.
+
+## Around Torrey Highlands
+
+Torrey Del Mar Neighborhood Park, opened in 2008, and the small Torrey Del Mar Plaza shopping center serve the area day to day. The Village at Pacific Highlands Ranch and the SR-56 are a short drive away.
+
+About half of recent sales listed an HOA and about half a Mello-Roos line, so check both on each listing.
+
+## Schools
+
+Torrey Highlands sits outside the Del Mar Union elementary map that the rest of this site uses, and most homes here are assigned to Solana Beach School District elementary schools. Confirm the school with the district for the exact address. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery.
 
 ## Torrey Highlands neighborhoods on the map
 
@@ -33,9 +51,9 @@ This search shows all of 92130. Zoom the map to Torrey Highlands, or ask me for 
 | Fairbanks Highlands — 93 homes · built 2001–2002 | 1 | $4.2M |
 | Palma Real — 82 homes · built 2002–2003 | 1 | $2.21M |
 | Collins Ranch — 53 homes · built 2002–2003 | — | — |
-| Maricel — built 2012–2013 | — | — |
 | Terrazzo — 59 homes · built 2001–2003 | — | — |
 | Valencia Collection — 8 homes · built 2002 | — | — |
+| Maricel — built 2012–2013 | — | — |
 
 ## Prices by home size
 
@@ -45,7 +63,7 @@ This search shows all of 92130. Zoom the map to Torrey Highlands, or ask me for 
 
 2 sales · about $745/sq ft · last sold $1.95M, Sep 2026
 
-4 single-family sales inside Torrey Highlands, last 12 months, as of December 4, 2026.
+4 single-family sales inside Torrey Highlands, last 12 months, as of December 14, 2026.
 
 ## Elementary schools
 
@@ -68,27 +86,23 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 | 7563 Mona Lane — Villamontes | 5 / 3 | $2,755,000 | Apr 14, 2025 |
 | 7589 Mona Lane — Terrazzo | 5 / 5 | $2,320,000 | Jan 14, 2025 |
 
-## Torrey Highlands Homes: Common Questions
+## Torrey Highlands: Common Questions
 
-### How much does a house in Torrey Highlands cost?
+### What do homes in Torrey Highlands sell for?
 
-In the last 12 months, 4 single-family homes in Torrey Highlands sold at a median of $2,080,000 (about $732 per sq ft), below the Carmel Valley median of $2,608,400. They sold for between $1,755,000 and $4,200,000.
+In the last 12 months, 4 single-family homes sold at a median of $2,080,000, from $1,755,000 to $4,200,000. Sales are few, so individual homes tell you more than the median.
 
-### Which neighborhoods are in Torrey Highlands?
+### Is Torrey Highlands the same as Torrey Hills?
 
-Torrey Highlands has 7 single-family neighborhoods, including Villamontes, Fairbanks Highlands, Palma Real, Collins Ranch, Maricel, Terrazzo.
+No. Torrey Highlands is on the eastern edge of Carmel Valley and was built mostly in 2001 to 2003. Torrey Hills is a separate neighborhood on the south-west side near the I-5.
 
-### How old are the homes in Torrey Highlands?
+### Which communities are in Torrey Highlands?
 
-Homes that sold in the last 5 years were built between 2001 and 2013, with a median year of 2002.
+Villamontes, Fairbanks Highlands, Palma Real, Collins Ranch, Terrazzo, Valencia Collection and Maricel account for most sales.
 
 ### What schools serve Torrey Highlands?
 
-Most homes are served by Solana Beach School District elementary schools. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with the district.
-
-### How fast do homes sell in Torrey Highlands?
-
-Over the last 12 months, the median home sold in 8 days on market.
+Most homes are served by Solana Beach School District elementary schools, and high school is Torrey Pines High. Confirm by address with the districts.
 
 ## Looking in Torrey Highlands?
 

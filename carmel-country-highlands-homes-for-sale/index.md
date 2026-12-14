@@ -8,12 +8,32 @@ Source page: https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-h
 
 ## Carmel Country Highlands Homes for Sale
 
-Larger 1990s and early-2000s homes on bigger lots in the hills of Carmel Country Highlands, many with five or more bedrooms.
+Carmel Country Highlands is the hillside part of Carmel Valley south of the SR-56, built out mostly between 2000 and 2008 in tracts like Belmont, [Lexington](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/), Derby Hill and Steeplechase. It is where Carmel Valley's five- and six-bedroom family homes are concentrated, and nearly all of it goes to Sage Canyon Elementary.
+
+By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
 - **Median sale, last 12 mo:** $3.23M
 - **Sold, last 12 mo:** 19
 - **Neighborhoods:** 8
 - **On market, last 12 mo:** 6 days
+
+## Built for big households
+
+Of the homes sold here in the last five years, about six in ten had five bedrooms, and roughly one in seven had six or more. A typical home runs about 3,500 sq ft on a lot near 7,100 sq ft, and the Derby Hill and Lexington homes on the larger hillside lots go well beyond that.
+
+In the last 12 months, 19 homes sold at a median of $3,225,000, well above the $2,606,800 Carmel Valley median, with sales from $2,132,000 for a smaller Carriage Run home to $4,100,000 for a large Derby Hill home on a lot of more than a third of an acre.
+
+## One school, one park, short commute
+
+About nine in ten recent sales here were in the [Sage Canyon Elementary](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) area, with a small corner going to Ocean Air. Sage Canyon Neighborhood Park, with four ballfields and five basketball courts, sits beside the school, and the Fishhead Creek trail runs through the area.
+
+The SR-56 is close by, so the I-5, Sorrento Valley and Del Mar Highlands Town Center are all a few minutes away.
+
+## How the market behaves here
+
+Homes here sell fast: the median home in the last 12 months went under contract in 6 days. Large family homes in a single-school area attract a steady pool of buyers, so a well-presented home rarely sits.
+
+About six in ten recent sales listed an HOA and a similar share a Mello-Roos line. Because the homes are now roughly 18 to 26 years old, check the original systems as well as the cosmetic updates.
 
 ## Carmel Country Highlands neighborhoods on the map
 
@@ -58,7 +78,7 @@ This search shows all of 92130. Zoom the map to Carmel Country Highlands, or ask
 
 7 sales · about $740/sq ft · last sold $3.5M, Oct 2026
 
-19 single-family sales inside Carmel Country Highlands, last 12 months, as of December 4, 2026.
+19 single-family sales inside Carmel Country Highlands, last 12 months, as of December 14, 2026.
 
 ## Elementary schools
 
@@ -84,25 +104,25 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 ## Carmel Country Highlands Homes: Common Questions
 
-### How much does a house in Carmel Country Highlands cost?
+### What do homes in Carmel Country Highlands sell for?
 
-In the last 12 months, 19 single-family homes in Carmel Country Highlands sold at a median of $3,225,000 (about $879 per sq ft), above the Carmel Valley median of $2,608,400. They sold for between $2,132,000 and $4,100,000.
+In the last 12 months, 19 single-family homes sold at a median of $3,225,000, about $879 per square foot, from $2,132,000 to $4,100,000.
 
-### Which neighborhoods are in Carmel Country Highlands?
+### Which neighborhoods make up Carmel Country Highlands?
 
-Carmel Country Highlands has 8 single-family neighborhoods, including Lexington, Belmont, Steeplechase, Derby Hill, Carriage Run, Breakers. Among those with at least three sales in the last 12 months, Steeplechase had the lowest median ($2.41M) and Lexington the highest ($3.33M).
+Belmont, Lexington, Derby Hill, Steeplechase, Breakers, Carriage Run and Saratoga account for most sales.
 
-### How old are the homes in Carmel Country Highlands?
+### What elementary school serves Carmel Country Highlands?
 
-Homes that sold in the last 5 years were built between 1998 and 2011, with a median year of 2001.
+Mostly Sage Canyon Elementary in the Del Mar Union School District, with a small part going to Ocean Air Elementary. High school is Torrey Pines High. Confirm by address.
 
-### What schools serve Carmel Country Highlands?
+### How big are the homes in Carmel Country Highlands?
 
-Elementary school depends on the street: Sage Canyon Elementary (91% of recent sales), Ocean Air Elementary (9% of recent sales). High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with the district.
+Most are five-bedroom homes of about 2,500 to 4,700 sq ft, built between 2000 and 2008, and some have six or seven bedrooms.
 
-### How fast do homes sell in Carmel Country Highlands?
+### Do Carmel Country Highlands homes pay HOA or Mello-Roos?
 
-Over the last 12 months, the median home sold in 6 days on market.
+Many do: about six in ten recent sales listed an HOA and a similar share showed Mello-Roos. Check the tax bill and HOA documents on each listing.
 
 ## Looking in Carmel Country Highlands?
 
