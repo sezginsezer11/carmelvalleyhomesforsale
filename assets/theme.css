@@ -220,3 +220,5 @@ main:focus{outline:none}
 .hoa-fee .hf-amt span,.hoa-fee .data-stamp{color:#46555f}
 /* count under the selected map tab: white on blue for 4.5:1 contrast */
 .lv-tabs button[aria-selected="true"] small{color:#fff}
+/* footer has three columns now that the network links are gone (SEO plan: no footer network links) */
+@media(min-width:861px){.footer-top{grid-template-columns:1.4fr 1fr 1fr}}
