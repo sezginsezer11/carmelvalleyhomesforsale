@@ -71,6 +71,30 @@ Sycamore Ridge School.
 
 Tap a neighborhood for what its homes sold for. Boundaries are approximate.
 
+## Pacific Highlands Ranch from above
+
+Short drone clips Sez shot around Pacific Highlands Ranch. Tap one to watch full screen.
+
+![Costa Del Sol homes from above, with a hot-air balloon over the hills](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=540,format=auto,quality=45,metadata=none/pacific-highlands-ranch/video/reels/phr-reel-costa-del-sol-poster.jpg)
+
+[Costa Del Sol](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/#neighborhoods)
+
+![The clock tower and shops at The Village at Pacific Highlands Ranch, from above](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=540,format=auto,quality=45,metadata=none/pacific-highlands-ranch/video/reels/phr-reel-village-poster.jpg)
+
+[The Village](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/#guide)
+
+![The Pacific Highlands Ranch Recreation Center pool, from straight above](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=540,format=auto,quality=45,metadata=none/pacific-highlands-ranch/video/reels/phr-reel-rec-center-poster.jpg)
+
+[Rec Center & pool](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/#guide)
+
+![Pacific Sky School and its field, from above](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=540,format=auto,quality=45,metadata=none/pacific-highlands-ranch/video/reels/phr-reel-pacific-sky-poster.jpg)
+
+[Pacific Sky School](https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/)
+
+![Pacific Trails Middle School buildings, from above](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=540,format=auto,quality=45,metadata=none/pacific-highlands-ranch/video/reels/phr-reel-pacific-trails-poster.jpg)
+
+[Pacific Trails Middle](https://www.carmelvalleyhomesforsale.com/carmel-valley-schools/)
+
 ## Carmel Valley houses for sale now
 
 This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask me for every listing inside it.

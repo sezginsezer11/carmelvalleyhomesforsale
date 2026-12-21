@@ -89,6 +89,16 @@ def fmt_date(d):
     return f"{d.strftime('%b')} {d.day}, {d.year}"
 
 
+def extras():
+    """Builder, build years, gated status, the closest elementary and the map pins, where an area has them.
+
+    tools/area_extras.json holds Sez's own neighborhood facts (see the file's own note on where they come
+    from). An area that is not in it simply gets a map without those filters, pins and card lines.
+    """
+    with open(os.path.join(TOOLS, "area_extras.json"), encoding="utf-8") as f:
+        return json.load(f)["areas"]
+
+
 def area_shapes():
     out = {}
     for name, polys in _placemarks(os.path.join(TOOLS, "kml", "carmel-valley-areas.kml")):
@@ -98,7 +108,39 @@ def area_shapes():
     return out
 
 
+EXTRAS = {}
+
+
+def reels_html(ex, label):
+    """A row of tall cards, one short muted drone loop each (assets/reels.js, assets/reels.css).
+
+    The clips and their posters are Sez's own, in the photo library under <area>/video/reels/. Without
+    JavaScript each card is simply a link to the page it names; reduced-motion and data-saver visitors
+    keep the still. An area with no reels in tools/area_extras.json gets no row at all.
+    """
+    rl = ex.get("reels")
+    if not rl:
+        return ""
+    cards = ""
+    for r in rl:
+        v = f"pacific-highlands-ranch/video/reels/phr-reel-{r['key']}"
+        poster = v + "-poster.jpg"
+        ss = ", ".join(f"{guides.photo_src(poster, w, 45, 'none')} {w}w" for w in (360, 540, 720))
+        cards += (f'<a class="reel" href="{r["href"]}" data-cta="{r["cta"]}">'
+                  f'<img src="{guides.photo_src(poster, 540, 45, "none")}" srcset="{ss}" sizes="(max-width: 760px) 41vw, 236px" '
+                  f'width="720" height="1280" alt="{r["alt"]}" loading="lazy" decoding="async">'
+                  f'<video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" data-src="{guides.PHOTOS}/{v}.mp4"></video>'
+                  f'<span class="reel-label">{r["label"]}</span></a>')
+    intro = ex.get("reels_intro", f"Short drone clips Sez shot around {label}. Tap one to watch full screen.")
+    return (f'<section class="reels-sec" id="from-above">\n  <div class="wrap"><h2 class="h3">{label} from above</h2>'
+            f'<p class="note">{intro} <button class="reels-pause" type="button" aria-pressed="false" hidden>Pause videos</button></p></div>'
+            f'<div class="reels">{cards}</div>\n</section>')
+
+
 def build(key, shapes, hub_comms, all_rows):
+    global EXTRAS
+    if not EXTRAS:
+        EXTRAS = extras()
     label, path = AREA_LABELS[key], area_path(key)
     rings = shapes[key]
     inside = lambda r: r.get("lat") and any(_inside(r["lng"], r["lat"], p) for p in rings)  # noqa: E731
@@ -132,6 +174,7 @@ def build(key, shapes, hub_comms, all_rows):
         nb.append({"n": c["n"], "homes": c.get("homes"), "sales": len(g), "prices": [r["close_price"] for r in g],
                    "med": med(g12), "n12": len(g12), "p12": g12,
                    "built": (f"{min(ybs)}" if min(ybs) == max(ybs) else f"{min(ybs)}&ndash;{max(ybs)}") if ybs else "",
+                   "yrs": [min(ybs), max(ybs)] if ybs else None,
                    "url": NEIGHBORHOOD_PAGES.get(c["n"]), "p": c["p"]})
     nb.sort(key=lambda x: (-x["n12"], -x["sales"], x["n"]))
     nb_rows = ""
@@ -256,9 +299,41 @@ def build(key, shapes, hub_comms, all_rows):
     if len(desc) > 160:
         desc = f"{label} homes in Carmel Valley: 12-month median {short(m12)}, {len(comms)} neighborhoods, sold prices and a map."
     color = COLORS.get(key, "#0b5c8c")
-    mapdata = json.dumps({"area": [[[round(y, 5), round(x, 5)] for x, y in p] for p in rings],
-                          "nb": [{"n": x["n"], "m": short(x["med"]) if x["med"] else None, "k": x["n12"], "r": span(x["p12"]) if x["p12"] else "", "s": x["sales"], "u": x["url"], "p": x["p"]} for x in nb]},
-                         separators=(",", ":"))
+    # ---- the neighborhood map (assets/nmap.js): the area outline, every neighborhood with the facts this
+    # area has, and the school/park/shopping pins that fall inside it. Anything missing is simply left out.
+    area_ring = [[[round(y, 5), round(x, 5)] for x, y in p] for p in rings]
+    ex = EXTRAS.get(key, {})
+    facts = ex.get("facts", {})
+    nbd = []
+    for x in nb:
+        f = facts.get(x["n"], {})
+        o = {"n": x["n"], "p": x["p"]}
+        if x["url"]:
+            o["u"] = x["url"]
+        if f.get("gated"):
+            o["g"] = 1
+        for src, dst in (("builder", "b"), ("years", "y"), ("school", "s"), ("miles", "d")):
+            if f.get(src):
+                o[dst] = f[src]
+        if x["homes"] or f.get("homes"):
+            o["h"] = x["homes"] or f["homes"]
+        if x["yrs"]:
+            o["yr"] = x["yrs"]
+        if x["n12"]:
+            o["k"] = x["n12"]
+            if x["med"]:
+                o["m"] = short(x["med"])
+            if x["p12"]:
+                o["r"] = span(x["p12"])
+        elif x["sales"]:
+            o["f"] = x["sales"]
+        nbd.append(o)
+    here = lambda la, ln: any(_inside(ln, la, p) for p in rings)  # noqa: E731
+    sch = [{"n": s["name"], "lat": s["lat"], "lng": s["lng"], "d": s["district"], "g": s["grades"]}
+           for s in ex.get("schools", []) if here(s["lat"], s["lng"])]
+    pl = [{"n": p_["name"], "lat": p_["lat"], "lng": p_["lng"], "k": p_["kind"]}
+          for p_ in ex.get("places", []) if here(p_["lat"], p_["lng"])]
+    mapdata = json.dumps({"area": area_ring, "nb": nbd, "sch": sch, "pl": pl}, separators=(",", ":"))
 
     page = f'''<!doctype html>
 <html lang="en">
@@ -276,6 +351,7 @@ def build(key, shapes, hub_comms, all_rows):
 <meta name="twitter:card" content="{"summary_large_image" if guide and guide.get("hero") else "summary"}">
 {guides.hero_og(guide) if guide else ""}
 <link rel="alternate" type="text/markdown" href="{SITE}{path}index.md">
+<link rel="stylesheet" href="/assets/nmap.css">{'<link rel="stylesheet" href="/assets/reels.css">' if ex.get("reels") else ""}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" media="print" onload="this.media='all'">
@@ -290,17 +366,6 @@ def build(key, shapes, hub_comms, all_rows):
   .ar-hero .eyebrow i{{width:10px;height:10px;border-radius:50%;background:{color}}}
   .ar-hero h1{{font-size:clamp(28px,4.4vw,44px);font-weight:800;line-height:1.1;letter-spacing:-.02em;max-width:820px}}
   .ar-hero p{{font-size:16px;color:#3f4852;margin-top:12px;max-width:720px}}
-  .ar-map{{position:relative;z-index:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}}
-  #arMap{{height:min(60vh,520px);background:#e8ecef}}
-  .map-views{{position:absolute;top:10px;right:10px;z-index:500;display:flex;background:#fff;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,.18);overflow:hidden}}
-  .map-views button{{border:0;background:#fff;font:600 12.5px var(--sans);padding:7px 11px;cursor:pointer;color:#37404a}}
-  .map-views button[aria-pressed="true"]{{background:var(--lake);color:#fff}}
-  .map-card{{position:absolute;left:10px;bottom:10px;right:10px;max-width:300px;z-index:500;background:#fff;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.18);padding:12px 14px;display:none}}
-  .map-card.show{{display:block}}
-  .map-card h3{{font-size:16px;font-weight:800;margin-right:22px}}
-  .map-card .mc-m{{font-size:13.5px;color:var(--label);margin-top:3px}}
-  .map-card a{{display:inline-block;margin-top:8px;background:var(--lake);color:#fff;font-weight:600;font-size:13.5px;padding:7px 12px;border-radius:7px}}
-  .map-card .x{{position:absolute;top:6px;right:10px;border:0;background:none;font-size:20px;color:var(--label);cursor:pointer}}
   .leaflet-tooltip.lbl{{background:none;border:0;box-shadow:none;padding:0;color:#101418;font-weight:700;font-size:11px;text-shadow:0 0 3px #fff,0 0 3px #fff;white-space:nowrap}}
   .leaflet-tooltip.lbl::before{{display:none}}
   .note{{font-size:13px;color:var(--label);margin-top:10px}}
@@ -337,7 +402,6 @@ def build(key, shapes, hub_comms, all_rows):
     .two{{grid-template-columns:minmax(0,1fr)}}
     .tbl{{font-size:13.5px}}
     .tbl td{{padding:10px 5px}}
-    #arMap{{height:56vh}}
   }}
 </style>
 </head>
@@ -374,10 +438,12 @@ def build(key, shapes, hub_comms, all_rows):
 <section id="map-section" style="padding-top:28px;padding-bottom:20px">
   <div class="wrap">
     <h2 class="h3">{e(label)} neighborhoods on the map</h2>
-    <div class="ar-map"><div id="arMap" role="region" aria-label="Map of {e(label)} and its neighborhoods"></div><div class="map-views" role="group" aria-label="Map view"><button type="button" data-b="sat" aria-pressed="true">Satellite</button><button type="button" data-b="map" aria-pressed="false">Map</button></div><div class="map-card" id="mcard" aria-live="polite"></div></div>
+    <div class="nmap" data-key="{key}" data-label="Map of {e(label)} and its neighborhoods"></div>
     <p class="note">Tap a neighborhood for what its homes sold for. Boundaries are approximate.</p>
   </div>
 </section>
+
+{reels_html(ex, label)}
 
 <section class="listings" id="listings" style="padding-top:12px;padding-bottom:16px">
   <div class="wrap">
@@ -445,33 +511,8 @@ def build(key, shapes, hub_comms, all_rows):
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="/assets/basemap.js"></script>
-<script>
-(function(){{
-  var D={mapdata}, C='{color}', sel=null;
-  function esc(s){{return String(s).replace(/[&<>"]/g,function(c){{return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c]}});}}
-  var map=L.map('arMap',{{scrollWheelZoom:false,zoomSnap:0.5}});
-  // outlines are white over satellite and the area color over the street map
-  var LN='#ffffff', BM=CVBase(map);
-  var area=L.polygon(D.area,{{color:LN,weight:2.5,dashArray:'6 5',fill:false,interactive:false}}).addTo(map);
-  var card=document.getElementById('mcard');
-  var layers=D.nb.map(function(o){{
-    var l=L.polygon(o.p,{{color:LN,weight:1.2,fillColor:C,fillOpacity:.32}}).addTo(map);
-    l.bindTooltip(o.n,{{sticky:true,direction:'top'}});
-    l.on('click',function(ev){{L.DomEvent.stopPropagation(ev);pick(o,l);}});
-    return l;}});
-  function pick(o,l){{
-    if(sel)sel.setStyle({{weight:1.2,color:LN,fillOpacity:.32}});sel=l;l.setStyle({{weight:3,color:'#101418',fillOpacity:.6}});
-    card.innerHTML='<button type="button" class="x" aria-label="Close">&times;</button><h3>'+esc(o.n)+'</h3><div class="mc-m">'+(o.k?(o.m?'12-mo median '+o.m+' ('+o.k+' sold)<br>':'')+'Sold for '+o.r+' in the last 12 months':'No sales in the last 12 months')+'</div>'
-      +(o.u?'<a href="'+o.u+'">Neighborhood guide &rarr;</a>':'<a href="#contact">Ask about '+esc(o.n)+'</a>');
-    card.classList.add('show');card.querySelector('.x').onclick=function(){{card.classList.remove('show');l.setStyle({{weight:1.2,color:LN,fillOpacity:.32}});sel=null;}};
-  }}
-  map.on('click',function(){{card.classList.remove('show');if(sel){{sel.setStyle({{weight:1.2,color:LN,fillOpacity:.32}});sel=null;}}}});
-  CVBase.bind(BM,document.querySelector('.ar-map .map-views'),function(k){{LN=k==='sat'?'#ffffff':C;area.setStyle({{color:LN}});
-    layers.forEach(function(l){{if(l!==sel)l.setStyle({{color:LN}});}});}});
-  function fit(){{map.invalidateSize();map.fitBounds(area.getBounds(),{{padding:[12,12]}});}}
-  fit();window.addEventListener('load',fit);
-}})();
-</script>
+<script>window.NMAP=window.NMAP||{{}};window.NMAP['{key}']={mapdata};</script>
+<script src="/assets/nmap.js" defer></script>{'<script src="/assets/reels.js" defer></script>' if ex.get("reels") else ""}
 {f"<script>{guides.LOOP_JS}</script>" if guides.has_video(guide) else ""}
 {hide_js}
 </body>
@@ -487,6 +528,7 @@ def build(key, shapes, hub_comms, all_rows):
 
 
 if __name__ == "__main__":
+    EXTRAS = extras()
     shapes = area_shapes()
     _, hub_comms, _ = load_hub()
     rows = load_sales()

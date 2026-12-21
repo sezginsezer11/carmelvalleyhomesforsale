@@ -1,0 +1,353 @@
+{
+ "_source": "Sez Sezer's own Pacific Highlands Ranch neighborhood data (pacifichighlandsranchhomes repo, data/communities.json, built from his Google My Maps boundaries). Builder, build years, home counts, gated status and the closest elementary with its distance. Sales figures on these pages come from the MLS data in tools/sold_data.py, not from here. The reels are Sez's own 4-second drone loops in the photo library (pacific-highlands-ranch/video/reels/), the same clips as on pacifichighlandsranchhomes.com.",
+ "areas": {
+  "phr": {
+   "facts": {
+    "The Highlands": {
+     "builder": "Tri Pointe Homes",
+     "years": "2022",
+     "homes": 42,
+     "gated": true,
+     "school": "Solana Ranch Elementary",
+     "miles": 0.8
+    },
+    "Vista Santa Fe": {
+     "builder": "Pardee Homes",
+     "years": "2019–2020",
+     "homes": 44,
+     "gated": true,
+     "school": "Solana Ranch Elementary",
+     "miles": 0.5
+    },
+    "Sendero Collection": {
+     "builder": "Pardee Homes",
+     "years": "2020–2022",
+     "homes": 81,
+     "school": "Pacific Sky School",
+     "miles": 0.6
+    },
+    "Palomar": {
+     "builder": "Toll Brothers",
+     "years": "2018–2021",
+     "gated": true,
+     "school": "Solana Ranch Elementary",
+     "miles": 0.4
+    },
+    "Terraza": {
+     "builder": "Pardee Homes",
+     "years": "2019",
+     "homes": 81,
+     "school": "Solana Ranch Elementary",
+     "miles": 0.4
+    },
+    "Vista Del Mar": {
+     "builder": "Pardee Homes",
+     "years": "2019",
+     "school": "Solana Ranch Elementary",
+     "miles": 0.5
+    },
+    "Carmel": {
+     "builder": "Pardee Homes",
+     "years": "2019",
+     "school": "Solana Ranch Elementary",
+     "miles": 0.6
+    },
+    "Sendero": {
+     "builder": "Pardee Homes",
+     "years": "2018",
+     "school": "Solana Ranch Elementary",
+     "miles": 0.4
+    },
+    "Almeria": {
+     "builder": "Pardee Homes",
+     "years": "2017",
+     "school": "Solana Ranch Elementary",
+     "miles": 0.2
+    },
+    "Artesana": {
+     "builder": "Pardee Homes",
+     "years": "2017",
+     "homes": 56,
+     "gated": true,
+     "school": "Solana Ranch Elementary",
+     "miles": 0.7
+    },
+    "Olvera": {
+     "builder": "Pardee Homes",
+     "years": "2017",
+     "homes": 84,
+     "school": "Solana Ranch Elementary",
+     "miles": 0.3
+    },
+    "Portofino": {
+     "builder": "Meritage Homes",
+     "years": "2017",
+     "homes": 51,
+     "school": "Pacific Sky School",
+     "miles": 0.3
+    },
+    "Meadowood": {
+     "builder": "Hallmark Communities",
+     "years": "2017",
+     "homes": 16,
+     "school": "Pacific Sky School",
+     "miles": 0.5
+    },
+    "Brightwater": {
+     "builder": "Pardee Homes",
+     "school": "Solana Ranch Elementary",
+     "miles": 0.6
+    },
+    "Hampton Lane": {
+     "builder": "Pardee Homes",
+     "school": "Solana Ranch Elementary",
+     "miles": 0.6
+    },
+    "Cassavia": {
+     "builder": "Pardee Homes",
+     "years": "2016–2017",
+     "school": "Pacific Sky School",
+     "miles": 0.2
+    },
+    "Sterling": {
+     "builder": "Lennar",
+     "years": "2016",
+     "homes": 51,
+     "school": "Pacific Sky School",
+     "miles": 0.2
+    },
+    "Manzanita Trail": {
+     "builder": "Pardee Homes",
+     "years": "2010–2012",
+     "homes": 148,
+     "school": "Solana Ranch Elementary",
+     "miles": 0.3
+    },
+    "Canterra": {
+     "builder": "Pardee Homes",
+     "years": "2015",
+     "homes": 89,
+     "school": "Pacific Sky School",
+     "miles": 0.4
+    },
+    "Verana": {
+     "builder": "Pardee Homes",
+     "years": "2015",
+     "homes": 78,
+     "school": "Pacific Sky School",
+     "miles": 0.2
+    },
+    "Casabella": {
+     "builder": "Pardee Homes",
+     "years": "2015",
+     "homes": 130,
+     "school": "Pacific Sky School",
+     "miles": 0.5
+    },
+    "Casabella Collection": {
+     "builder": "Pardee Homes",
+     "years": "2015",
+     "homes": 17,
+     "school": "Pacific Sky School",
+     "miles": 0.5
+    },
+    "Elms": {
+     "builder": "Taylor Morrison",
+     "years": "2015",
+     "homes": 86,
+     "school": "Pacific Sky School",
+     "miles": 0.5
+    },
+    "Ivy": {
+     "builder": "Taylor Morrison",
+     "years": "2015",
+     "homes": 62,
+     "school": "Pacific Sky School",
+     "miles": 0.5
+    },
+    "Rancho Glens Estates": {
+     "builder": "Custom-built",
+     "years": "1992–1996",
+     "homes": 33,
+     "gated": true,
+     "school": "Pacific Sky School",
+     "miles": 0.3
+    },
+    "Costa Del Sol": {
+     "builder": "Barratt American",
+     "years": "2002",
+     "homes": 165,
+     "school": "Pacific Sky School",
+     "miles": 0.4
+    },
+    "Costa Del Sol West": {
+     "years": "2003",
+     "school": "Pacific Sky School",
+     "miles": 0.4
+    },
+    "Bordeaux": {
+     "builder": "Pardee Homes",
+     "years": "2003",
+     "homes": 106,
+     "school": "Sycamore Ridge School",
+     "miles": 0.2
+    },
+    "Santa Barbara": {
+     "builder": "Pardee Homes",
+     "years": "2003",
+     "homes": 98,
+     "gated": true,
+     "school": "Solana Ranch Elementary",
+     "miles": 0.6
+    },
+    "Portico": {
+     "builder": "Pardee Homes",
+     "years": "2004",
+     "homes": 186,
+     "school": "Solana Ranch Elementary",
+     "miles": 0.1
+    },
+    "Santa Rosa": {
+     "builder": "Pardee Homes",
+     "years": "2005",
+     "homes": 124,
+     "school": "Solana Ranch Elementary",
+     "miles": 0.2
+    },
+    "Arabella": {
+     "builder": "Pardee Homes",
+     "years": "2005–2007",
+     "homes": 140,
+     "school": "Solana Ranch Elementary",
+     "miles": 0.2
+    },
+    "Soleil at Bordeaux": {
+     "builder": "Pardee Homes",
+     "years": "2006",
+     "homes": 163,
+     "school": "Sycamore Ridge School",
+     "miles": 0.2
+    },
+    "Sandy Lane": {
+     "years": "2013",
+     "school": "Pacific Sky School",
+     "miles": 0.2
+    },
+    "Villa Andalucia": {
+     "school": "Pacific Sky School",
+     "miles": 0.3
+    }
+   },
+   "schools": [
+    {
+     "name": "Solana Ranch Elementary",
+     "lat": 32.96542,
+     "lng": -117.19169,
+     "district": "Solana Beach School District",
+     "grades": "K–6"
+    },
+    {
+     "name": "Sycamore Ridge School",
+     "lat": 32.95421,
+     "lng": -117.19905,
+     "district": "Del Mar Union School District",
+     "grades": "K–6"
+    },
+    {
+     "name": "Pacific Sky School",
+     "lat": 32.96257,
+     "lng": -117.17458,
+     "district": "Del Mar Union School District",
+     "grades": "K–6"
+    },
+    {
+     "name": "Sage Canyon School",
+     "lat": 32.92617,
+     "lng": -117.20354,
+     "district": "Del Mar Union School District",
+     "grades": "K–6"
+    },
+    {
+     "name": "Pacific Trails Middle School",
+     "lat": 32.95794,
+     "lng": -117.18655,
+     "district": "San Dieguito Union High School District",
+     "grades": "7–8"
+    },
+    {
+     "name": "Carmel Valley Middle School",
+     "lat": 32.94759,
+     "lng": -117.23131,
+     "district": "San Dieguito Union High School District",
+     "grades": "7–8"
+    },
+    {
+     "name": "Canyon Crest Academy",
+     "lat": 32.95715,
+     "lng": -117.18929,
+     "district": "San Dieguito Union High School District",
+     "grades": "9–12"
+    },
+    {
+     "name": "Torrey Pines High School",
+     "lat": 32.9574,
+     "lng": -117.2249,
+     "district": "San Dieguito Union High School District",
+     "grades": "9–12"
+    }
+   ],
+   "places": [
+    {
+     "name": "Pacific Highlands Ranch Community Park & Recreation Center",
+     "lat": 32.96048,
+     "lng": -117.18605,
+     "kind": "park"
+    },
+    {
+     "name": "The Village at Pacific Highlands Ranch",
+     "lat": 32.9618,
+     "lng": -117.19016,
+     "kind": "shopping"
+    }
+   ],
+   "reels": [
+    {
+     "key": "costa-del-sol",
+     "label": "Costa Del Sol",
+     "alt": "Costa Del Sol homes from above, with a hot-air balloon over the hills",
+     "href": "#neighborhoods",
+     "cta": "See every neighborhood"
+    },
+    {
+     "key": "village",
+     "label": "The Village",
+     "alt": "The clock tower and shops at The Village at Pacific Highlands Ranch, from above",
+     "href": "#guide",
+     "cta": "Read about The Village"
+    },
+    {
+     "key": "rec-center",
+     "label": "Rec Center &amp; pool",
+     "alt": "The Pacific Highlands Ranch Recreation Center pool, from straight above",
+     "href": "#guide",
+     "cta": "Read about parks and trails"
+    },
+    {
+     "key": "pacific-sky",
+     "label": "Pacific Sky School",
+     "alt": "Pacific Sky School and its field, from above",
+     "href": "/pacific-sky-elementary-homes-for-sale/",
+     "cta": "Homes near Pacific Sky"
+    },
+    {
+     "key": "pacific-trails",
+     "label": "Pacific Trails Middle",
+     "alt": "Pacific Trails Middle School buildings, from above",
+     "href": "/carmel-valley-schools/",
+     "cta": "See Carmel Valley schools"
+    }
+   ],
+   "reels_intro": "Short drone clips Sez shot around Pacific Highlands Ranch. Tap one to watch full screen."
+  }
+ }
+}

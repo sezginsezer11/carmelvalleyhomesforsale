@@ -1,0 +1,50 @@
+/* "From above": a row of tall cards, each playing one of Sez's own short drone loops, and the
+   full-screen viewer behind them (assets/reels.js). Type and the one accent colour come from this
+   site: the pause link is lake blue, the labels sit on the clip itself. */
+.reels-sec{padding-top:8px;padding-bottom:4px}
+.reels-sec h2{margin-bottom:4px}
+.reels-sec .note .reels-pause{font:inherit;font-weight:600;color:var(--lake);background:none;border:0;padding:6px 0;min-height:24px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.reels-sec .note .reels-pause[hidden]{display:none}
+.reels{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;
+  scroll-padding-inline:max(24px,calc((100vw - 1156px) / 2 + 24px));
+  padding:14px max(24px,calc((100vw - 1156px) / 2 + 24px)) 22px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.reels::-webkit-scrollbar{display:none}
+.reel{position:relative;flex:0 0 auto;width:min(46vw,236px);aspect-ratio:9/16;border-radius:20px;overflow:hidden;
+  scroll-snap-align:start;background:var(--mist);box-shadow:0 6px 20px rgba(16,20,24,.14);transition:transform .2s ease}
+.reel:hover{transform:translateY(-3px)}
+.reel:active{transform:scale(.98)}
+.reel:focus-visible{outline:3px solid var(--lake);outline-offset:3px}
+.reel img,.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel video{opacity:0;transition:opacity .4s ease}
+.reel.playing video{opacity:1}
+.reel::after{content:'';position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(transparent,rgba(10,16,24,.58));pointer-events:none}
+.reel-label{position:absolute;left:12px;right:12px;bottom:14px;z-index:1;color:#fff;font-weight:600;font-size:14.5px;line-height:1.25;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+@media (prefers-reduced-motion: reduce){.reel,.reel video{transition:none}.reel:hover{transform:none}}
+@media (max-width:760px){.reels{padding-left:16px;padding-right:16px;scroll-padding-inline:16px;gap:10px}.reel{width:41vw;border-radius:16px}}
+
+/* full-screen viewer: one clip a screen, swipe sideways, a button to the page it belongs to */
+body.rv-open{overflow:hidden}
+.rv{position:fixed;inset:0;z-index:1000;background:#000;display:none}
+.rv.on{display:block}
+.rv-track{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
+.rv-track::-webkit-scrollbar{display:none}
+.rv-slide{flex:0 0 100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;align-items:center;justify-content:center}
+.rv-frame{position:relative;height:100%;width:100%;max-width:calc(100dvh * 9 / 16);overflow:hidden;background:#111}
+.rv-frame img,.rv-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rv-frame video{opacity:0;transition:opacity .35s ease}
+.rv-slide.playing video{opacity:1}
+.rv-frame::after{content:'';position:absolute;inset:auto 0 0 0;height:34%;background:linear-gradient(transparent,rgba(0,0,0,.6));pointer-events:none}
+.rv-info{position:absolute;left:20px;right:20px;bottom:calc(34px + env(safe-area-inset-bottom));z-index:1;color:#fff}
+.rv-title{margin:0 0 12px;font-size:1.3rem;font-weight:700;letter-spacing:-.01em;text-shadow:0 1px 4px rgba(0,0,0,.4)}
+.rv-cta{display:inline-flex;align-items:center;gap:6px;padding:11px 18px;border-radius:999px;background:#fff;color:var(--ink);font-weight:600;font-size:.95rem;text-decoration:none}
+.rv-cta:hover{background:var(--mist);color:var(--ink)}
+.rv-close,.rv-nav{position:absolute;z-index:2;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:rgba(20,20,20,.45);color:#fff;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.rv-close{top:calc(14px + env(safe-area-inset-top));right:14px}
+.rv-nav{top:50%;transform:translateY(-50%)}
+.rv-prev{left:18px}.rv-next{right:18px}
+.rv-nav:disabled{opacity:0;pointer-events:none}
+.rv-dots{position:absolute;z-index:2;top:calc(30px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);display:flex;gap:5px}
+.rv-dots i{width:22px;height:3px;border-radius:2px;background:rgba(255,255,255,.35)}
+.rv-dots i.on{background:#fff}
+@media (hover:none){.rv-nav{display:none}}
+@media (prefers-reduced-motion: reduce){.rv-frame video{transition:none}}

@@ -1,6 +1,6 @@
 # South of Del Mar Heights Road Homes for Sale | Carmel Valley, San Diego 92130
 
-> South of Del Mar Heights Road single-family homes in Carmel Valley: 12-month median $2.34M, 25 neighborhoods, sold prices, schools and a map.
+> South of Del Mar Heights Road single-family homes in Carmel Valley: 12-month median $2.36M, 25 neighborhoods, sold prices, schools and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/
 
@@ -12,7 +12,7 @@ South of Del Mar Heights Road is one of the busiest parts of Carmel Valley for s
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
-- **Median sale, last 12 mo:** $2.34M
+- **Median sale, last 12 mo:** $2.36M
 - **Sold, last 12 mo:** 45
 - **Neighborhoods:** 25
 - **On market, last 12 mo:** 9 days
@@ -21,7 +21,7 @@ By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2
 
 With 45 single-family sales in the last 12 months, buyers have a lot to choose from, across a wide range of sizes. Three, four and five bedrooms all sell in good numbers, from about 2,000 to 4,100 sq ft.
 
-That range shows in prices. The median was $2,335,000, below the $2,606,800 Carmel Valley median, with sales from $1,490,000 for an original 1985 home in the Pines to $3,835,000 for a large late-1990s home. For buyers, this is often the best place to find a first Carmel Valley house; for move-up buyers, Sonoma, Amador and Private Collection have the larger plans.
+That range shows in prices. The median was $2,360,000, below the $2,610,000 Carmel Valley median, with sales from $1,490,000 for an original 1985 home in the Pines to $3,835,000 for a large late-1990s home. For buyers, this is often the best place to find a first Carmel Valley house; for move-up buyers, Sonoma, Amador and Private Collection have the larger plans.
 
 ## Parks, paths and shopping
 
@@ -50,12 +50,12 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
 | Cantamar — 227 homes · built 1989–1994 | 9 | $2M–$3.28M |
-| Sonoma — 219 homes · built 1990–1997 | 6 | $2.65M–$3.33M |
+| Sonoma — 219 homes · built 1990–1997 | 7 | $2.65M–$3.33M |
 | San Remo — 289 homes · built 1987–1991 | 5 | $1.9M–$2.29M |
 | Del Mar Place — 241 homes · built 1987–2002 | 3 | $2.1M–$3.13M |
-| Seabridge — 171 homes · built 1986–1996 | 3 | $1.9M–$2.25M |
 | Palisades — 164 homes · built 1995–1997 | 3 | $2.25M–$2.6M |
 | Provence — 57 homes · built 1998–1999 | 3 | $2.7M–$2.98M |
+| Seabridge — 171 homes · built 1986–1996 | 2 | $2.18M–$2.25M |
 | Creek Park — 155 homes · built 1984–1985 | 2 | $2.03M–$2.1M |
 | Pines — 176 homes · built 1985 | 2 | $1.49M–$1.83M |
 | Estates — 99 homes · built 1994–1995 | 2 | $2.57M–$2.8M |
@@ -65,10 +65,10 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 | Amador — 38 homes · built 1999 | 1 | $3.44M |
 | Hunt Club — 50 homes · built 2002 | 1 | $3.04M |
 | Triple Crown — 41 homes · built 2002 | 1 | $3.08M |
-| Huntington Heights — 132 homes · built 1996–1998 | — | — |
 | Granada — 73 homes · built 1991–1994 | — | — |
-| Heights — 566 homes · built 1988–1989 | — | — |
+| Huntington Heights — 132 homes · built 1996–1998 | — | — |
 | Wild Horse — 55 homes · built 2000–2002 | — | — |
+| Heights — 566 homes · built 1988–1989 | — | — |
 | Bayshore — 149 homes · built 1986–1987 | — | — |
 | Carmel Village — 51 homes · built 2000 | — | — |
 | Palma Del Mar — 78 homes · built 1998–1999 | — | — |
@@ -85,15 +85,15 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 
 ### 2,000–3,000 sq ft
 
-**$1.9M–$2.6M**
+**$1.92M–$2.6M**
 
-24 sales · about $919/sq ft · last sold $2M, Nov 2026
+23 sales · about $919/sq ft · last sold $2M, Nov 2026
 
 ### 3,000–4,000 sq ft
 
 **$2.65M–$3.28M**
 
-11 sales · about $846/sq ft · last sold $3.13M, Oct 2026
+12 sales · about $846/sq ft · last sold $2.68M, Dec 2026
 
 ### 4,000–5,000 sq ft
 
@@ -101,7 +101,7 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 
 6 sales · about $799/sq ft · last sold $3.44M, Sep 2026
 
-45 single-family sales inside South of Del Mar Heights Road, last 12 months, as of December 14, 2026.
+45 single-family sales inside South of Del Mar Heights Road, last 12 months, as of December 21, 2026.
 
 ## Elementary schools
 
@@ -116,6 +116,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 | Address | Bd / Ba | Price | Closed |
 |---|---|---|---|
+| 5051 Zimmer Cove — Sonoma | 5 / 5 | $2,677,000 | Dec 9, 2026 |
 | 12645 Intermezzo Way — Cantamar | 3 / 3 | $1,995,000 | Nov 13, 2026 |
 | 4505 Falcon Ridge Court — Del Mar Place | 3 / 3 | $2,100,000 | Nov 2, 2026 |
 | 12661 MONTEREY CYPRESS — Del Mar Place | 5 / 4 | $3,125,000 | Oct 30, 2026 |
@@ -125,13 +126,12 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 | 3970 Carmel Brooks Way — Pines | 3 / 3 | $1,490,000 | Sep 9, 2026 |
 | 4953 McGill Way — Sonoma | 5 / 5 | $2,650,000 | Sep 4, 2026 |
 | 12797 Jordan Ridge Ct — Estates | 5 / 3 | $2,570,000 | Sep 4, 2026 |
-| 12699 Brubaker Ct — Palisades | 4 / 3 | $2,250,000 | Sep 2, 2026 |
 
 ## South of Del Mar Heights Road Homes: Common Questions
 
 ### What do houses south of Del Mar Heights Road sell for?
 
-In the last 12 months, 45 single-family homes sold at a median of $2,335,000, about $892 per square foot, ranging from $1,490,000 to $3,835,000.
+In the last 12 months, 45 single-family homes sold at a median of $2,360,000, about $892 per square foot, ranging from $1,490,000 to $3,835,000.
 
 ### Which neighborhoods are south of Del Mar Heights Road?
 

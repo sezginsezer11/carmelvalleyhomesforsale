@@ -1,0 +1,117 @@
+/* Neighborhood map on the area pages (assets/nmap.js builds the markup).
+   This site's lake blue, not the greens on pacifichighlandsranchhomes.com: each neighborhood gets its
+   own shade of #0b5c8c, gated ones are outlined with a dash, and gold (#c9a96e) is used only on the
+   key swatches and the hairline beside the caption, never on anything you can click. */
+.nmap{margin-top:18px;background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+
+/* filters */
+.nm-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:14px}
+.nm-controls button,.nm-overlay button{font:500 .88rem var(--sans);padding:9px 15px;border:0;border-radius:999px;background:var(--mist);color:var(--ink);cursor:pointer;transition:background-color .15s ease,transform .2s cubic-bezier(.2,.8,.2,1)}
+.nm-controls button:hover{background:#e3e7ec}
+.nm-controls button:active,.nm-overlay button:active{transform:scale(.96);transition:transform .1s ease-out}
+.nm-controls button[aria-pressed=true]{background:var(--lake);color:#fff}
+.nm-controls .n{font-weight:600;opacity:.6;margin-left:2px}
+.nm-controls .n:empty{display:none}
+.nm-school-label{font-size:.86rem;color:var(--label);display:flex;gap:8px;align-items:center;margin-left:auto}
+.nm-school-sel{font:500 .9rem var(--sans);padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink)}
+
+/* list beside the map */
+.nm-body{display:grid;grid-template-columns:300px 1fr;gap:0;border-top:1px solid var(--line)}
+.nm-list{border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0;max-height:620px}
+.nm-search{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.nm-search input{flex:1;min-width:0;font:400 .9rem var(--sans);padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink)}
+.nm-search input:focus{outline:2px solid var(--lake);outline-offset:1px}
+.nm-list-count{font-size:.76rem;color:var(--label);white-space:nowrap}
+.nm-items{list-style:none;margin:0;padding:6px;overflow-y:auto;flex:1}
+.nm-item{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:9px 10px;border:0;border-radius:10px;background:none;cursor:pointer;font:400 .9rem var(--sans);color:var(--ink)}
+.nm-item:hover,.nm-item.hl{background:var(--mist)}
+.nm-item.on{background:var(--lake);color:#fff}
+.nm-item.on small,.nm-item.on .pr{color:rgba(255,255,255,.82)}
+.nm-item .sw{width:12px;height:12px;border-radius:4px;flex:none}
+.nm-item .t{flex:1;min-width:0;display:block}
+.nm-item b{display:block;font-weight:600;font-size:.9rem;line-height:1.3}
+.nm-item small{display:block;font-size:.74rem;color:var(--label);line-height:1.35;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nm-item .pr{font-size:.82rem;font-weight:600;color:var(--label);white-space:nowrap}
+.nm-item .nm-lock{width:9px;height:10px;vertical-align:-1px;opacity:.75}
+.nm-none{margin:0;padding:14px;font-size:.86rem;color:var(--label)}
+
+/* the map itself */
+.nm-stage{position:relative}
+.nm-canvas{height:620px;background:var(--mist)}
+.nm-overlay{position:absolute;top:12px;right:12px;z-index:500;display:flex;gap:8px;align-items:center}
+.nm-base{display:flex;background:rgba(255,255,255,.93);border-radius:999px;padding:3px;box-shadow:0 2px 10px rgba(16,20,24,.16);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.nm-base button{background:none;padding:7px 14px;font-size:.84rem}
+.nm-base button[aria-pressed=true]{background:var(--lake);color:#fff}
+.nm-full{background:rgba(255,255,255,.93)!important;box-shadow:0 2px 10px rgba(16,20,24,.16);font-size:.84rem!important;padding:9px 14px!important}
+.nm-hint{position:absolute;inset:0;z-index:600;display:grid;place-items:center;background:rgba(16,20,24,.45);color:#fff;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s ease}
+.nm-hint.on{opacity:1}
+.nm-pin{display:flex!important;align-items:center;justify-content:center;border-radius:50%;border:2px solid #fff;box-shadow:0 2px 6px rgba(16,20,24,.35)}
+.nm-pin svg{width:15px;height:15px}
+.nm-school{background:#0b5c8c}.nm-park{background:#2f6f5e}.nm-shop{background:#344a57}
+.nm-label{background:none;border:0}
+.nm-label span{display:inline-flex;align-items:center;gap:3px;transform:translate(-50%,-50%);white-space:nowrap;font:600 11px/1 var(--sans);color:#0c2231;padding:3px 6px;border-radius:6px;background:rgba(255,255,255,.85);box-shadow:0 1px 3px rgba(0,0,0,.12);pointer-events:none}
+.nm-label .nm-lock{width:9px;height:10px;color:#1c2b33}
+.nm-tip{font:600 12px var(--sans);color:var(--ink);border-radius:8px;border:0;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+
+/* key and count under the map */
+.nm-foot{display:flex;justify-content:space-between;align-items:center;gap:10px 18px;padding:12px 16px;font-size:.84rem;color:var(--label);flex-wrap:wrap;border-top:1px solid var(--line)}
+.nm-key{display:flex;flex-wrap:wrap;gap:6px 16px}
+.nm-key span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.nm-key .k{display:inline-block;width:14px;height:14px;border-radius:4px}
+.nm-key .k.sfr{background:linear-gradient(135deg,#0b5c8c,#4f97bd)}
+.nm-key .k.gated{border:2px dashed #1c2b33;background:rgba(11,92,140,.22)}
+.nm-key .k.pin{border-radius:50%;width:16px;height:16px;border:2px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.nm-key .k.pin.school{background:#0b5c8c}.nm-key .k.pin.park{background:#2f6f5e}.nm-key .k.pin.shop{background:#344a57}
+
+/* the card: a popup beside the neighborhood, or a sheet across the map on a phone */
+.nm-popup .leaflet-popup-content-wrapper{border-radius:18px;box-shadow:0 12px 40px rgba(16,20,24,.25);padding:18px 18px 16px}
+.nm-popup .leaflet-popup-content{margin:0;font:14px/1.45 var(--sans);color:var(--ink)}
+.nm-popup .leaflet-popup-close-button{top:8px!important;right:8px!important;width:28px!important;height:28px!important;border-radius:50%;font-size:18px!important;line-height:26px!important;color:var(--label)!important}
+.nm-card h3{font-size:1.12rem;letter-spacing:-.015em;color:var(--ink);margin:6px 0 10px;padding-right:20px}
+.nm-card p{margin:0 0 6px;color:var(--label)}
+.nm-tags{display:flex;gap:6px;flex-wrap:wrap}
+.nm-tag{display:inline-flex;align-items:center;gap:4px;font-size:.72rem;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--mist);color:var(--ink)}
+.nm-tag.gated{background:#1c2b33;color:#fff}
+.nm-tag.school{background:#e2edf4;color:#0b5c8c}
+.nm-tag.park{background:#e0efe9;color:#245446}
+.nm-tag.shop{background:#e6eaee;color:#344a57}
+.nm-tag .nm-lock{width:9px;height:10px}
+.nm-card dl{display:grid;gap:7px;margin:0 0 14px}
+.nm-card dl div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.nm-card dt{color:var(--label);font-size:.84rem;white-space:nowrap}
+.nm-card dd{margin:0;text-align:right;color:var(--ink);font-weight:500;font-size:.88rem}
+.nm-card dd span{color:var(--label);font-weight:400}
+.nm-acts{display:grid;gap:8px}
+.nm-btn{display:block;text-align:center;background:var(--lake);color:#fff!important;text-decoration:none;font-weight:600;font-size:.9rem;padding:10px 14px;border-radius:999px}
+.nm-btn:hover{background:var(--lake-dark)}
+.nm-btn.ghost{background:var(--mist);color:var(--ink)!important}
+.nm-btn.ghost:hover{background:#e3e7ec}
+.nm-btn .sm{display:none}
+.nm-sheet{position:absolute;left:10px;right:10px;bottom:10px;z-index:700;background:var(--white);border-radius:18px;box-shadow:0 12px 40px rgba(16,20,24,.3);padding:16px 16px 14px;display:none}
+.nm-sheet.on{display:block}
+.nm-sheet-x{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--mist);color:var(--label);font-size:19px;line-height:1;cursor:pointer}
+
+.leaflet-container{font-family:var(--sans)}
+.leaflet-control-zoom{border:0!important;box-shadow:0 2px 10px rgba(16,20,24,.16)!important;border-radius:12px!important;overflow:hidden}
+.leaflet-control-zoom a{width:36px!important;height:36px!important;line-height:36px!important;color:var(--ink)!important}
+
+.nmap.is-full{position:fixed;inset:0;z-index:1000;margin:0;border:0;border-radius:0;display:flex;flex-direction:column}
+.nmap.is-full .nm-body{flex:1;min-height:0}
+.nmap.is-full .nm-list{max-height:none}
+.nmap.is-full .nm-stage{display:flex;flex-direction:column}
+.nmap.is-full .nm-canvas{flex:1;height:auto}
+html.nm-lock-scroll{overflow:hidden}
+
+@media(max-width:900px){
+  .nm-body{grid-template-columns:1fr}
+  .nm-list{border-right:0;border-bottom:1px solid var(--line);max-height:280px;order:2}
+  .nm-stage{order:1}
+  .nm-canvas{height:460px}
+  .nm-school-label{margin-left:0}
+  .nm-overlay{top:10px;right:10px}
+  .nm-full{padding:8px 12px!important}
+  .nm-btn .lg{display:none}.nm-btn .sm{display:inline}
+}
+@media (prefers-reduced-motion: reduce){
+  .nm-controls button:active,.nm-overlay button:active{transform:none!important}
+}

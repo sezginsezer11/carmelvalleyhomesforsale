@@ -1,6 +1,6 @@
 # North of Del Mar Heights Road Homes for Sale | Carmel Valley, San Diego 92130
 
-> North of Del Mar Heights Road single-family homes in Carmel Valley: 12-month median $2.68M, 19 neighborhoods, sold prices, schools and a map.
+> North of Del Mar Heights Road single-family homes in Carmel Valley: 12-month median $2.69M, 19 neighborhoods, sold prices, schools and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/
 
@@ -12,16 +12,16 @@ North of Del Mar Heights Road is the older northern band of Carmel Valley, runni
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
-- **Median sale, last 12 mo:** $2.68M
-- **Sold, last 12 mo:** 28
+- **Median sale, last 12 mo:** $2.69M
+- **Sold, last 12 mo:** 29
 - **Neighborhoods:** 19
-- **On market, last 12 mo:** 8 days
+- **On market, last 12 mo:** 9 days
 
 ## Bigger lots, older homes
 
 The median lot for homes sold here in the last five years was about 8,300 sq ft, noticeably larger than in the newer tracts east of the SR-56. That extra land is why many buyers choose this side: room for a pool, a side yard or an addition.
 
-The homes themselves date mostly from 1985 to 1991, so many have been remodeled and many still need it. Prices reflect both: in the last 12 months, 28 homes sold at a median of $2,683,832, from $1,595,000 for a small original house to $3,700,000 for a large updated one. Condition matters more here than in a new-build area, so look closely at what has been redone.
+The homes themselves date mostly from 1985 to 1991, so many have been remodeled and many still need it. Prices reflect both: in the last 12 months, 29 homes sold at a median of $2,687,000, from $1,595,000 for a small original house to $3,700,000 for a large updated one. Condition matters more here than in a new-build area, so look closely at what has been redone.
 
 ## Schools: Solana Beach School District
 
@@ -51,16 +51,16 @@ This search shows all of 92130. Zoom the map to North of Del Mar Heights Road, o
 |---|---|---|
 | Heights — 566 homes · built 1984–1989 | 11 | $2.5M–$3.44M |
 | [Santa Fe Summit](https://www.carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/) — 187 homes · built 1991–1995 | 4 | $2.58M–$3.68M |
-| Alta Mar — 216 homes · built 1986–1989 | 4 | $2.02M–$2.61M |
+| [Alta Mar](https://www.carmelvalleyhomesforsale.com/alta-mar-carmel-valley/) — 216 homes · built 1986–1989 | 4 | $2.02M–$2.61M |
 | Promontory — 190 homes · built 1995–2002 | 2 | $3.2M–$3.43M |
 | Torrey Glen — 151 homes · built 1986–1987 | 2 | $1.7M–$2.04M |
 | Vista Santa Barbara — 85 homes · built 2004–2005 | 2 | $2.78M–$3.7M |
 | San Remo — 289 homes · built 1989–1991 | 1 | $1.6M |
 | Stallions Crossing — 48 homes · built 2003–2005 | 1 | $2.21M |
+| Venezia — 42 homes · built 1999 | 1 | $3.1M |
 | Sundowner Estates — 6 homes · built 1996 | 1 | $2.87M |
 | Lexington Summit — 14 homes · built 2003–2004 | — | — |
 | Torrey Del Mar West — 47 homes · built 1993–1999 | — | — |
-| Venezia — 42 homes · built 1999 | — | — |
 | 4x4 Construction — 4 homes · built 1996 | — | — |
 | Del Mar Summit — 5 homes · built 2021 | — | — |
 | Derby Point — 10 homes · built 1999 | — | — |
@@ -87,7 +87,7 @@ This search shows all of 92130. Zoom the map to North of Del Mar Heights Road, o
 
 **$2.21M–$3.7M**
 
-11 sales · about $892/sq ft · last sold $2.78M, Oct 2026
+12 sales · about $892/sq ft · last sold $3.1M, Dec 2026
 
 ### 4,000–5,000 sq ft
 
@@ -95,7 +95,7 @@ This search shows all of 92130. Zoom the map to North of Del Mar Heights Road, o
 
 2 sales · about $855/sq ft · last sold $2.87M, Oct 2026
 
-28 single-family sales inside North of Del Mar Heights Road, last 12 months, as of December 14, 2026.
+29 single-family sales inside North of Del Mar Heights Road, last 12 months, as of December 21, 2026.
 
 ## Elementary schools
 
@@ -107,6 +107,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 | Address | Bd / Ba | Price | Closed |
 |---|---|---|---|
+| 3772 Modena Pl — Venezia | 4 / 3 | $3,100,000 | Dec 2, 2026 |
 | 13253 Evening Sky Court — Vista Santa Barbara | 5 / 5 | $2,780,000 | Oct 28, 2026 |
 | 3674 Newcrest Pt — Heights | 4 / 3 | $2,850,000 | Oct 19, 2026 |
 | 5116 White Emerald Drive — Sundowner Estates | 5 / 5 | $2,870,000 | Oct 15, 2026 |
@@ -116,13 +117,12 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 | 13416 Landfair Rd — Heights | 3 / 3 | $2,650,000 | Aug 18, 2026 |
 | 13383 Gelbourne Pl — Heights | 4 / 3 | $2,680,665 | Aug 11, 2026 |
 | 13275 Jacarte Court — Alta Mar | 3 / 2 | $2,100,000 | Jul 17, 2026 |
-| 3216 Lower Ridge Road — Heights | 4 / 3 | $2,687,000 | Jul 14, 2026 |
 
 ## North of Del Mar Heights Road Homes: Common Questions
 
 ### What do houses north of Del Mar Heights Road sell for?
 
-In the last 12 months, 28 single-family homes sold at a median of $2,683,832 and about $950 per square foot. Sales ran from $1,595,000 to $3,700,000.
+In the last 12 months, 29 single-family homes sold at a median of $2,687,000 and about $948 per square foot. Sales ran from $1,595,000 to $3,700,000.
 
 ### Which neighborhoods are north of Del Mar Heights Road?
 

@@ -32,8 +32,8 @@ PHOTOS = "https://photos.liveincarmelvalley.com"
 WIDTHS = (640, 960, 1280, 1600, 2000)
 
 
-def photo_src(path, w, q=78):
-    return f"{PHOTOS}/cdn-cgi/image/width={w},format=auto,quality={q},metadata=keep/{path}"
+def photo_src(path, w, q=78, meta="keep"):
+    return f"{PHOTOS}/cdn-cgi/image/width={w},format=auto,quality={q},metadata={meta}/{path}"
 
 
 def srcset(path):

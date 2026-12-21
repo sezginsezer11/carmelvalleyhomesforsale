@@ -21,7 +21,7 @@ By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2
 
 The median lot for homes sold here in the last five years was about 21,500 sq ft, roughly three times the Carmel Valley norm, and one in ten sat on well over an acre. Homes are large too, with a typical size near 5,600 sq ft and five or six bedrooms.
 
-That shows in the price. The 10 homes sold in the last 12 months had a median of $4,387,500, from $3,625,000 to $5,250,000, far above the $2,606,800 Carmel Valley median.
+That shows in the price. The 10 homes sold in the last 12 months had a median of $4,387,500, from $3,625,000 to $5,250,000, far above the $2,610,000 Carmel Valley median.
 
 ## A slower, more individual market
 
@@ -52,7 +52,7 @@ This search shows all of 92130. Zoom the map to Del Mar Mesa, or ask me for ever
 | Meadows Del Mar — 200 homes · built 2000–2007 | 3 | $3.63M–$4.75M |
 | Alta Del Mar — 216 homes · built 2013–2016 | 2 | $4.5M–$5.1M |
 | Paso Fino — 12 homes · built 2005 | 2 | $3.79M–$4M |
-| Bougainvillea — 76 homes · built 2003 | 1 | $3.95M |
+| [Bougainvillea](https://www.carmelvalleyhomesforsale.com/bougainvillea-carmel-valley/) — 76 homes · built 2003 | 1 | $3.95M |
 | Whitehorse — 19 homes · built 2003–2004 | 1 | $4.6M |
 | Ridge — 19 homes · built 2003–2020 | — | — |
 | The Preserve — 14 homes · built 2015–2020 | — | — |
@@ -78,7 +78,7 @@ This search shows all of 92130. Zoom the map to Del Mar Mesa, or ask me for ever
 
 5 sales · about $742/sq ft · last sold $5.25M, Aug 2026
 
-10 single-family sales inside Del Mar Mesa, last 12 months, as of December 14, 2026.
+10 single-family sales inside Del Mar Mesa, last 12 months, as of December 21, 2026.
 
 ## Every community in Del Mar Mesa: HOA, sizes and last sale
 
@@ -106,7 +106,7 @@ Last sale $4.5M, Jul 2026
 
 Last sale $4.28M, Aug 2026 · Mello-Roos: yes
 
-### Bougainvillea
+### [Bougainvillea](https://www.carmelvalleyhomesforsale.com/bougainvillea-carmel-valley/)
 
 **HOA: ask me**
 

@@ -52,8 +52,8 @@ This search shows all of 92130. Zoom the map to Torrey Highlands, or ask me for 
 | Palma Real — 82 homes · built 2002–2003 | 1 | $2.21M |
 | Collins Ranch — 53 homes · built 2002–2003 | — | — |
 | Terrazzo — 59 homes · built 2001–2003 | — | — |
-| Valencia Collection — 8 homes · built 2002 | — | — |
 | Maricel — built 2012–2013 | — | — |
+| Valencia Collection — 8 homes · built 2002 | — | — |
 
 ## Prices by home size
 
@@ -63,7 +63,7 @@ This search shows all of 92130. Zoom the map to Torrey Highlands, or ask me for 
 
 2 sales · about $745/sq ft · last sold $1.95M, Sep 2026
 
-4 single-family sales inside Torrey Highlands, last 12 months, as of December 14, 2026.
+4 single-family sales inside Torrey Highlands, last 12 months, as of December 21, 2026.
 
 ## Elementary schools
 

@@ -12,7 +12,9 @@
 <meta property="og:description" content="Torrey Highlands single-family homes in Carmel Valley: 12-month median $2.08M, 7 neighborhoods, sold prices, schools and a map.">
 <meta property="og:url" content="https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/">
 <meta name="twitter:card" content="summary">
+
 <link rel="alternate" type="text/markdown" href="https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/index.md">
+<link rel="stylesheet" href="/assets/nmap.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" media="print" onload="this.media='all'">
@@ -680,27 +682,33 @@
   .guide-copy{padding-top:24px;padding-bottom:8px}
   .guide-copy .gc{max-width:760px}
   .guide-copy h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:22px 0 8px}
-  .guide-copy h2:first-child{margin-top:0}
+  .guide-copy .gc:first-child h2{margin-top:0}
   .guide-copy p{font-size:16px;line-height:1.65;color:#2e3740;margin-top:10px}
   .byline{font-size:13px;color:#46555f;margin-top:10px}
 
+  /* ---- pictures in the copy: wider than the text column, never cropped ---- */
+  .gmedia{margin:22px 0 30px;display:grid;gap:18px}
+  .gpair{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+  .gfig{margin:0;min-width:0}
+  .gfig img,.gfig video{width:100%;height:auto;display:block;border-radius:14px;background:var(--mist)}
+  .gfig figcaption{font-size:13px;line-height:1.5;color:var(--label);margin-top:10px;padding-left:12px;
+    border-left:2px solid #c9a96e}
+  /* the page hero: full width, its own shape */
+  .ar-shot{margin:0;position:relative;background:var(--mist)}
+  .ar-shot img{width:100%;height:auto;display:block}
+  .ar-shot figcaption{font-size:12.5px;color:var(--label);padding:10px 0 0}
+  @media(max-width:760px){
+    .gmedia{margin:18px 0 24px}
+    .gfig figcaption{font-size:12.5px}
+  }
+
   /* ============ AREA PAGE ============ */
   .ar-hero{padding:28px 0 8px}
+  .ar-shot+.ar-hero{padding-top:20px}
   .ar-hero .eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--lake);background:#e6f0f6;padding:5px 12px;border-radius:6px;font-weight:700;margin-bottom:12px}
   .ar-hero .eyebrow i{width:10px;height:10px;border-radius:50%;background:#3f9a2a}
   .ar-hero h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;line-height:1.1;letter-spacing:-.02em;max-width:820px}
   .ar-hero p{font-size:16px;color:#3f4852;margin-top:12px;max-width:720px}
-  .ar-map{position:relative;z-index:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
-  #arMap{height:min(60vh,520px);background:#e8ecef}
-  .map-views{position:absolute;top:10px;right:10px;z-index:500;display:flex;background:#fff;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,.18);overflow:hidden}
-  .map-views button{border:0;background:#fff;font:600 12.5px var(--sans);padding:7px 11px;cursor:pointer;color:#37404a}
-  .map-views button[aria-pressed="true"]{background:var(--lake);color:#fff}
-  .map-card{position:absolute;left:10px;bottom:10px;right:10px;max-width:300px;z-index:500;background:#fff;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.18);padding:12px 14px;display:none}
-  .map-card.show{display:block}
-  .map-card h3{font-size:16px;font-weight:800;margin-right:22px}
-  .map-card .mc-m{font-size:13.5px;color:var(--label);margin-top:3px}
-  .map-card a{display:inline-block;margin-top:8px;background:var(--lake);color:#fff;font-weight:600;font-size:13.5px;padding:7px 12px;border-radius:7px}
-  .map-card .x{position:absolute;top:6px;right:10px;border:0;background:none;font-size:20px;color:var(--label);cursor:pointer}
   .leaflet-tooltip.lbl{background:none;border:0;box-shadow:none;padding:0;color:#101418;font-weight:700;font-size:11px;text-shadow:0 0 3px #fff,0 0 3px #fff;white-space:nowrap}
   .leaflet-tooltip.lbl::before{display:none}
   .note{font-size:13px;color:var(--label);margin-top:10px}
@@ -737,56 +745,20 @@
     .two{grid-template-columns:minmax(0,1fr)}
     .tbl{font-size:13.5px}
     .tbl td{padding:10px 5px}
-    #arMap{height:56vh}
   }
 </style>
-<style id="bn-style">
-  @media(max-width:760px){
-    .bottom-nav a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
-      gap:2px;padding:5px 1px;color:var(--label,#5b6470);font:600 9.5px/1.1 var(--sans,system-ui);text-align:center;white-space:nowrap}
-    .bottom-nav .is-here{color:var(--lake,#0b5c8c)}
-  }
-</style>
-<style id="tn-style">
-  .primary-nav .dd{position:relative;display:flex;align-items:center}
-  .dd-top{display:flex;align-items:center}
-  .dd-btn{background:none;border:0;margin-left:-10px;padding:9px 8px 9px 2px;color:#37404a;cursor:pointer;display:flex;align-items:center;border-radius:7px}
-  .dd-btn svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.2;transition:transform .2s}
-  .dd-panel{display:none;position:absolute;top:100%;left:0;min-width:270px;background:var(--white);border:1px solid var(--line);border-radius:10px;box-shadow:0 16px 32px rgba(16,20,24,.12);padding:6px;z-index:60}
-  .dd:hover .dd-panel,.dd.open .dd-panel{display:block}
-  .primary-nav .dd a:focus-visible,.dd-btn:focus-visible{outline:2px solid var(--lake);outline-offset:-2px}
-  @media(forced-colors:active){.primary-nav .dd-panel a[aria-current]{outline:2px solid CanvasText;outline-offset:-2px}}
-  .dd:hover .dd-btn svg,.dd.open .dd-btn svg{transform:rotate(180deg)}
-  .primary-nav .dd-panel a{display:block;padding:9px 12px;white-space:nowrap}
-  .primary-nav .dd-panel a.dd-all{color:var(--lake);font-weight:600;border-bottom:1px solid var(--mist);border-radius:7px 7px 0 0;margin-bottom:4px}
-  .primary-nav .dd-panel a[aria-current]{color:var(--lake);font-weight:600;background:var(--paper)}
-  @media(max-width:1080px){
-    .primary-nav .dd{display:block;width:100%}
-    .dd-top{width:100%;border-bottom:1px solid var(--mist)}
-    .primary-nav .dd-top>a{flex:1;border-bottom:0}
-    .dd-btn{margin:0;padding:0 28px;align-self:stretch;border-left:1px solid var(--mist);border-radius:0}
-    .dd-btn svg{width:18px;height:18px}
-    .dd:hover .dd-btn svg{transform:none}
-    .dd.open .dd-btn svg{transform:rotate(180deg)}
-    .dd .dd-panel,.dd:hover .dd-panel{display:none;position:static;min-width:0;border:0;border-radius:0;box-shadow:none;padding:0;background:var(--paper)}
-    .dd.open .dd-panel{display:block}
-    .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
-  }
-</style>
-<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=6">
 </head>
 <body>
-<a class="skip-link" id="a11y-skip" href="#main">Skip to content</a>
 
 <!-- ============ PRIMARY NAVIGATION ============ -->
 <header class="masthead">
   <div class="wrap">
     <a href="/" class="brand">
       <span class="b-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5h4v5"/></svg></span>
-      <span class="b-text"><span class="b-name">Carmel Valley Homes</span><span class="b-sub">Sez Sezer &middot; Keller Williams</span></span>
+      <span class="b-text"><span class="b-name">Carmel Valley Homes</span><span class="b-sub">Single-family &middot; San Diego 92130</span></span>
     </a>
     <nav class="primary-nav" id="pnav" aria-label="Main menu">
-      <div class="dd"><div class="dd-top"><a href="/">Homes for Sale</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd1" aria-label="Show homes for sale pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd1"><a href="/" class="dd-all">All single-family homes</a><a href="/carmel-country-highlands-homes-for-sale/">Carmel Country Highlands</a><a href="/del-mar-mesa-homes-for-sale/">Del Mar Mesa</a><a href="/north-of-del-mar-heights-road-homes-for-sale/">North of Del Mar Heights Road</a><a href="/pacific-highlands-ranch-homes-for-sale/">Pacific Highlands Ranch</a><a href="/south-of-del-mar-heights-road-homes-for-sale/">South of Del Mar Heights Road</a><a href="/torrey-highlands-homes-for-sale/" aria-current="page">Torrey Highlands</a><a href="/torrey-hills-homes-for-sale/">Torrey Hills</a><a href="/carmel-valley-luxury-homes-for-sale/">Luxury homes $3M+</a></div></div>
+      <div class="dd"><div class="dd-top"><a href="/">Homes for Sale</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd1" aria-label="Show homes for sale pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd1"><a href="/" class="dd-all">All single-family homes</a><a href="/carmel-country-highlands-homes-for-sale/">Carmel Country Highlands</a><a href="/del-mar-mesa-homes-for-sale/">Del Mar Mesa</a><a href="/north-of-del-mar-heights-road-homes-for-sale/">North of Del Mar Heights Road</a><a href="/pacific-highlands-ranch-homes-for-sale/">Pacific Highlands Ranch</a><a href="/south-of-del-mar-heights-road-homes-for-sale/">South of Del Mar Heights Road</a><a href="/torrey-highlands-homes-for-sale/">Torrey Highlands</a><a href="/torrey-hills-homes-for-sale/">Torrey Hills</a><a href="/carmel-valley-luxury-homes-for-sale/">Luxury homes $3M+</a></div></div>
       <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/">Lexington</a><a href="/palacio-del-mar-carmel-valley/">Palacio Del Mar</a><a href="/santa-fe-summit-carmel-valley/">Santa Fe Summit</a></div></div>
       <div class="dd"><div class="dd-top"><a href="/carmel-valley-schools/">Homes by School</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd3" aria-label="Show homes by school pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd3"><a href="/carmel-valley-schools/" class="dd-all">Schools map</a><a href="/sage-canyon-elementary-homes-for-sale/">Sage Canyon Elementary area</a><a href="/pacific-sky-elementary-homes-for-sale/">Pacific Sky Elementary area</a><a href="/ocean-air-elementary-homes-for-sale/">Ocean Air Elementary area</a><a href="/ashley-falls-elementary-homes-for-sale/">Ashley Falls Elementary area</a><a href="/sycamore-ridge-elementary-homes-for-sale/">Sycamore Ridge Elementary area</a><a href="/torrey-hills-elementary-homes-for-sale/">Torrey Hills Elementary area</a></div></div>
       <a href="#contact" class="nav-cta">Contact</a>
@@ -810,11 +782,12 @@
     </nav>
   </div>
 </header>
-<main id="main" tabindex="-1">
 
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <div class="wrap"><a href="/">Home</a><span class="sep">/</span><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><span class="sep">/</span><span class="current">Torrey Highlands</span></div>
 </nav>
+
+
 
 <section class="ar-hero" style="padding-left:0;padding-right:0">
   <div class="wrap">
@@ -835,16 +808,18 @@
 </section>
 
 <section class="guide-copy" id="guide">
-  <div class="wrap"><div class="gc"><h2>Two kinds of homes</h2><p>Most of Torrey Highlands is standard tract housing, with four- and five-bedroom homes of about 2,400 to 3,700 sq ft in communities like Villamontes and Palma Real. Fairbanks Highlands is different: larger homes on lots that can approach an acre, which is why the area's sale prices span such a wide range.</p><p>Only 4 homes sold here in the last 12 months, at a median of $2,080,000, from $1,755,000 to $4,200,000. With so few sales, the median says little on its own; the individual sales below are a better guide.</p><h2>Around Torrey Highlands</h2><p>Torrey Del Mar Neighborhood Park, opened in 2008, and the small Torrey Del Mar Plaza shopping center serve the area day to day. The Village at Pacific Highlands Ranch and the SR-56 are a short drive away.</p><p>About half of recent sales listed an HOA and about half a Mello-Roos line, so check both on each listing.</p><h2>Schools</h2><p>Torrey Highlands sits outside the Del Mar Union elementary map that the rest of this site uses, and most homes here are assigned to Solana Beach School District elementary schools. Confirm the school with the district for the exact address. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery.</p></div></div>
+  <div class="wrap"><div class="gc"><h2>Two kinds of homes</h2><p>Most of Torrey Highlands is standard tract housing, with four- and five-bedroom homes of about 2,400 to 3,700 sq ft in communities like Villamontes and Palma Real. Fairbanks Highlands is different: larger homes on lots that can approach an acre, which is why the area's sale prices span such a wide range.</p><p>Only 4 homes sold here in the last 12 months, at a median of $2,080,000, from $1,755,000 to $4,200,000. With so few sales, the median says little on its own; the individual sales below are a better guide.</p></div><div class="gc"><h2>Around Torrey Highlands</h2><p>Torrey Del Mar Neighborhood Park, opened in 2008, and the small Torrey Del Mar Plaza shopping center serve the area day to day. The Village at Pacific Highlands Ranch and the SR-56 are a short drive away.</p><p>About half of recent sales listed an HOA and about half a Mello-Roos line, so check both on each listing.</p></div><div class="gc"><h2>Schools</h2><p>Torrey Highlands sits outside the Del Mar Union elementary map that the rest of this site uses, and most homes here are assigned to Solana Beach School District elementary schools. Confirm the school with the district for the exact address. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery.</p></div></div>
 </section>
 
 <section id="map-section" style="padding-top:28px;padding-bottom:20px">
   <div class="wrap">
     <h2 class="h3">Torrey Highlands neighborhoods on the map</h2>
-    <div class="ar-map"><div id="arMap" role="region" aria-label="Map of Torrey Highlands and its neighborhoods"></div><div class="map-views" role="group" aria-label="Map view"><button type="button" data-b="sat" aria-pressed="true">Satellite</button><button type="button" data-b="map" aria-pressed="false">Map</button></div><div class="map-card" id="mcard" aria-live="polite"></div></div>
+    <div class="nmap" data-key="tdm" data-label="Map of Torrey Highlands and its neighborhoods"></div>
     <p class="note">Tap a neighborhood for what its homes sold for. Boundaries are approximate.</p>
   </div>
 </section>
+
+
 
 <section class="listings" id="listings" style="padding-top:12px;padding-bottom:16px">
   <div class="wrap">
@@ -861,12 +836,12 @@
     <div>
       <h2 class="h3">Neighborhoods in Torrey Highlands</h2>
       <table class="tbl"><thead><tr><th>Neighborhood</th><th class="num">Sales, 12 mo</th><th class="num">Sold for, 12 mo</th></tr></thead>
-      <tbody><tr id="n-villamontes"><td class="nm">Villamontes<span>124 homes &middot; built 2002&ndash;2003</span></td><td class="num">2</td><td class="num">$1.76M&ndash;$1.95M</td></tr><tr id="n-fairbanks-highlands"><td class="nm">Fairbanks Highlands<span>93 homes &middot; built 2001&ndash;2002</span></td><td class="num">1</td><td class="num">$4.2M</td></tr><tr id="n-palma-real"><td class="nm">Palma Real<span>82 homes &middot; built 2002&ndash;2003</span></td><td class="num">1</td><td class="num">$2.21M</td></tr><tr id="n-collins-ranch"><td class="nm">Collins Ranch<span>53 homes &middot; built 2002&ndash;2003</span></td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr><tr id="n-terrazzo"><td class="nm">Terrazzo<span>59 homes &middot; built 2001&ndash;2003</span></td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr><tr id="n-valencia-collection"><td class="nm">Valencia Collection<span>8 homes &middot; built 2002</span></td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr><tr id="n-maricel"><td class="nm">Maricel<span>built 2012&ndash;2013</span></td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr></tbody></table>
+      <tbody><tr id="n-villamontes"><td class="nm">Villamontes<span>124 homes &middot; built 2002&ndash;2003</span></td><td class="num">2</td><td class="num">$1.76M&ndash;$1.95M</td></tr><tr id="n-fairbanks-highlands"><td class="nm">Fairbanks Highlands<span>93 homes &middot; built 2001&ndash;2002</span></td><td class="num">1</td><td class="num">$4.2M</td></tr><tr id="n-palma-real"><td class="nm">Palma Real<span>82 homes &middot; built 2002&ndash;2003</span></td><td class="num">1</td><td class="num">$2.21M</td></tr><tr id="n-collins-ranch"><td class="nm">Collins Ranch<span>53 homes &middot; built 2002&ndash;2003</span></td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr><tr id="n-terrazzo"><td class="nm">Terrazzo<span>59 homes &middot; built 2001&ndash;2003</span></td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr><tr id="n-maricel"><td class="nm">Maricel<span>built 2012&ndash;2013</span></td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr><tr id="n-valencia-collection"><td class="nm">Valencia Collection<span>8 homes &middot; built 2002</span></td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr></tbody></table>
     </div>
     <div id="prices">
       <h2 class="h3">Prices by home size</h2>
       <div class="bcs"><div class="bc"><div class="bc-h"><h3>2,000&ndash;3,000 sq ft</h3><b>$1.76M&ndash;$1.95M</b></div><div class="bc-bar"><i style="width:100%"></i></div><div class="bc-m">2 sales &middot; about $745/sq ft &middot; last sold $1.95M, Sep 2026</div></div></div>
-      <p class="note">4 single-family sales inside Torrey Highlands, last 12 months, as of December 14, 2026.</p>
+      <p class="note">4 single-family sales inside Torrey Highlands, last 12 months, as of December 21, 2026.</p>
     </div>
   </div>
 </section>
@@ -883,7 +858,7 @@
     </div>
     <div id="sold">
       <h2 class="h3">Recently sold in Torrey Highlands</h2>
-      <div class="scroll" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
+      <div class="scroll"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
       <tbody><tr><td class="addr">13834 Kerry Lane<span>Palma Real</span></td><td class="num">4 / 5</td><td class="num price">$2,210,000</td><td class="num">Nov 12, 2026</td></tr><tr><td class="addr">7652 Marker Rd<span>Villamontes</span></td><td class="num">3 / 3</td><td class="num price">$1,950,000</td><td class="num">Sep 21, 2026</td></tr><tr><td class="addr">14045 Caminito Vistana<span>Fairbanks Highlands</span></td><td class="num">5 / 5</td><td class="num price">$4,200,000</td><td class="num">Jun 17, 2026</td></tr><tr><td class="addr">7687 Marker Road<span>Villamontes</span></td><td class="num">4 / 3</td><td class="num price">$1,755,000</td><td class="num">Jun 8, 2026</td></tr><tr><td class="addr">13800 Torrey Del Mar Dr<span>Palma Real</span></td><td class="num">4 / 5</td><td class="num price">$2,150,000</td><td class="num">Nov 21, 2025</td></tr><tr><td class="addr">14058 Caminito Vistana<span>Fairbanks Highlands</span></td><td class="num">5 / 6</td><td class="num price">$4,750,000</td><td class="num">Sep 22, 2025</td></tr><tr><td class="addr">14182 Caminito Vistana<span>Fairbanks Highlands</span></td><td class="num">5 / 6</td><td class="num price">$3,695,000</td><td class="num">Sep 5, 2025</td></tr><tr><td class="addr">13944 Kerry Lane<span>Villamontes</span></td><td class="num">3 / 3</td><td class="num price">$1,610,000</td><td class="num">Aug 22, 2025</td></tr><tr><td class="addr">7563 Mona Lane<span>Villamontes</span></td><td class="num">5 / 3</td><td class="num price">$2,755,000</td><td class="num">Apr 14, 2025</td></tr><tr><td class="addr">7589 Mona Lane<span>Terrazzo</span></td><td class="num">5 / 5</td><td class="num price">$2,320,000</td><td class="num">Jan 14, 2025</td></tr></tbody></table></div>
     </div>
   </div>
@@ -925,8 +900,6 @@
     </div>
   </div>
 </section>
-
-</main><!-- /main -->
 
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
@@ -974,43 +947,19 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.carmelvalleyhomesforsale.com/"}, {"@type": "ListItem", "position": 2, "name": "Neighborhoods", "item": "https://www.carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/"}, {"@type": "ListItem", "position": 3, "name": "Torrey Highlands", "item": "https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do homes in Torrey Highlands sell for?", "acceptedAnswer": {"@type": "Answer", "text": "In the last 12 months, 4 single-family homes sold at a median of $2,080,000, from $1,755,000 to $4,200,000. Sales are few, so individual homes tell you more than the median."}}, {"@type": "Question", "name": "Is Torrey Highlands the same as Torrey Hills?", "acceptedAnswer": {"@type": "Answer", "text": "No. Torrey Highlands is on the eastern edge of Carmel Valley and was built mostly in 2001 to 2003. Torrey Hills is a separate neighborhood on the south-west side near the I-5."}}, {"@type": "Question", "name": "Which communities are in Torrey Highlands?", "acceptedAnswer": {"@type": "Answer", "text": "Villamontes, Fairbanks Highlands, Palma Real, Collins Ranch, Terrazzo, Valencia Collection and Maricel account for most sales."}}, {"@type": "Question", "name": "What schools serve Torrey Highlands?", "acceptedAnswer": {"@type": "Answer", "text": "Most homes are served by Solana Beach School District elementary schools, and high school is Torrey Pines High. Confirm by address with the districts."}}]}</script>
 
-<nav class="bottom-nav" aria-label="Site menu">
-  <a href="#expand-map"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5"/><circle cx="16" cy="16" r="3.2"/><path d="m18.4 18.4 2.6 2.6"/></svg>Homes for sale</a>
-  <a href="/carmel-valley-neighborhoods/"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Neighborhoods</a>
-  <a href="/carmel-valley-schools/"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>Schools</a>
-  <a href="#prices"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Home prices</a>
+<nav class="bottom-nav" aria-label="Jump to section">
+  <a href="#map-section"><svg viewBox="0 0 24 24"><path d="M12 21s7-7.1 7-12a7 7 0 0 0-14 0c0 4.9 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Map</a>
+  <a href="#neighborhoods"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Areas</a>
+  <a href="#schools"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>Schools</a>
+  <a href="#contact"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Contact</a>
   <a href="#" class="bn-menu" onclick="event.preventDefault();window.__showMasthead&&window.__showMasthead();document.getElementById('pnav').classList.toggle('open')"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</a>
 </nav>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="/assets/basemap.js"></script>
-<script>
-(function(){
-  var D={"area":[[[32.97749,-117.16457],[32.97399,-117.16471],[32.9739,-117.16566],[32.97396,-117.16758],[32.97025,-117.16769],[32.96817,-117.16814],[32.9665,-117.16758],[32.96413,-117.16331],[32.96711,-117.15957],[32.96866,-117.15652],[32.96952,-117.1543],[32.97116,-117.15359],[32.9741,-117.15309],[32.9763,-117.1527],[32.97815,-117.15399],[32.97769,-117.16043],[32.97771,-117.16222],[32.97749,-117.16457]]],"nb":[{"n":"Villamontes","m":"$1.85M","k":2,"r":"$1.76M&ndash;$1.95M","s":11,"u":null,"p":[[[32.96833,-117.16177],[32.96837,-117.16063],[32.96784,-117.16054],[32.96785,-117.15962],[32.96842,-117.15972],[32.96861,-117.15952],[32.96864,-117.15943],[32.96866,-117.15891],[32.96886,-117.15859],[32.96914,-117.15838],[32.96937,-117.15832],[32.96972,-117.15839],[32.96958,-117.16065],[32.96979,-117.16067],[32.96977,-117.16209],[32.97035,-117.16217],[32.97037,-117.16228],[32.96979,-117.16443],[32.9697,-117.165],[32.96969,-117.16439],[32.96948,-117.16439],[32.96947,-117.16515],[32.96941,-117.16563],[32.96931,-117.16604],[32.96929,-117.16606],[32.96901,-117.16598],[32.96898,-117.16594],[32.96913,-117.16524],[32.96916,-117.16501],[32.96913,-117.16451],[32.969,-117.16385],[32.96901,-117.16369],[32.969,-117.1635],[32.96875,-117.16354],[32.96866,-117.16316],[32.9687,-117.16314],[32.96876,-117.16197],[32.96876,-117.16181],[32.96833,-117.16177]]]},{"n":"Fairbanks Highlands","m":"$4.2M","k":1,"r":"$4.2M","s":11,"u":null,"p":[[[32.9708,-117.16033],[32.97093,-117.15802],[32.97101,-117.15606],[32.97112,-117.15446],[32.97127,-117.1542],[32.97211,-117.15382],[32.97286,-117.1537],[32.97322,-117.1536],[32.97364,-117.15358],[32.97433,-117.15426],[32.97455,-117.15382],[32.97483,-117.15349],[32.97533,-117.15328],[32.97622,-117.1537],[32.97705,-117.15406],[32.97729,-117.15406],[32.97751,-117.15406],[32.97794,-117.15408],[32.97763,-117.16184],[32.97768,-117.16245],[32.97772,-117.16319],[32.97751,-117.16354],[32.97726,-117.16366],[32.97695,-117.1636],[32.97667,-117.1635],[32.97393,-117.16552],[32.97205,-117.1655],[32.97044,-117.16551],[32.97046,-117.1648],[32.97045,-117.16435],[32.9705,-117.16367],[32.9706,-117.16282],[32.97074,-117.16181],[32.97076,-117.16129],[32.97078,-117.16085],[32.9708,-117.16033]]]},{"n":"Palma Real","m":"$2.21M","k":1,"r":"$2.21M","s":7,"u":null,"p":[[[32.96596,-117.16592],[32.96517,-117.16429],[32.9651,-117.16412],[32.96557,-117.16369],[32.96572,-117.16337],[32.96583,-117.1629],[32.96653,-117.16216],[32.96662,-117.16213],[32.96672,-117.16208],[32.96682,-117.16212],[32.96696,-117.16221],[32.96719,-117.16236],[32.96738,-117.1625],[32.96772,-117.16193],[32.96801,-117.16193],[32.96875,-117.16199],[32.96868,-117.16313],[32.96857,-117.16318],[32.9684,-117.1633],[32.96811,-117.16372],[32.96793,-117.164],[32.96768,-117.16427],[32.9664,-117.16561],[32.9663,-117.16575],[32.96628,-117.16578],[32.96602,-117.16603],[32.96596,-117.16592]]]},{"n":"Collins Ranch","m":null,"k":0,"r":"","s":4,"u":null,"p":[[[32.97389,-117.1676],[32.9737,-117.16763],[32.97175,-117.16759],[32.97019,-117.16764],[32.97006,-117.16697],[32.96998,-117.16588],[32.97051,-117.16566],[32.97136,-117.1656],[32.97191,-117.16557],[32.97242,-117.16556],[32.97394,-117.16559],[32.97399,-117.16745],[32.97389,-117.1676]]]},{"n":"Terrazzo","m":null,"k":0,"r":"","s":3,"u":null,"p":[[[32.96865,-117.16319],[32.96874,-117.16354],[32.9688,-117.1637],[32.96897,-117.16368],[32.96898,-117.1637],[32.9689,-117.164],[32.96862,-117.16445],[32.96832,-117.16484],[32.96739,-117.1658],[32.9666,-117.16684],[32.96653,-117.16695],[32.96603,-117.16604],[32.96621,-117.16587],[32.9663,-117.1658],[32.96643,-117.16559],[32.96713,-117.16486],[32.96763,-117.16434],[32.96794,-117.16401],[32.96815,-117.16367],[32.96841,-117.16331],[32.96864,-117.16316],[32.96865,-117.16319]]]},{"n":"Valencia Collection","m":null,"k":0,"r":"","s":3,"u":null,"p":[[[32.96984,-117.1676],[32.96939,-117.16765],[32.96899,-117.16766],[32.9684,-117.16747],[32.96826,-117.16721],[32.96823,-117.1669],[32.96841,-117.16647],[32.96862,-117.1662],[32.96881,-117.1661],[32.96891,-117.166],[32.96905,-117.16601],[32.96928,-117.16606],[32.9694,-117.16608],[32.96963,-117.16593],[32.96966,-117.16647],[32.96971,-117.16697],[32.96984,-117.1676]]]},{"n":"Maricel","m":null,"k":0,"r":"","s":2,"u":null,"p":[[[32.97057,-117.15815],[32.96936,-117.15816],[32.96938,-117.15773],[32.9694,-117.15697],[32.96942,-117.1564],[32.96973,-117.15639],[32.96981,-117.1554],[32.96983,-117.15517],[32.97014,-117.15516],[32.97021,-117.1546],[32.97022,-117.15455],[32.97074,-117.15458],[32.9707,-117.15517],[32.97068,-117.15617],[32.97062,-117.15716],[32.97057,-117.15815]]]}]}, C='#3f9a2a', sel=null;
-  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]});}
-  var map=L.map('arMap',{scrollWheelZoom:false,zoomSnap:0.5});
-  // outlines are white over satellite and the area color over the street map
-  var LN='#ffffff', BM=CVBase(map);
-  var area=L.polygon(D.area,{color:LN,weight:2.5,dashArray:'6 5',fill:false,interactive:false}).addTo(map);
-  var card=document.getElementById('mcard');
-  var layers=D.nb.map(function(o){
-    var l=L.polygon(o.p,{color:LN,weight:1.2,fillColor:C,fillOpacity:.32}).addTo(map);
-    l.bindTooltip(o.n,{sticky:true,direction:'top'});
-    l.on('click',function(ev){L.DomEvent.stopPropagation(ev);pick(o,l);});
-    return l;});
-  function pick(o,l){
-    if(sel)sel.setStyle({weight:1.2,color:LN,fillOpacity:.32});sel=l;l.setStyle({weight:3,color:'#101418',fillOpacity:.6});
-    card.innerHTML='<button type="button" class="x" aria-label="Close">&times;</button><h3>'+esc(o.n)+'</h3><div class="mc-m">'+(o.k?(o.m?'12-mo median '+o.m+' ('+o.k+' sold)<br>':'')+'Sold for '+o.r+' in the last 12 months':'No sales in the last 12 months')+'</div>'
-      +(o.u?'<a href="'+o.u+'">Neighborhood guide &rarr;</a>':'<a href="#contact">Ask about '+esc(o.n)+'</a>');
-    card.classList.add('show');card.querySelector('.x').onclick=function(){card.classList.remove('show');l.setStyle({weight:1.2,color:LN,fillOpacity:.32});sel=null;};
-  }
-  map.on('click',function(){card.classList.remove('show');if(sel){sel.setStyle({weight:1.2,color:LN,fillOpacity:.32});sel=null;}});
-  CVBase.bind(BM,document.querySelector('.ar-map .map-views'),function(k){LN=k==='sat'?'#ffffff':C;area.setStyle({color:LN});
-    layers.forEach(function(l){if(l!==sel)l.setStyle({color:LN});});});
-  function fit(){map.invalidateSize();map.fitBounds(area.getBounds(),{padding:[12,12]});}
-  fit();window.addEventListener('load',fit);
-})();
-</script>
+<script>window.NMAP=window.NMAP||{};window.NMAP['tdm']={"area":[[[32.97749,-117.16457],[32.97399,-117.16471],[32.9739,-117.16566],[32.97396,-117.16758],[32.97025,-117.16769],[32.96817,-117.16814],[32.9665,-117.16758],[32.96413,-117.16331],[32.96711,-117.15957],[32.96866,-117.15652],[32.96952,-117.1543],[32.97116,-117.15359],[32.9741,-117.15309],[32.9763,-117.1527],[32.97815,-117.15399],[32.97769,-117.16043],[32.97771,-117.16222],[32.97749,-117.16457]]],"nb":[{"n":"Villamontes","p":[[[32.96833,-117.16177],[32.96837,-117.16063],[32.96784,-117.16054],[32.96785,-117.15962],[32.96842,-117.15972],[32.96861,-117.15952],[32.96864,-117.15943],[32.96866,-117.15891],[32.96886,-117.15859],[32.96914,-117.15838],[32.96937,-117.15832],[32.96972,-117.15839],[32.96958,-117.16065],[32.96979,-117.16067],[32.96977,-117.16209],[32.97035,-117.16217],[32.97037,-117.16228],[32.96979,-117.16443],[32.9697,-117.165],[32.96969,-117.16439],[32.96948,-117.16439],[32.96947,-117.16515],[32.96941,-117.16563],[32.96931,-117.16604],[32.96929,-117.16606],[32.96901,-117.16598],[32.96898,-117.16594],[32.96913,-117.16524],[32.96916,-117.16501],[32.96913,-117.16451],[32.969,-117.16385],[32.96901,-117.16369],[32.969,-117.1635],[32.96875,-117.16354],[32.96866,-117.16316],[32.9687,-117.16314],[32.96876,-117.16197],[32.96876,-117.16181],[32.96833,-117.16177]]],"h":124,"yr":[2002,2003],"k":2,"m":"$1.85M","r":"$1.76M&ndash;$1.95M"},{"n":"Fairbanks Highlands","p":[[[32.9708,-117.16033],[32.97093,-117.15802],[32.97101,-117.15606],[32.97112,-117.15446],[32.97127,-117.1542],[32.97211,-117.15382],[32.97286,-117.1537],[32.97322,-117.1536],[32.97364,-117.15358],[32.97433,-117.15426],[32.97455,-117.15382],[32.97483,-117.15349],[32.97533,-117.15328],[32.97622,-117.1537],[32.97705,-117.15406],[32.97729,-117.15406],[32.97751,-117.15406],[32.97794,-117.15408],[32.97763,-117.16184],[32.97768,-117.16245],[32.97772,-117.16319],[32.97751,-117.16354],[32.97726,-117.16366],[32.97695,-117.1636],[32.97667,-117.1635],[32.97393,-117.16552],[32.97205,-117.1655],[32.97044,-117.16551],[32.97046,-117.1648],[32.97045,-117.16435],[32.9705,-117.16367],[32.9706,-117.16282],[32.97074,-117.16181],[32.97076,-117.16129],[32.97078,-117.16085],[32.9708,-117.16033]]],"h":93,"yr":[2001,2002],"k":1,"m":"$4.2M","r":"$4.2M"},{"n":"Palma Real","p":[[[32.96596,-117.16592],[32.96517,-117.16429],[32.9651,-117.16412],[32.96557,-117.16369],[32.96572,-117.16337],[32.96583,-117.1629],[32.96653,-117.16216],[32.96662,-117.16213],[32.96672,-117.16208],[32.96682,-117.16212],[32.96696,-117.16221],[32.96719,-117.16236],[32.96738,-117.1625],[32.96772,-117.16193],[32.96801,-117.16193],[32.96875,-117.16199],[32.96868,-117.16313],[32.96857,-117.16318],[32.9684,-117.1633],[32.96811,-117.16372],[32.96793,-117.164],[32.96768,-117.16427],[32.9664,-117.16561],[32.9663,-117.16575],[32.96628,-117.16578],[32.96602,-117.16603],[32.96596,-117.16592]]],"h":82,"yr":[2002,2003],"k":1,"m":"$2.21M","r":"$2.21M"},{"n":"Collins Ranch","p":[[[32.97389,-117.1676],[32.9737,-117.16763],[32.97175,-117.16759],[32.97019,-117.16764],[32.97006,-117.16697],[32.96998,-117.16588],[32.97051,-117.16566],[32.97136,-117.1656],[32.97191,-117.16557],[32.97242,-117.16556],[32.97394,-117.16559],[32.97399,-117.16745],[32.97389,-117.1676]]],"h":53,"yr":[2002,2003],"f":4},{"n":"Terrazzo","p":[[[32.96865,-117.16319],[32.96874,-117.16354],[32.9688,-117.1637],[32.96897,-117.16368],[32.96898,-117.1637],[32.9689,-117.164],[32.96862,-117.16445],[32.96832,-117.16484],[32.96739,-117.1658],[32.9666,-117.16684],[32.96653,-117.16695],[32.96603,-117.16604],[32.96621,-117.16587],[32.9663,-117.1658],[32.96643,-117.16559],[32.96713,-117.16486],[32.96763,-117.16434],[32.96794,-117.16401],[32.96815,-117.16367],[32.96841,-117.16331],[32.96864,-117.16316],[32.96865,-117.16319]]],"h":59,"yr":[2001,2003],"f":3},{"n":"Maricel","p":[[[32.97057,-117.15815],[32.96936,-117.15816],[32.96938,-117.15773],[32.9694,-117.15697],[32.96942,-117.1564],[32.96973,-117.15639],[32.96981,-117.1554],[32.96983,-117.15517],[32.97014,-117.15516],[32.97021,-117.1546],[32.97022,-117.15455],[32.97074,-117.15458],[32.9707,-117.15517],[32.97068,-117.15617],[32.97062,-117.15716],[32.97057,-117.15815]]],"yr":[2012,2013],"f":2},{"n":"Valencia Collection","p":[[[32.96984,-117.1676],[32.96939,-117.16765],[32.96899,-117.16766],[32.9684,-117.16747],[32.96826,-117.16721],[32.96823,-117.1669],[32.96841,-117.16647],[32.96862,-117.1662],[32.96881,-117.1661],[32.96891,-117.166],[32.96905,-117.16601],[32.96928,-117.16606],[32.9694,-117.16608],[32.96963,-117.16593],[32.96966,-117.16647],[32.96971,-117.16697],[32.96984,-117.1676]]],"h":8,"yr":[2002,2002],"f":2}],"sch":[],"pl":[]};</script>
+<script src="/assets/nmap.js" defer></script>
+
 <script>
 (function(){
   if (window.innerWidth > 760) return;
@@ -1052,13 +1001,6 @@
   window.__showMasthead = function(){ setHidden(false); };
 })();
 </script>
-<script id="bn-script">
-(function(){var n=document.getElementById('pnav');if(!n)return;
-  function shut(){n.classList.remove('open');}
-  document.addEventListener('click',function(e){if(!n.classList.contains('open'))return;
-    if(e.target.closest('.bn-menu'))return;if(n.contains(e.target)&&!e.target.closest('a'))return;shut();},true);
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});})();
-</script>
 <script id="tn-script">
 (function(){var dds=document.querySelectorAll('#pnav .dd');
   function shut(x){dds.forEach(function(d){if(d!==x){d.classList.remove('open');d.querySelector('.dd-btn').setAttribute('aria-expanded','false');}});}
@@ -1069,6 +1011,5 @@
   document.addEventListener('click',function(e){if(!e.target.closest('#pnav .dd'))shut(null);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut(null);});})();
 </script>
-<script id="theme-js">(function(){var h=document.querySelector(".masthead");if(!h)return;function f(){h.classList.toggle("scrolled",window.scrollY>8);}f();window.addEventListener("scroll",f,{passive:true});})();</script>
 </body>
 </html>
