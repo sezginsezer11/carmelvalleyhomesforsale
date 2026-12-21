@@ -126,6 +126,16 @@ CSS = """
   /* the page hero: full width, its own shape */
   .ar-shot{margin:0;position:relative;background:var(--mist)}
   .ar-shot img{width:100%;height:auto;display:block}
+  .ar-frame{position:relative}
+  /* the loop sits on the still and fades in once it is playing, so there is never a blank frame */
+  .hero-loop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease}
+  .hero-loop.on{opacity:1}
+  .hero-pause{position:absolute;right:14px;bottom:14px;z-index:2;border:0;border-radius:999px;cursor:pointer;
+    padding:7px 14px;font:600 12px/1 var(--sans);letter-spacing:.01em;color:#fff;background:rgba(18,24,30,.55);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+  .hero-pause:hover{background:rgba(18,24,30,.78)}
+  .hero-pause:focus-visible{outline:2px solid #fff;outline-offset:2px}
+  @media(max-width:700px){.hero-pause{right:10px;bottom:10px;padding:6px 12px;font-size:11.5px}}
   .ar-shot figcaption{font-size:12.5px;color:var(--label);padding:10px 0 0}
   @media(max-width:760px){
     .gmedia{margin:18px 0 24px}
@@ -139,34 +149,83 @@ LOOP_JS = """
 (function(){
   var v=[].slice.call(document.querySelectorAll('video.gloop'));
   if(!v.length)return;
+  var pb=document.querySelector('.hero-pause');
   var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var save=navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||''));
   if(still||save)return;                       /* the poster stays, nothing is downloaded */
   var small=window.matchMedia&&window.matchMedia('(max-width: 900px)').matches;
+  var KEY='cvh-video-paused';                  /* the choice the home page and the reel row keep */
+  var off=false;
+  try{off=localStorage.getItem(KEY)==='1';}catch(e){}
+  var seen=[];                                 /* on screen now, so it plays again when turned back on */
   function start(el){
+    if(off)return;
     if(!el.getAttribute('src')){
       el.setAttribute('src',(small&&el.dataset.srcSd)||el.dataset.src);
     }
-    var p=el.play();if(p&&p.catch)p.catch(function(){});
+    var p=el.play();
+    if(p&&p.then)p.then(function(){el.classList.add('on');},function(){});
+    else el.classList.add('on');
   }
   if(!('IntersectionObserver' in window))return;
   var io=new IntersectionObserver(function(es){
-    es.forEach(function(e){ if(e.isIntersecting)start(e.target); else if(e.target.getAttribute('src'))e.target.pause(); });
+    es.forEach(function(e){
+      var i=seen.indexOf(e.target);
+      if(e.isIntersecting){ if(i<0)seen.push(e.target); start(e.target); }
+      else { if(i>-1)seen.splice(i,1); if(e.target.getAttribute('src'))e.target.pause(); }
+    });
   },{rootMargin:'200px 0px'});
   v.forEach(function(el){io.observe(el);});
+  if(pb){
+    pb.hidden=false;                           /* only shown where the clip can actually play */
+    var label=function(){
+      pb.textContent=off?'Play video':'Pause video';
+      pb.setAttribute('aria-pressed',off?'true':'false');
+    };
+    var apply=function(){
+      v.forEach(function(el){ if(off){el.pause();el.classList.remove('on');} });
+      if(!off)seen.forEach(start);
+      label();
+    };
+    label();
+    pb.addEventListener('click',function(){
+      off=!off;
+      try{localStorage.setItem(KEY,off?'1':'0');}catch(e){}
+      apply();
+      /* the reel row has its own control: keep the two in step */
+      document.dispatchEvent(new CustomEvent('cvh-video',{detail:{off:off}}));
+    });
+    document.addEventListener('cvh-video',function(e){
+      if(e.detail.off===off)return;
+      off=e.detail.off; apply();
+    });
+  }
 })();
 """
 
 
 def hero_html(g):
-    """Full-width picture under the breadcrumb, at its own proportions."""
+    """Full-width picture under the breadcrumb, at its own proportions.
+
+    With a "video", the still stays exactly as it is and the loop fades in over it once it plays:
+    the still is what loads first and what stays for reduced motion, a saved-data connection or no
+    JavaScript, so the page never waits on the clip.
+    """
     h = g and g.get("hero")
     if not h:
         return ""
     w, ht = h.get("wh", (2400, 1350))
     cap = f'<figcaption><div class="wrap">{h["caption"]}</div></figcaption>' if h.get("caption") else ""
-    return (f'<figure class="ar-shot"><img src="{photo_src(h["img"], 1600)}" srcset="{srcset(h["img"])}" '
-            f'sizes="100vw" width="{w}" height="{ht}" alt="{h["alt"]}" fetchpriority="high" decoding="async">{cap}</figure>')
+    img = (f'<img src="{photo_src(h["img"], 1600)}" srcset="{srcset(h["img"])}" '
+           f'sizes="100vw" width="{w}" height="{ht}" alt="{h["alt"]}" fetchpriority="high" decoding="async">')
+    v = h.get("video")
+    if not v:
+        return f'<figure class="ar-shot">{img}{cap}</figure>'
+    sd = f' data-src-sd="{PHOTOS}/{v["sd"]}"' if v.get("sd") else ""
+    loop = (f'<video class="gloop hero-loop" muted playsinline loop preload="none" aria-hidden="true" '
+            f'tabindex="-1" data-src="{PHOTOS}/{v["src"]}"{sd}></video>')
+    btn = ('<button type="button" class="hero-pause" aria-pressed="false" hidden>Pause video</button>')
+    return f'<figure class="ar-shot"><div class="ar-frame">{img}{loop}{btn}</div>{cap}</figure>' 
 
 
 def hero_og(g):

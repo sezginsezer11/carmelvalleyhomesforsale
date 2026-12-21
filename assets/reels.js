@@ -12,15 +12,25 @@
 
   // Pause control for the row (WCAG 2.2.2). Shares the homepage video's saved choice.
   var stopped = false, pb = document.querySelector('.reels-pause'), seen = [];
-  try { stopped = localStorage.getItem('cv-video-paused') === '1'; } catch (e) {}
+  try { stopped = localStorage.getItem('cvh-video-paused') === '1'; } catch (e) {}
   if (pb && !still && 'IntersectionObserver' in window) {
     pb.hidden = false;
     var label = function () { pb.textContent = stopped ? 'Play videos' : 'Pause videos'; pb.setAttribute('aria-pressed', stopped ? 'true' : 'false'); };
     label();
-    pb.addEventListener('click', function () {
-      stopped = !stopped; label();
-      try { localStorage.setItem('cv-video-paused', stopped ? '1' : '0'); } catch (e) {}
+    var apply = function () {
+      label();
       cards.forEach(function (c) { var v = c.querySelector('video'); if (stopped) { if (!v.paused) v.pause(); } else if (seen.indexOf(v) > -1) { if (!v.src) { v.src = v.dataset.src; v.addEventListener('playing', function () { c.classList.add('playing'); }, { once: true }); } play(v); } });
+    };
+    pb.addEventListener('click', function () {
+      stopped = !stopped;
+      try { localStorage.setItem('cvh-video-paused', stopped ? '1' : '0'); } catch (e) {}
+      apply();
+      // a page can hold more than one of these controls (the hero has one): keep them in step
+      document.dispatchEvent(new CustomEvent('cvh-video', { detail: { off: stopped } }));
+    });
+    document.addEventListener('cvh-video', function (e) {
+      if (e.detail.off === stopped) return;
+      stopped = e.detail.off; apply();
     });
   }
   if (!still && 'IntersectionObserver' in window) {

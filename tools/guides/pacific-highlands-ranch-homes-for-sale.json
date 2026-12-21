@@ -8,7 +8,11 @@
       1350
     ],
     "alt": "Aerial view of The Village at Pacific Highlands Ranch, with the entrance arch over Village Center Loop Road",
-    "caption": "The Village at Pacific Highlands Ranch, from the air."
+    "caption": "The Village at Pacific Highlands Ranch, from the air.",
+    "video": {
+      "src": "pacific-highlands-ranch/video/phr-village-arch-1080.mp4",
+      "sd": "pacific-highlands-ranch/video/phr-village-arch-720.mp4"
+    }
   },
   "sections": [
     {
