@@ -1,8 +1,12 @@
 # Pacific Highlands Ranch, Carmel Valley: Neighborhoods & Sold Prices
 
-> Pacific Highlands Ranch single-family homes in Carmel Valley: 12-month median $2.49M, 36 neighborhoods, sold prices, schools and a map.
+> Pacific Highlands Ranch single-family homes in Carmel Valley: 12-month median $2.45M, 36 neighborhoods, sold prices, schools and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/
+
+![Aerial view of The Village at Pacific Highlands Ranch, with the entrance arch over Village Center Loop Road](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/the-village/the-village-arch-aerial.jpg)
+
+The Village at Pacific Highlands Ranch, from the air.
 
 *Carmel Valley · San Diego 92130*
 
@@ -12,16 +16,24 @@ Pacific Highlands Ranch is the newest part of Carmel Valley and one of the busie
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
-- **Median sale, last 12 mo:** $2.49M
-- **Sold, last 12 mo:** 53
+- **Median sale, last 12 mo:** $2.45M
+- **Sold, last 12 mo:** 51
 - **Neighborhoods:** 36
 - **On market, last 12 mo:** 13 days
 
 ## Lots of homes, and the newest ones
 
-Plenty of homes come up here: 53 single-family sales in the last 12 months. The median was $2,490,000, a little below the $2,606,800 Carmel Valley median, because most homes are four-bedroom plans of about 3,000 sq ft on lots near 5,700 sq ft.
+Plenty of homes come up here: 51 single-family sales in the last 12 months. The median was $2,450,000, a little below the $2,610,000 Carmel Valley median, because most homes are four-bedroom plans of about 3,000 sq ft on lots near 5,700 sq ft.
 
 The range is wide. Older 2003 homes in Villa Andalucia and Costa Del Sol sold near the bottom at $1,550,000, while the newest large homes in Vista Santa Fe, built around 2019 and 2020 on lots of a third of an acre, reached $5,380,000.
+
+![Sterling entrance sign in Pacific Highlands Ranch, with homes on the hill behind it](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/sterling/sterling-entrance-sign.jpg)
+
+The entrance to Sterling.
+
+![Portofino entrance sign in Pacific Highlands Ranch, with homes behind it](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/portofino/portofino-entrance-sign.jpg)
+
+The entrance to Portofino.
 
 ## The Village, parks and trails
 
@@ -29,11 +41,31 @@ The Village at Pacific Highlands Ranch, which opened in 2015, gives the area its
 
 For buyers coming from older parts of Carmel Valley, the difference is the newness: modern plans and building systems throughout, but smaller yards.
 
+The playground at Pacific Highlands Ranch Community Park.
+
+![Pacific Highlands Ranch Community Park entrance sign, City of San Diego Parks and Recreation](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/parks/community-park-sign.jpg)
+
+Pacific Highlands Ranch Community Park.
+
+![Shops and restaurants along the main street of The Village at Pacific Highlands Ranch](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/the-village/the-village-street-aerial.jpg)
+
+Shops and restaurants at The Village.
+
 ## Costs and schools
 
 Pacific Highlands Ranch was built with Mello-Roos districts, and over half of recent sales showed a Mello-Roos line, along with an HOA in most tracts. The amounts vary by tract and year, so compare the full monthly cost, not just the price, against an older home elsewhere in Carmel Valley.
 
 Elementary school depends on the street: [Pacific Sky](https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) and [Sycamore Ridge](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) in the Del Mar Union district serve parts of the area, and Solana Beach School District schools serve much of the rest. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery; confirm by address.
+
+Pacific Trails Middle School, on Village Center Loop Road.
+
+![Pacific Sky School sign on Solterra Vista Parkway, Del Mar Union School District](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/schools/pacific-sky-school-sign.jpg)
+
+Pacific Sky School.
+
+![Sycamore Ridge School building with its name on the front wall and palm trees outside](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/schools/sycamore-ridge-school.jpg)
+
+Sycamore Ridge School.
 
 ## Pacific Highlands Ranch neighborhoods on the map
 
@@ -52,11 +84,11 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 | Arabella — 140 homes · built 2005–2008 | 4 | $1.88M–$2.15M |
 | Vista Del Mar — built 2019–2020 | 4 | $3.9M–$4.49M |
 | Portico — 186 homes · built 2005–2009 | 3 | $1.95M–$2.14M |
-| Carmel — built 2018–2023 | 3 | $3.5M–$3.8M |
 | Casabella — built 2015–2017 | 3 | $2.15M–$2.27M |
 | Santa Barbara — 98 homes · built 2003 | 3 | $2.89M–$3.1M |
 | Sendero Collection — built 2021–2023 | 2 | $2.95M–$3.39M |
 | Almeria — built 2017–2018 | 2 | $3.7M–$4.2M |
+| Carmel — built 2018–2023 | 2 | $3.75M–$3.8M |
 | Cassavia — built 2017–2018 | 2 | $2.2M–$2.25M |
 | Verana — built 2015–2016 | 2 | $2.43M–$2.45M |
 | Brightwater — 77 homes · built 2012–2015 | 2 | $2.63M–$2.9M |
@@ -69,19 +101,19 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 | The Highlands — built 2020–2023 | 2 | $4.4M–$4.55M |
 | Elms — built 2015–2017 | 1 | $2.39M |
 | Soleil at Bordeaux — 163 homes · built 2004–2006 | 1 | $2.34M |
-| Santa Rosa — 124 homes · built 2005–2007 | 1 | $2.66M |
 | Canterra — built 2015–2016 | 1 | $1.76M |
 | Costa Del Sol — 165 homes · built 2003–2004 | 1 | $1.69M |
 | Costa Del Sol West — built 2003 | 1 | $1.71M |
 | Manzanita Trail — 148 homes · built 2009–2011 | 1 | $2.2M |
 | Artesana — built 2018 | 1 | $3.73M |
 | Villa Andalucia — built 2003 | 1 | $1.55M |
+| Santa Rosa — 124 homes · built 2005–2007 | — | — |
 | Palomar — built 2019–2020 | — | — |
 | Sterling — built 2017 | — | — |
 | Terraza — built 2019–2020 | — | — |
 | Portofino — built 2017–2018 | — | — |
-| Sendero — built 2019–2020 | — | — |
 | Meadowood — built 2016–2018 | — | — |
+| Sendero — built 2019–2020 | — | — |
 | Casabella Collection — built 2017 | — | — |
 | Alta Del Mar-Coastal | — | — |
 | Sandy Lane | — | — |
@@ -98,13 +130,13 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 
 **$2.39M–$3.45M**
 
-12 sales · about $846/sq ft · last sold $2.39M, Nov 2026
+11 sales · about $846/sq ft · last sold $2.39M, Nov 2026
 
 ### 4,000–5,000 sq ft
 
-**$3.5M–$5.38M**
+**$3.7M–$5.38M**
 
-13 sales · about $922/sq ft · last sold $4.49M, Sep 2026
+12 sales · about $925/sq ft · last sold $4.49M, Sep 2026
 
 ### 5,000+ sq ft
 
@@ -112,7 +144,7 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 
 2 sales · about $1,059/sq ft · last sold $4.15M, Oct 2026
 
-53 single-family sales inside Pacific Highlands Ranch, last 12 months, as of December 14, 2026.
+51 single-family sales inside Pacific Highlands Ranch, last 12 months, as of December 21, 2026.
 
 ## Elementary schools
 
@@ -143,7 +175,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 ### What do homes in Pacific Highlands Ranch sell for?
 
-In the last 12 months, 53 single-family homes sold at a median of $2,490,000, about $879 per square foot, with sales from $1,550,000 to $5,380,000.
+In the last 12 months, 51 single-family homes sold at a median of $2,450,000, about $882 per square foot, with sales from $1,550,000 to $5,380,000.
 
 ### How new are Pacific Highlands Ranch homes?
 

@@ -273,7 +273,8 @@ def build(key, shapes, hub_comms, all_rows):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{SITE}{path}">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="{"summary_large_image" if guide and guide.get("hero") else "summary"}">
+{guides.hero_og(guide) if guide else ""}
 <link rel="alternate" type="text/markdown" href="{SITE}{path}index.md">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -284,6 +285,7 @@ def build(key, shapes, hub_comms, all_rows):
 <style>{css}{guides.CSS}
   /* ============ AREA PAGE ============ */
   .ar-hero{{padding:28px 0 8px}}
+  .ar-shot+.ar-hero{{padding-top:20px}}
   .ar-hero .eyebrow{{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--lake);background:#e6f0f6;padding:5px 12px;border-radius:6px;font-weight:700;margin-bottom:12px}}
   .ar-hero .eyebrow i{{width:10px;height:10px;border-radius:50%;background:{color}}}
   .ar-hero h1{{font-size:clamp(28px,4.4vw,44px);font-weight:800;line-height:1.1;letter-spacing:-.02em;max-width:820px}}
@@ -346,6 +348,8 @@ def build(key, shapes, hub_comms, all_rows):
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <div class="wrap"><a href="/">Home</a><span class="sep">/</span><a href="{HUB}">Neighborhoods</a><span class="sep">/</span><span class="current">{e(label)}</span></div>
 </nav>
+
+{guides.hero_html(guide) if guide else ""}
 
 <section class="ar-hero" style="padding-left:0;padding-right:0">
   <div class="wrap">
@@ -468,6 +472,7 @@ def build(key, shapes, hub_comms, all_rows):
   fit();window.addEventListener('load',fit);
 }})();
 </script>
+{f"<script>{guides.LOOP_JS}</script>" if guides.has_video(guide) else ""}
 {hide_js}
 </body>
 </html>

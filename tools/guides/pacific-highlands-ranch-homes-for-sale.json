@@ -1,12 +1,41 @@
 {
   "reviewed": "2026-12-14",
   "lead": "Pacific Highlands Ranch is the newest part of Carmel Valley and one of the busiest for single-family homes. Most of what sells here was built after 2010, in dozens of small tracts like Sendero Collection, Portico, Arabella, Elms and Almeria, around The Village at Pacific Highlands Ranch.",
+  "hero": {
+    "img": "pacific-highlands-ranch/the-village/the-village-arch-aerial.jpg",
+    "wh": [
+      2400,
+      1350
+    ],
+    "alt": "Aerial view of The Village at Pacific Highlands Ranch, with the entrance arch over Village Center Loop Road",
+    "caption": "The Village at Pacific Highlands Ranch, from the air."
+  },
   "sections": [
     {
       "h2": "Lots of homes, and the newest ones",
       "paras": [
         "Plenty of homes come up here: {n12} single-family sales in the last 12 months. The median was {m12}, a little below the {cv_m12} Carmel Valley median, because most homes are four-bedroom plans of about 3,000 sq ft on lots near 5,700 sq ft.",
         "The range is wide. Older 2003 homes in Villa Andalucia and Costa Del Sol sold near the bottom at {lo}, while the newest large homes in Vista Santa Fe, built around 2019 and 2020 on lots of a third of an acre, reached {hi}."
+      ],
+      "media": [
+        {
+          "img": "pacific-highlands-ranch/sterling/sterling-entrance-sign.jpg",
+          "wh": [
+            2400,
+            1800
+          ],
+          "alt": "Sterling entrance sign in Pacific Highlands Ranch, with homes on the hill behind it",
+          "caption": "The entrance to Sterling."
+        },
+        {
+          "img": "pacific-highlands-ranch/portofino/portofino-entrance-sign.jpg",
+          "wh": [
+            2400,
+            1800
+          ],
+          "alt": "Portofino entrance sign in Pacific Highlands Ranch, with homes behind it",
+          "caption": "The entrance to Portofino."
+        }
       ]
     },
     {
@@ -14,6 +43,37 @@
       "paras": [
         "The Village at Pacific Highlands Ranch, which opened in 2015, gives the area its own center for shops, cafes and restaurants. The Pacific Highlands Ranch Community Park and Recreation Center added a skate park, pickleball courts and an off-leash dog area in 2019, and Robert's Ravine Trail, Lucas Rim Trail and the Lopelia Meadows bike path link the tracts together.",
         "For buyers coming from older parts of Carmel Valley, the difference is the newness: modern plans and building systems throughout, but smaller yards."
+      ],
+      "media": [
+        {
+          "video": "pacific-highlands-ranch/video/phr-park-playground",
+          "wide": true,
+          "wh": [
+            1920,
+            1080
+          ],
+          "poster": "pacific-highlands-ranch/video/phr-park-playground-poster.jpg",
+          "alt": "Playground at Pacific Highlands Ranch Community Park",
+          "caption": "The playground at Pacific Highlands Ranch Community Park."
+        },
+        {
+          "img": "pacific-highlands-ranch/parks/community-park-sign.jpg",
+          "wh": [
+            2400,
+            1350
+          ],
+          "alt": "Pacific Highlands Ranch Community Park entrance sign, City of San Diego Parks and Recreation",
+          "caption": "Pacific Highlands Ranch Community Park."
+        },
+        {
+          "img": "pacific-highlands-ranch/the-village/the-village-street-aerial.jpg",
+          "wh": [
+            2400,
+            1323
+          ],
+          "alt": "Shops and restaurants along the main street of The Village at Pacific Highlands Ranch",
+          "caption": "Shops and restaurants at The Village."
+        }
       ]
     },
     {
@@ -21,6 +81,37 @@
       "paras": [
         "Pacific Highlands Ranch was built with Mello-Roos districts, and over half of recent sales showed a Mello-Roos line, along with an HOA in most tracts. The amounts vary by tract and year, so compare the full monthly cost, not just the price, against an older home elsewhere in Carmel Valley.",
         "Elementary school depends on the street: <a href=\"/pacific-sky-elementary-homes-for-sale/\">Pacific Sky</a> and <a href=\"/sycamore-ridge-elementary-homes-for-sale/\">Sycamore Ridge</a> in the Del Mar Union district serve parts of the area, and Solana Beach School District schools serve much of the rest. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery; confirm by address."
+      ],
+      "media": [
+        {
+          "video": "pacific-highlands-ranch/video/phr-pacific-trails-approach",
+          "wide": true,
+          "wh": [
+            1920,
+            1080
+          ],
+          "poster": "pacific-highlands-ranch/video/phr-pacific-trails-approach-poster.jpg",
+          "alt": "Aerial view of Pacific Trails Middle School, its buildings and courts",
+          "caption": "Pacific Trails Middle School, on Village Center Loop Road."
+        },
+        {
+          "img": "pacific-highlands-ranch/schools/pacific-sky-school-sign.jpg",
+          "wh": [
+            2400,
+            1350
+          ],
+          "alt": "Pacific Sky School sign on Solterra Vista Parkway, Del Mar Union School District",
+          "caption": "Pacific Sky School."
+        },
+        {
+          "img": "pacific-highlands-ranch/schools/sycamore-ridge-school.jpg",
+          "wh": [
+            2400,
+            1350
+          ],
+          "alt": "Sycamore Ridge School building with its name on the front wall and palm trees outside",
+          "caption": "Sycamore Ridge School."
+        }
       ]
     }
   ],
