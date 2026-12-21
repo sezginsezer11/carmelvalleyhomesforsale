@@ -680,14 +680,16 @@
   }
 
   .guide-copy{padding-top:24px;padding-bottom:8px}
-  .guide-copy .gc{max-width:760px}
+  /* the text column and the pictures share one centre line: the pictures are wider than the text,
+     so a left-aligned column would leave them hanging off to the right */
+  .guide-copy .gc{max-width:760px;margin-left:auto;margin-right:auto}
   .guide-copy h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:22px 0 8px}
   .guide-copy .gc:first-child h2{margin-top:0}
   .guide-copy p{font-size:16px;line-height:1.65;color:#2e3740;margin-top:10px}
   .byline{font-size:13px;color:#46555f;margin-top:10px}
 
   /* ---- pictures in the copy: wider than the text column, never cropped ---- */
-  .gmedia{margin:22px 0 30px;display:grid;gap:18px}
+  .gmedia{margin:22px auto 30px;display:grid;gap:18px;max-width:1100px}
   .gpair{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
   .gfig{margin:0;min-width:0}
   .gfig img,.gfig video{width:100%;height:auto;display:block;border-radius:14px;background:var(--mist)}
@@ -747,18 +749,53 @@
     .tbl td{padding:10px 5px}
   }
 </style>
+<style id="bn-style">
+  @media(max-width:760px){
+    .bottom-nav a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+      gap:2px;padding:5px 1px;color:var(--label,#5b6470);font:600 9.5px/1.1 var(--sans,system-ui);text-align:center;white-space:nowrap}
+    .bottom-nav .is-here{color:var(--lake,#0b5c8c)}
+  }
+</style>
+<style id="tn-style">
+  .primary-nav .dd{position:relative;display:flex;align-items:center}
+  .dd-top{display:flex;align-items:center}
+  .dd-btn{background:none;border:0;margin-left:-10px;padding:9px 8px 9px 2px;color:#37404a;cursor:pointer;display:flex;align-items:center;border-radius:7px}
+  .dd-btn svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.2;transition:transform .2s}
+  .dd-panel{display:none;position:absolute;top:100%;left:0;min-width:270px;background:var(--white);border:1px solid var(--line);border-radius:10px;box-shadow:0 16px 32px rgba(16,20,24,.12);padding:6px;z-index:60}
+  .dd:hover .dd-panel,.dd.open .dd-panel{display:block}
+  .primary-nav .dd a:focus-visible,.dd-btn:focus-visible{outline:2px solid var(--lake);outline-offset:-2px}
+  @media(forced-colors:active){.primary-nav .dd-panel a[aria-current]{outline:2px solid CanvasText;outline-offset:-2px}}
+  .dd:hover .dd-btn svg,.dd.open .dd-btn svg{transform:rotate(180deg)}
+  .primary-nav .dd-panel a{display:block;padding:9px 12px;white-space:nowrap}
+  .primary-nav .dd-panel a.dd-all{color:var(--lake);font-weight:600;border-bottom:1px solid var(--mist);border-radius:7px 7px 0 0;margin-bottom:4px}
+  .primary-nav .dd-panel a[aria-current]{color:var(--lake);font-weight:600;background:var(--paper)}
+  @media(max-width:1080px){
+    .primary-nav .dd{display:block;width:100%}
+    .dd-top{width:100%;border-bottom:1px solid var(--mist)}
+    .primary-nav .dd-top>a{flex:1;border-bottom:0}
+    .dd-btn{margin:0;padding:0 28px;align-self:stretch;border-left:1px solid var(--mist);border-radius:0}
+    .dd-btn svg{width:18px;height:18px}
+    .dd:hover .dd-btn svg{transform:none}
+    .dd.open .dd-btn svg{transform:rotate(180deg)}
+    .dd .dd-panel,.dd:hover .dd-panel{display:none;position:static;min-width:0;border:0;border-radius:0;box-shadow:none;padding:0;background:var(--paper)}
+    .dd.open .dd-panel{display:block}
+    .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
+  }
+</style>
+<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=6">
 </head>
 <body>
+<a class="skip-link" id="a11y-skip" href="#main">Skip to content</a>
 
 <!-- ============ PRIMARY NAVIGATION ============ -->
 <header class="masthead">
   <div class="wrap">
     <a href="/" class="brand">
       <span class="b-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5h4v5"/></svg></span>
-      <span class="b-text"><span class="b-name">Carmel Valley Homes</span><span class="b-sub">Single-family &middot; San Diego 92130</span></span>
+      <span class="b-text"><span class="b-name">Carmel Valley Homes</span><span class="b-sub">Sez Sezer &middot; Keller Williams</span></span>
     </a>
     <nav class="primary-nav" id="pnav" aria-label="Main menu">
-      <div class="dd"><div class="dd-top"><a href="/">Homes for Sale</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd1" aria-label="Show homes for sale pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd1"><a href="/" class="dd-all">All single-family homes</a><a href="/carmel-country-highlands-homes-for-sale/">Carmel Country Highlands</a><a href="/del-mar-mesa-homes-for-sale/">Del Mar Mesa</a><a href="/north-of-del-mar-heights-road-homes-for-sale/">North of Del Mar Heights Road</a><a href="/pacific-highlands-ranch-homes-for-sale/">Pacific Highlands Ranch</a><a href="/south-of-del-mar-heights-road-homes-for-sale/">South of Del Mar Heights Road</a><a href="/torrey-highlands-homes-for-sale/">Torrey Highlands</a><a href="/torrey-hills-homes-for-sale/">Torrey Hills</a><a href="/carmel-valley-luxury-homes-for-sale/">Luxury homes $3M+</a></div></div>
+      <div class="dd"><div class="dd-top"><a href="/">Homes for Sale</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd1" aria-label="Show homes for sale pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd1"><a href="/" class="dd-all">All single-family homes</a><a href="/carmel-country-highlands-homes-for-sale/">Carmel Country Highlands</a><a href="/del-mar-mesa-homes-for-sale/">Del Mar Mesa</a><a href="/north-of-del-mar-heights-road-homes-for-sale/">North of Del Mar Heights Road</a><a href="/pacific-highlands-ranch-homes-for-sale/">Pacific Highlands Ranch</a><a href="/south-of-del-mar-heights-road-homes-for-sale/">South of Del Mar Heights Road</a><a href="/torrey-highlands-homes-for-sale/" aria-current="page">Torrey Highlands</a><a href="/torrey-hills-homes-for-sale/">Torrey Hills</a><a href="/carmel-valley-luxury-homes-for-sale/">Luxury homes $3M+</a></div></div>
       <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/">Lexington</a><a href="/palacio-del-mar-carmel-valley/">Palacio Del Mar</a><a href="/santa-fe-summit-carmel-valley/">Santa Fe Summit</a></div></div>
       <div class="dd"><div class="dd-top"><a href="/carmel-valley-schools/">Homes by School</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd3" aria-label="Show homes by school pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd3"><a href="/carmel-valley-schools/" class="dd-all">Schools map</a><a href="/sage-canyon-elementary-homes-for-sale/">Sage Canyon Elementary area</a><a href="/pacific-sky-elementary-homes-for-sale/">Pacific Sky Elementary area</a><a href="/ocean-air-elementary-homes-for-sale/">Ocean Air Elementary area</a><a href="/ashley-falls-elementary-homes-for-sale/">Ashley Falls Elementary area</a><a href="/sycamore-ridge-elementary-homes-for-sale/">Sycamore Ridge Elementary area</a><a href="/torrey-hills-elementary-homes-for-sale/">Torrey Hills Elementary area</a></div></div>
       <a href="#contact" class="nav-cta">Contact</a>
@@ -782,6 +819,7 @@
     </nav>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <div class="wrap"><a href="/">Home</a><span class="sep">/</span><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><span class="sep">/</span><span class="current">Torrey Highlands</span></div>
@@ -858,7 +896,7 @@
     </div>
     <div id="sold">
       <h2 class="h3">Recently sold in Torrey Highlands</h2>
-      <div class="scroll"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
+      <div class="scroll" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="tbl"><thead><tr><th>Address</th><th class="num">Bd / Ba</th><th class="num">Price</th><th class="num">Closed</th></tr></thead>
       <tbody><tr><td class="addr">13834 Kerry Lane<span>Palma Real</span></td><td class="num">4 / 5</td><td class="num price">$2,210,000</td><td class="num">Nov 12, 2026</td></tr><tr><td class="addr">7652 Marker Rd<span>Villamontes</span></td><td class="num">3 / 3</td><td class="num price">$1,950,000</td><td class="num">Sep 21, 2026</td></tr><tr><td class="addr">14045 Caminito Vistana<span>Fairbanks Highlands</span></td><td class="num">5 / 5</td><td class="num price">$4,200,000</td><td class="num">Jun 17, 2026</td></tr><tr><td class="addr">7687 Marker Road<span>Villamontes</span></td><td class="num">4 / 3</td><td class="num price">$1,755,000</td><td class="num">Jun 8, 2026</td></tr><tr><td class="addr">13800 Torrey Del Mar Dr<span>Palma Real</span></td><td class="num">4 / 5</td><td class="num price">$2,150,000</td><td class="num">Nov 21, 2025</td></tr><tr><td class="addr">14058 Caminito Vistana<span>Fairbanks Highlands</span></td><td class="num">5 / 6</td><td class="num price">$4,750,000</td><td class="num">Sep 22, 2025</td></tr><tr><td class="addr">14182 Caminito Vistana<span>Fairbanks Highlands</span></td><td class="num">5 / 6</td><td class="num price">$3,695,000</td><td class="num">Sep 5, 2025</td></tr><tr><td class="addr">13944 Kerry Lane<span>Villamontes</span></td><td class="num">3 / 3</td><td class="num price">$1,610,000</td><td class="num">Aug 22, 2025</td></tr><tr><td class="addr">7563 Mona Lane<span>Villamontes</span></td><td class="num">5 / 3</td><td class="num price">$2,755,000</td><td class="num">Apr 14, 2025</td></tr><tr><td class="addr">7589 Mona Lane<span>Terrazzo</span></td><td class="num">5 / 5</td><td class="num price">$2,320,000</td><td class="num">Jan 14, 2025</td></tr></tbody></table></div>
     </div>
   </div>
@@ -900,6 +938,8 @@
     </div>
   </div>
 </section>
+
+</main><!-- /main -->
 
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
@@ -947,11 +987,11 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.carmelvalleyhomesforsale.com/"}, {"@type": "ListItem", "position": 2, "name": "Neighborhoods", "item": "https://www.carmelvalleyhomesforsale.com/carmel-valley-neighborhoods/"}, {"@type": "ListItem", "position": 3, "name": "Torrey Highlands", "item": "https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do homes in Torrey Highlands sell for?", "acceptedAnswer": {"@type": "Answer", "text": "In the last 12 months, 4 single-family homes sold at a median of $2,080,000, from $1,755,000 to $4,200,000. Sales are few, so individual homes tell you more than the median."}}, {"@type": "Question", "name": "Is Torrey Highlands the same as Torrey Hills?", "acceptedAnswer": {"@type": "Answer", "text": "No. Torrey Highlands is on the eastern edge of Carmel Valley and was built mostly in 2001 to 2003. Torrey Hills is a separate neighborhood on the south-west side near the I-5."}}, {"@type": "Question", "name": "Which communities are in Torrey Highlands?", "acceptedAnswer": {"@type": "Answer", "text": "Villamontes, Fairbanks Highlands, Palma Real, Collins Ranch, Terrazzo, Valencia Collection and Maricel account for most sales."}}, {"@type": "Question", "name": "What schools serve Torrey Highlands?", "acceptedAnswer": {"@type": "Answer", "text": "Most homes are served by Solana Beach School District elementary schools, and high school is Torrey Pines High. Confirm by address with the districts."}}]}</script>
 
-<nav class="bottom-nav" aria-label="Jump to section">
-  <a href="#map-section"><svg viewBox="0 0 24 24"><path d="M12 21s7-7.1 7-12a7 7 0 0 0-14 0c0 4.9 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Map</a>
-  <a href="#neighborhoods"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Areas</a>
-  <a href="#schools"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>Schools</a>
-  <a href="#contact"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Contact</a>
+<nav class="bottom-nav" aria-label="Site menu">
+  <a href="#expand-map"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5"/><circle cx="16" cy="16" r="3.2"/><path d="m18.4 18.4 2.6 2.6"/></svg>Homes for sale</a>
+  <a href="/carmel-valley-neighborhoods/"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Neighborhoods</a>
+  <a href="/carmel-valley-schools/"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>Schools</a>
+  <a href="#prices"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Home prices</a>
   <a href="#" class="bn-menu" onclick="event.preventDefault();window.__showMasthead&&window.__showMasthead();document.getElementById('pnav').classList.toggle('open')"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</a>
 </nav>
 
@@ -1001,6 +1041,13 @@
   window.__showMasthead = function(){ setHidden(false); };
 })();
 </script>
+<script id="bn-script">
+(function(){var n=document.getElementById('pnav');if(!n)return;
+  function shut(){n.classList.remove('open');}
+  document.addEventListener('click',function(e){if(!n.classList.contains('open'))return;
+    if(e.target.closest('.bn-menu'))return;if(n.contains(e.target)&&!e.target.closest('a'))return;shut();},true);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});})();
+</script>
 <script id="tn-script">
 (function(){var dds=document.querySelectorAll('#pnav .dd');
   function shut(x){dds.forEach(function(d){if(d!==x){d.classList.remove('open');d.querySelector('.dd-btn').setAttribute('aria-expanded','false');}});}
@@ -1011,5 +1058,6 @@
   document.addEventListener('click',function(e){if(!e.target.closest('#pnav .dd'))shut(null);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut(null);});})();
 </script>
+<script id="theme-js">(function(){var h=document.querySelector(".masthead");if(!h)return;function f(){h.classList.toggle("scrolled",window.scrollY>8);}f();window.addEventListener("scroll",f,{passive:true});})();</script>
 </body>
 </html>

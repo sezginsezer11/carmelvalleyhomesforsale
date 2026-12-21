@@ -108,14 +108,16 @@ def byline(g):
 
 CSS = """
   .guide-copy{padding-top:24px;padding-bottom:8px}
-  .guide-copy .gc{max-width:760px}
+  /* the text column and the pictures share one centre line: the pictures are wider than the text,
+     so a left-aligned column would leave them hanging off to the right */
+  .guide-copy .gc{max-width:760px;margin-left:auto;margin-right:auto}
   .guide-copy h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:22px 0 8px}
   .guide-copy .gc:first-child h2{margin-top:0}
   .guide-copy p{font-size:16px;line-height:1.65;color:#2e3740;margin-top:10px}
   .byline{font-size:13px;color:#46555f;margin-top:10px}
 
   /* ---- pictures in the copy: wider than the text column, never cropped ---- */
-  .gmedia{margin:22px 0 30px;display:grid;gap:18px}
+  .gmedia{margin:22px auto 30px;display:grid;gap:18px;max-width:1100px}
   .gpair{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
   .gfig{margin:0;min-width:0}
   .gfig img,.gfig video{width:100%;height:auto;display:block;border-radius:14px;background:var(--mist)}

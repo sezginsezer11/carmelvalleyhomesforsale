@@ -28,15 +28,24 @@ TEMPLATE = os.path.join(ROOT, "tools", "community-template.html")
 CHEVRON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>'
 
 
+def built(items):
+    """Only pages that are actually on disk go in the menu.
+
+    A page can be listed in make_neighborhood.py before it has been built; linking it would put a
+    404 in the menu of every page on the site. It joins the menu on the build that creates it.
+    """
+    return [(n, p) for n, p in items if os.path.exists(os.path.join(ROOT, p.strip("/"), "index.html"))]
+
+
 def groups():
     areas = sorted(((AREA_LABELS[k], p) for k, p in AREA_PAGES.items()), key=lambda x: x[0])
     return [
         ("Homes for Sale", "/", "All single-family homes",
-         areas + [("Luxury homes $3M+", LUXURY)]),
+         built(areas + [("Luxury homes $3M+", LUXURY)])),
         ("Neighborhoods", HUB, "Neighborhoods map",
-         sorted(NEIGHBORHOOD_PAGES.items())),
+         built(sorted(NEIGHBORHOOD_PAGES.items()))),
         ("Homes by School", SCHOOLS_HUB, "Schools map",
-         [(n.replace(" Elementary", " Elementary area"), p) for n, p in SCHOOL_PAGES.items()]),
+         built([(n.replace(" Elementary", " Elementary area"), p) for n, p in SCHOOL_PAGES.items()])),
     ]
 
 
