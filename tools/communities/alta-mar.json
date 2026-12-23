@@ -1,431 +1,432 @@
 {
- "slug": "alta-mar",
- "name": "Alta Mar",
- "path": "/alta-mar-carmel-valley/",
- "type": "sfr",
- "parent_name": "Neighborhoods",
- "parent_url": "/carmel-valley-neighborhoods/",
- "api_community": "Alta Mar",
- "seo": {
-  "title": "Alta Mar Carmel Valley Homes for Sale | Sez Sezer",
-  "description": "Alta Mar homes for sale in Carmel Valley, San Diego: listings, Quick Facts, schools and recent sales from Sez Sezer, Keller Williams Realty.",
-  "jsonld_description": "Alta Mar is a neighborhood of late-1980s single-family homes north of Del Mar Heights Road in Carmel Valley, San Diego 92130: live listings, sale prices by floor plan, HOA dues, schools and FAQs."
- },
- "geo": {
-  "lat": 32.957294,
-  "lng": -117.24
- },
- "boundary": [
-  [
-   [
-    32.9559,
-    -117.23879
-   ],
-   [
-    32.95438,
-    -117.23882
-   ],
-   [
-    32.95424,
-    -117.23832
-   ],
-   [
-    32.95438,
-    -117.23759
-   ],
-   [
-    32.9547,
-    -117.23702
-   ],
-   [
-    32.95499,
-    -117.23676
-   ],
-   [
-    32.95538,
-    -117.23672
-   ],
-   [
-    32.95586,
-    -117.23668
-   ],
-   [
-    32.9559,
-    -117.23879
-   ]
+  "slug": "alta-mar",
+  "name": "Alta Mar",
+  "path": "/alta-mar-carmel-valley/",
+  "type": "sfr",
+  "parent_name": "Neighborhoods",
+  "parent_url": "/carmel-valley-neighborhoods/",
+  "api_community": "Alta Mar",
+  "seo": {
+    "title": "Alta Mar Carmel Valley Homes for Sale | Sez Sezer",
+    "description": "Alta Mar homes for sale in Carmel Valley, San Diego: listings, Quick Facts, schools and recent sales from Sez Sezer, Keller Williams Realty.",
+    "jsonld_description": "Alta Mar is a neighborhood of late-1980s single-family homes north of Del Mar Heights Road in Carmel Valley, San Diego 92130: live listings, sale prices by floor plan, HOA dues, schools and FAQs."
+  },
+  "geo": {
+    "lat": 32.957294,
+    "lng": -117.24
+  },
+  "boundary": [
+    [
+      [
+        32.9559,
+        -117.23879
+      ],
+      [
+        32.95438,
+        -117.23882
+      ],
+      [
+        32.95424,
+        -117.23832
+      ],
+      [
+        32.95438,
+        -117.23759
+      ],
+      [
+        32.9547,
+        -117.23702
+      ],
+      [
+        32.95499,
+        -117.23676
+      ],
+      [
+        32.95538,
+        -117.23672
+      ],
+      [
+        32.95586,
+        -117.23668
+      ],
+      [
+        32.9559,
+        -117.23879
+      ]
+    ],
+    [
+      [
+        32.96103,
+        -117.23882
+      ],
+      [
+        32.96117,
+        -117.23881
+      ],
+      [
+        32.961,
+        -117.23989
+      ],
+      [
+        32.9594,
+        -117.24174
+      ],
+      [
+        32.95864,
+        -117.24286
+      ],
+      [
+        32.95854,
+        -117.24327
+      ],
+      [
+        32.95788,
+        -117.2433
+      ],
+      [
+        32.95741,
+        -117.24371
+      ],
+      [
+        32.95676,
+        -117.24361
+      ],
+      [
+        32.95688,
+        -117.24224
+      ],
+      [
+        32.95689,
+        -117.24183
+      ],
+      [
+        32.95684,
+        -117.24134
+      ],
+      [
+        32.95681,
+        -117.24092
+      ],
+      [
+        32.95745,
+        -117.24098
+      ],
+      [
+        32.95751,
+        -117.24083
+      ],
+      [
+        32.95751,
+        -117.24033
+      ],
+      [
+        32.95746,
+        -117.23992
+      ],
+      [
+        32.95738,
+        -117.23954
+      ],
+      [
+        32.95739,
+        -117.23887
+      ],
+      [
+        32.95812,
+        -117.23888
+      ],
+      [
+        32.96103,
+        -117.23882
+      ]
+    ]
   ],
-  [
-   [
-    32.96103,
-    -117.23882
-   ],
-   [
-    32.96117,
-    -117.23881
-   ],
-   [
-    32.961,
-    -117.23989
-   ],
-   [
-    32.9594,
-    -117.24174
-   ],
-   [
-    32.95864,
-    -117.24286
-   ],
-   [
-    32.95854,
-    -117.24327
-   ],
-   [
-    32.95788,
-    -117.2433
-   ],
-   [
-    32.95741,
-    -117.24371
-   ],
-   [
-    32.95676,
-    -117.24361
-   ],
-   [
-    32.95688,
-    -117.24224
-   ],
-   [
-    32.95689,
-    -117.24183
-   ],
-   [
-    32.95684,
-    -117.24134
-   ],
-   [
-    32.95681,
-    -117.24092
-   ],
-   [
-    32.95745,
-    -117.24098
-   ],
-   [
-    32.95751,
-    -117.24083
-   ],
-   [
-    32.95751,
-    -117.24033
-   ],
-   [
-    32.95746,
-    -117.23992
-   ],
-   [
-    32.95738,
-    -117.23954
-   ],
-   [
-    32.95739,
-    -117.23887
-   ],
-   [
-    32.95812,
-    -117.23888
-   ],
-   [
-    32.96103,
-    -117.23882
-   ]
-  ]
- ],
- "hero": {
-  "eyebrow": "North of Del Mar Heights Road &middot; Single-family",
-  "h1": "Alta Mar Homes for Sale in Carmel Valley",
-  "lead": "Alta Mar is a pocket of late-1980s single-family homes on the north side of Carmel Valley, with five original floor plans from about 1,600 to 2,500 sq ft and some of the lower HOA dues in the area. See the Alta Mar homes for sale now, what each plan has sold for, and what to check before you make an offer.",
-  "img": "",
-  "alt": ""
- },
- "facts": [
-  {
-   "icon": "price",
-   "value": "$2.02M&ndash;$2.61M",
-   "label": "Sold, last 12 mo"
-  },
-  {
-   "icon": "price",
-   "value": "$2.2M",
-   "label": "Median, last 12 mo"
-  },
-  {
-   "icon": "units",
-   "value": "About 216",
-   "label": "Homes (map count)"
-  },
-  {
-   "icon": "built",
-   "value": "1986&ndash;1989",
-   "label": "Built"
-  },
-  {
-   "icon": "built",
-   "value": "Confirm",
-   "label": "Builder"
-  },
-  {
-   "icon": "sqft",
-   "value": "1,620&ndash;2,622",
-   "label": "Sq ft, homes sold"
-  },
-  {
-   "icon": "sqft",
-   "value": "4,914 sq ft",
-   "label": "Median lot"
-  },
-  {
-   "icon": "time",
-   "value": "10 days",
-   "label": "Days on market, 12 mo"
-  },
-  {
-   "icon": "hoa",
-   "value": "$49&ndash;$129/mo",
-   "label": "HOA, owners reported"
-  }
- ],
- "location_intro": "Alta Mar sits in the <a href=\"/north-of-del-mar-heights-road-homes-for-sale/\">North of Del Mar Heights Road</a> part of Carmel Valley, in San Diego&rsquo;s 92130 ZIP code. Sez&rsquo;s neighborhood map draws it in two pieces under one name: a main section and a smaller pocket just to the east. Heights is its closest single-family neighbor.",
- "schools": [
-  {
-   "level": "Elementary",
-   "name": "Solana Highlands Elementary",
-   "district": "Solana Beach School District"
-  },
-  {
-   "level": "Middle School",
-   "name": "Carmel Valley Middle School",
-   "district": "San Dieguito Union High School District"
-  },
-  {
-   "level": "High School",
-   "name": "Torrey Pines High School",
-   "district": "San Dieguito Union High School District (Canyon Crest Academy and San Dieguito Academy by lottery)"
-  }
- ],
- "nearby": [
-  [
-   "Heights",
-   "next door"
-  ],
-  [
-   "East Bluff",
-   "next door"
-  ],
-  [
-   "Martinique",
-   "next door"
-  ],
-  [
-   "Mayfield",
-   "0.1 mi"
-  ],
-  [
-   "Cambria",
-   "0.1 mi"
-  ],
-  [
-   "Regents Square",
-   "0.3 mi"
-  ]
- ],
- "glance": {
-  "mode": "auto",
-  "h2": "Alta Mar Homes by Floor Plan: What They Sell For",
-  "lede": "Recent closed sales of Alta Mar houses, sorted into the builder&rsquo;s original plans by recorded size, so you can compare a home with others built from the same plan.",
-  "cards": [],
-  "ratio": "",
-  "size_h2": "Alta Mar Homes by Floor Plan: What They Sell For"
- },
- "life": {
-  "lead": "Alta Mar Carmel Valley homes are one of the more attainable ways into a detached house north of Del Mar Heights Road. They were built from 1986 to 1989, sit on compact lots (the median is about 4,900 sq ft), and only a few come up for sale in a typical year.",
-  "reasons": [
-   [
-    "A lower price point.",
-    "The last 12 months of Alta Mar sales closed at a median of $2.2M, against about $2.61M for Carmel Valley houses overall."
-   ],
-   [
-    "Plans that are easy to compare.",
-    "With five original plans, a recent sale of the same plan is usually the best guide to what a home is worth."
-   ],
-   [
-    "Light HOA dues.",
-    "Owners report paying $49&ndash;$129 a month, with a median of $108."
-   ],
-   [
-    "One school path.",
-    "The neighborhood maps to Solana Highlands Elementary, Carmel Valley Middle School and Torrey Pines High School."
-   ]
-  ]
- },
- "similar": {
-  "auto": false,
-  "h2": "Neighborhoods Near Alta Mar",
-  "intro": "Other single-family neighborhoods north of Del Mar Heights Road to compare with Alta Mar.",
-  "cards": [
-   {
-    "href": "/north-of-del-mar-heights-road-homes-for-sale/",
+  "hero": {
+    "eyebrow": "North of Del Mar Heights Road &middot; Single-family",
+    "h1": "Alta Mar Homes for Sale in Carmel Valley",
+    "lead": "Alta Mar is a pocket of late-1980s single-family homes on the north side of Carmel Valley, with five original floor plans from about 1,600 to 2,500 sq ft and some of the lower HOA dues in the area. See the Alta Mar homes for sale now, what each plan has sold for, and what to check before you make an offer.",
     "img": "",
-    "alt": "",
-    "name": "Heights",
-    "meta": "12-mo median $2.69M",
-    "desc": "Next door to Alta Mar. Homes about 2,128&ndash;3,900 sq ft.",
-    "cta": "North of Del Mar Heights Road guide"
-   },
-   {
-    "href": "/north-of-del-mar-heights-road-homes-for-sale/",
-    "img": "",
-    "alt": "",
-    "name": "Senterra",
-    "meta": "12-mo median $2.4M",
-    "desc": "North of Del Mar Heights Road. Homes about 2,302&ndash;3,782 sq ft.",
-    "cta": "North of Del Mar Heights Road guide"
-   },
-   {
-    "href": "/north-of-del-mar-heights-road-homes-for-sale/",
-    "img": "",
-    "alt": "",
-    "name": "Stratford",
-    "meta": "12-mo median $2.47M",
-    "desc": "North of Del Mar Heights Road. Homes about 2,658&ndash;3,362 sq ft.",
-    "cta": "North of Del Mar Heights Road guide"
-   },
-   {
-    "href": "/santa-fe-summit-carmel-valley/",
-    "img": "",
-    "alt": "",
-    "name": "Santa Fe Summit",
-    "meta": "12-mo median $3.14M",
-    "desc": "Larger homes on bigger lots, north of Del Mar Heights Road.",
-    "cta": "Santa Fe Summit guide"
-   }
-  ]
- },
- "fit": {
-  "good": [
-   [
-    "First-time Carmel Valley buyers",
-    "A detached house with a yard at a lower price than most single-family neighborhoods nearby."
-   ],
-   [
-    "Buyers who want a manageable home",
-    "Homes of roughly 1,600&ndash;2,600 sq ft with three or four bedrooms, on lots that are easy to keep up."
-   ],
-   [
-    "Buyers watching monthly costs",
-    "Reported HOA dues are about $49&ndash;$129 a month, and no owner has reported a Mello-Roos tax."
-   ]
+    "alt": ""
+  },
+  "facts": [
+    {
+      "icon": "price",
+      "value": "$2.02M&ndash;$2.61M",
+      "label": "Sold, last 12 mo"
+    },
+    {
+      "icon": "price",
+      "value": "$2.2M",
+      "label": "Median, last 12 mo"
+    },
+    {
+      "icon": "units",
+      "value": "About 216",
+      "label": "Homes (map count)"
+    },
+    {
+      "icon": "built",
+      "value": "1986&ndash;1989",
+      "label": "Built"
+    },
+    {
+      "icon": "built",
+      "value": "Confirm",
+      "label": "Builder"
+    },
+    {
+      "icon": "sqft",
+      "value": "1,620&ndash;2,622",
+      "label": "Sq ft, homes sold"
+    },
+    {
+      "icon": "sqft",
+      "value": "4,914 sq ft",
+      "label": "Median lot"
+    },
+    {
+      "icon": "time",
+      "value": "10 days",
+      "label": "Days on market, 12 mo"
+    },
+    {
+      "icon": "hoa",
+      "value": "$49&ndash;$129/mo",
+      "label": "HOA, owners reported"
+    }
   ],
-  "weigh": [
-   [
-    "Homes from the late 1980s",
-    "Most houses are more than 35 years old. Look hard at the roof, windows, plumbing, electrical panel and HVAC, and budget for updates where a home hasn&rsquo;t been remodeled."
-   ],
-   [
-    "Smaller lots",
-    "Lots are compact for Carmel Valley, so a big yard or a pool is less likely here."
-   ],
-   [
-    "Few homes for sale",
-    "About three or four homes sell a year, and well-priced ones go fast: the median sale in the last 12 months took 10 days. Be pre-approved before you tour."
-   ]
-  ]
- },
- "faq_h2": "Alta Mar Homes for Sale: Common Questions",
- "faq": [
-  {
-   "q": "How much do Alta Mar homes cost?",
-   "a": "<p>Four Alta Mar homes sold in the last 12 months, for $2.02M to $2.61M, with a median of $2.2M. Prices have climbed a long way: in 2018 the same houses were selling for about $1.0M to $1.6M. The floor-plan cards on this page show the latest sale of each plan.</p>"
-  },
-  {
-   "q": "How many homes are in Alta Mar, and when were they built?",
-   "a": "<p>Sez&rsquo;s neighborhood map counts about 216 homes in Alta Mar. Homes sold on the MLS were built between 1986 and 1989. The original builder hasn&rsquo;t been confirmed yet.</p>"
-  },
-  {
-   "q": "Which schools serve Alta Mar homes?",
-   "a": "<p>Alta Mar maps to Solana Highlands Elementary (Solana Beach School District), Carmel Valley Middle School and Torrey Pines High School (San Dieguito Union HSD). Canyon Crest Academy and San Dieguito Academy are open by lottery. Confirm the exact address with each district before you buy, because boundaries can change.</p>"
-  },
-  {
-   "q": "How quickly do Alta Mar houses sell?",
-   "a": "<p>Fast. The median Alta Mar sale in the last 12 months was on the market for 10 days. With only a few homes listed each year, it pays to have your financing ready before one comes up.</p>"
-  },
-  {
-   "q": "Where is Alta Mar in Carmel Valley?",
-   "a": "<p>Alta Mar is north of Del Mar Heights Road in Carmel Valley, San Diego 92130, next to the Heights neighborhood. If you are searching for Alta Mar homes in Carmel Valley, the map on this page shows the boundary, which comes in two parts.</p>"
-  },
-  {
-   "q": "I own a home in Alta Mar. What is it worth?",
-   "a": "<p>The best guide is a recent sale of the same floor plan, adjusted for condition, remodeling and lot. Call or email Sez for a free price opinion based on the latest Alta Mar sales.</p>"
-  }
- ],
- "contact_lead": "Looking at a home in Alta Mar, or thinking of selling one? Sez follows every sale here and can show you how a home compares with others built from the same plan.",
- "schools_note": "Boundaries are redrawn from time to time, and the middle-school line here comes from an older district map. Before you count on a school, confirm the exact address with Solana Beach School District and <a href=\"https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/\" target=\"_blank\" rel=\"noopener\">San Dieguito Union HSD</a>.",
- "floor_plans": {
-  "h2": "Alta Mar Floor Plans and Home Sizes",
-  "intro": "Alta Mar homes were built from five original floor plans, from about 1,605 sq ft for Plan 1 up to about 2,489 sq ft for Plan 4. Listings here usually show three bedrooms in the two smaller plans and four in the larger ones. Some owners have added on since, which is why a few homes sold on the MLS measure a little more than any plan.",
-  "note": "<strong>Estimates only.</strong> Plan sizes are estimated from the original floor plans, not measured from the homes. A house as built, remodeled or measured for an MLS listing can be larger or smaller. Bedroom, bathroom and story counts aren&rsquo;t listed by plan because the original plans don&rsquo;t confirm them; check the listing for the home you&rsquo;re considering.",
-  "plans": [
-   {
-    "plan": "Plan 1",
-    "beds": null,
-    "sqft_min": 1605,
-    "sqft_max": 1605,
-    "stories": null,
-    "match_max": 1800
-   },
-   {
-    "plan": "Plan 2",
-    "beds": null,
-    "sqft_min": 1909,
-    "sqft_max": 1909,
-    "stories": null,
-    "match_max": 2100
-   },
-   {
-    "plan": "Plan 5",
-    "beds": null,
-    "sqft_min": 2229,
-    "sqft_max": 2229,
-    "stories": null,
-    "match_max": 2300
-   },
-   {
-    "plan": "Plan 3",
-    "beds": null,
-    "sqft_min": 2301,
-    "sqft_max": 2301,
-    "stories": null,
-    "match_max": 2450
-   },
-   {
-    "plan": "Plan 4",
-    "beds": null,
-    "sqft_min": 2489,
-    "sqft_max": 2489,
-    "stories": null,
-    "match_max": 2600
-   }
+  "location_intro": "Alta Mar sits in the <a href=\"/north-of-del-mar-heights-road-homes-for-sale/\">North of Del Mar Heights Road</a> part of Carmel Valley, in San Diego&rsquo;s 92130 ZIP code. Sez&rsquo;s neighborhood map draws it in two pieces under one name: a main section and a smaller pocket just to the east. Heights is its closest single-family neighbor.",
+  "schools": [
+    {
+      "level": "Elementary",
+      "name": "Solana Highlands Elementary",
+      "district": "Solana Beach School District"
+    },
+    {
+      "level": "Middle School",
+      "name": "Carmel Valley Middle School",
+      "district": "San Dieguito Union High School District"
+    },
+    {
+      "level": "High School",
+      "name": "Torrey Pines High School",
+      "district": "San Dieguito Union High School District (Canyon Crest Academy and San Dieguito Academy by lottery)"
+    }
   ],
-  "larger_label": "Larger and added-onto homes"
- },
- "hoa": {
-  "status": "yes",
-  "fee_low": 49,
-  "fee_high": 129,
-  "source": "amounts reported by 10 Alta Mar homes, December 2026",
-  "intro": "What Alta Mar owners report paying each month in HOA dues.",
-  "note": "Ten homes reported dues between $49 and $129 a month (median $108) as of December 2026. What the dues pay for hasn&rsquo;t been confirmed; the seller&rsquo;s HOA documents will list it."
- },
- "llm": "Alta Mar: late-1980s single-family neighborhood north of Del Mar Heights Road in Carmel Valley, Solana Highlands Elementary area - listings, prices by floor plan, HOA, schools, map, FAQs.",
- "publish_on": "2026-12-16"
+  "nearby": [
+    [
+      "Heights",
+      "next door"
+    ],
+    [
+      "East Bluff",
+      "next door"
+    ],
+    [
+      "Martinique",
+      "next door"
+    ],
+    [
+      "Mayfield",
+      "0.1 mi"
+    ],
+    [
+      "Cambria",
+      "0.1 mi"
+    ],
+    [
+      "Regents Square",
+      "0.3 mi"
+    ]
+  ],
+  "glance": {
+    "mode": "auto",
+    "h2": "Alta Mar Homes by Floor Plan: What They Sell For",
+    "lede": "Recent closed sales of Alta Mar houses, sorted into the builder&rsquo;s original plans by recorded size, so you can compare a home with others built from the same plan.",
+    "cards": [],
+    "ratio": "",
+    "size_h2": "Alta Mar Homes by Floor Plan: What They Sell For"
+  },
+  "life": {
+    "lead": "Alta Mar Carmel Valley homes are one of the more attainable ways into a detached house north of Del Mar Heights Road. They were built from 1986 to 1989, sit on compact lots (the median is about 4,900 sq ft), and only a few come up for sale in a typical year.",
+    "reasons": [
+      [
+        "A lower price point.",
+        "The last 12 months of Alta Mar sales closed at a median of $2.2M, against about $2.61M for Carmel Valley houses overall."
+      ],
+      [
+        "Plans that are easy to compare.",
+        "With five original plans, a recent sale of the same plan is usually the best guide to what a home is worth."
+      ],
+      [
+        "Light HOA dues.",
+        "Owners report paying $49&ndash;$129 a month, with a median of $108."
+      ],
+      [
+        "One school path.",
+        "The neighborhood maps to Solana Highlands Elementary, Carmel Valley Middle School and Torrey Pines High School."
+      ]
+    ]
+  },
+  "similar": {
+    "auto": false,
+    "h2": "Neighborhoods Near Alta Mar",
+    "intro": "Other single-family neighborhoods north of Del Mar Heights Road to compare with Alta Mar.",
+    "cards": [
+      {
+        "href": "/north-of-del-mar-heights-road-homes-for-sale/",
+        "img": "",
+        "alt": "",
+        "name": "Heights",
+        "meta": "12-mo median $2.69M",
+        "desc": "Next door to Alta Mar. Homes about 2,128&ndash;3,900 sq ft.",
+        "cta": "North of Del Mar Heights Road guide"
+      },
+      {
+        "href": "/north-of-del-mar-heights-road-homes-for-sale/",
+        "img": "",
+        "alt": "",
+        "name": "Senterra",
+        "meta": "12-mo median $2.4M",
+        "desc": "North of Del Mar Heights Road. Homes about 2,302&ndash;3,782 sq ft.",
+        "cta": "North of Del Mar Heights Road guide"
+      },
+      {
+        "href": "/north-of-del-mar-heights-road-homes-for-sale/",
+        "img": "",
+        "alt": "",
+        "name": "Stratford",
+        "meta": "12-mo median $2.47M",
+        "desc": "North of Del Mar Heights Road. Homes about 2,658&ndash;3,362 sq ft.",
+        "cta": "North of Del Mar Heights Road guide"
+      },
+      {
+        "href": "/santa-fe-summit-carmel-valley/",
+        "img": "",
+        "alt": "",
+        "name": "Santa Fe Summit",
+        "meta": "12-mo median $3.14M",
+        "desc": "Larger homes on bigger lots, north of Del Mar Heights Road.",
+        "cta": "Santa Fe Summit guide"
+      }
+    ]
+  },
+  "fit": {
+    "good": [
+      [
+        "First-time Carmel Valley buyers",
+        "A detached house with a yard at a lower price than most single-family neighborhoods nearby."
+      ],
+      [
+        "Buyers who want a manageable home",
+        "Homes of roughly 1,600&ndash;2,600 sq ft with three or four bedrooms, on lots that are easy to keep up."
+      ],
+      [
+        "Buyers watching monthly costs",
+        "Reported HOA dues are about $49&ndash;$129 a month, and no owner has reported a Mello-Roos tax."
+      ]
+    ],
+    "weigh": [
+      [
+        "Homes from the late 1980s",
+        "Most houses are more than 35 years old. Look hard at the roof, windows, plumbing, electrical panel and HVAC, and budget for updates where a home hasn&rsquo;t been remodeled."
+      ],
+      [
+        "Smaller lots",
+        "Lots are compact for Carmel Valley, so a big yard or a pool is less likely here."
+      ],
+      [
+        "Few homes for sale",
+        "About three or four homes sell a year, and well-priced ones go fast: the median sale in the last 12 months took 10 days. Be pre-approved before you tour."
+      ]
+    ]
+  },
+  "faq_h2": "Alta Mar Homes for Sale: Common Questions",
+  "faq": [
+    {
+      "q": "How much do Alta Mar homes cost?",
+      "a": "<p>Four Alta Mar homes sold in the last 12 months, for $2.02M to $2.61M, with a median of $2.2M. Prices have climbed a long way: in 2018 the same houses were selling for about $1.0M to $1.6M. The floor-plan cards on this page show the latest sale of each plan.</p>"
+    },
+    {
+      "q": "How many homes are in Alta Mar, and when were they built?",
+      "a": "<p>Sez&rsquo;s neighborhood map counts about 216 homes in Alta Mar. Homes sold on the MLS were built between 1986 and 1989. The original builder hasn&rsquo;t been confirmed yet.</p>"
+    },
+    {
+      "q": "Which schools serve Alta Mar homes?",
+      "a": "<p>Alta Mar maps to Solana Highlands Elementary (Solana Beach School District), Carmel Valley Middle School and Torrey Pines High School (San Dieguito Union HSD). Canyon Crest Academy and San Dieguito Academy are open by lottery. Confirm the exact address with each district before you buy, because boundaries can change.</p>"
+    },
+    {
+      "q": "How quickly do Alta Mar houses sell?",
+      "a": "<p>Fast. The median Alta Mar sale in the last 12 months was on the market for 10 days. With only a few homes listed each year, it pays to have your financing ready before one comes up.</p>"
+    },
+    {
+      "q": "Where is Alta Mar in Carmel Valley?",
+      "a": "<p>Alta Mar is north of Del Mar Heights Road in Carmel Valley, San Diego 92130, next to the Heights neighborhood. If you are searching for Alta Mar homes in Carmel Valley, the map on this page shows the boundary, which comes in two parts.</p>"
+    },
+    {
+      "q": "I own a home in Alta Mar. What is it worth?",
+      "a": "<p>The best guide is a recent sale of the same floor plan, adjusted for condition, remodeling and lot. Call or email Sez for a free price opinion based on the latest Alta Mar sales.</p>"
+    }
+  ],
+  "contact_lead": "Looking at a home in Alta Mar, or thinking of selling one? Sez follows every sale here and can show you how a home compares with others built from the same plan.",
+  "schools_note": "Boundaries are redrawn from time to time, and the middle-school line here comes from an older district map. Before you count on a school, confirm the exact address with Solana Beach School District and <a href=\"https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/\" target=\"_blank\" rel=\"noopener\">San Dieguito Union HSD</a>.",
+  "floor_plans": {
+    "h2": "Alta Mar Floor Plans and Home Sizes",
+    "intro": "Alta Mar homes were built from five original floor plans, from about 1,605 sq ft for Plan 1 up to about 2,489 sq ft for Plan 4. Listings here usually show three bedrooms in the two smaller plans and four in the larger ones. Some owners have added on since, which is why a few homes sold on the MLS measure a little more than any plan.",
+    "note": "<strong>Estimates only.</strong> Plan sizes are estimated from the original floor plans, not measured from the homes. A house as built, remodeled or measured for an MLS listing can be larger or smaller. Bedroom, bathroom and story counts aren&rsquo;t listed by plan because the original plans don&rsquo;t confirm them; check the listing for the home you&rsquo;re considering.",
+    "plans": [
+      {
+        "plan": "Plan 1",
+        "beds": null,
+        "sqft_min": 1605,
+        "sqft_max": 1605,
+        "stories": null,
+        "match_max": 1800
+      },
+      {
+        "plan": "Plan 2",
+        "beds": null,
+        "sqft_min": 1909,
+        "sqft_max": 1909,
+        "stories": null,
+        "match_max": 2100
+      },
+      {
+        "plan": "Plan 5",
+        "beds": null,
+        "sqft_min": 2229,
+        "sqft_max": 2229,
+        "stories": null,
+        "match_max": 2300
+      },
+      {
+        "plan": "Plan 3",
+        "beds": null,
+        "sqft_min": 2301,
+        "sqft_max": 2301,
+        "stories": null,
+        "match_max": 2450
+      },
+      {
+        "plan": "Plan 4",
+        "beds": null,
+        "sqft_min": 2489,
+        "sqft_max": 2489,
+        "stories": null,
+        "match_max": 2600
+      }
+    ],
+    "larger_label": "Larger and added-onto homes"
+  },
+  "hoa": {
+    "status": "yes",
+    "fee_low": 49,
+    "fee_high": 129,
+    "source": "amounts reported by 10 Alta Mar homes, December 2026",
+    "intro": "What Alta Mar owners report paying each month in HOA dues.",
+    "note": "Ten homes reported dues between $49 and $129 a month (median $108) as of December 2026. What the dues pay for hasn&rsquo;t been confirmed; the seller&rsquo;s HOA documents will list it."
+  },
+  "llm": "Alta Mar: late-1980s single-family neighborhood north of Del Mar Heights Road in Carmel Valley, Solana Highlands Elementary area - listings, prices by floor plan, HOA, schools, map, FAQs.",
+  "publish_on": "2026-12-16",
+  "hold": true
 }

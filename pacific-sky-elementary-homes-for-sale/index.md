@@ -8,7 +8,7 @@ Source page: https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-hom
 
 13 neighborhoods · 198+ homes · median $2.18M
 
-Pacific Sky Elementary, on Solterra Vista Parkway, serves the newest part of Carmel Valley: the Pacific Highlands Ranch tracts east of the SR-56, most of them built after 2010. Elms, Verana, Casabella, Cassavia and Canterra account for many of the sales, and the median home sold in the last year cost $2,177,500, below the $2,606,800 median for Carmel Valley.
+Pacific Sky Elementary, on Solterra Vista Parkway, serves the newest part of Carmel Valley: the Pacific Highlands Ranch tracts east of the SR-56, most of them built after 2010. Elms, Verana, Casabella, Cassavia and Canterra account for many of the sales, and the median home sold in the last year cost $2,177,500, below the $2,608,400 median for Carmel Valley.
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
@@ -80,7 +80,7 @@ From where homes sold in the last 12 months.
 
 3 sales · about $773/sq ft · last sold $2.39M, Nov 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 23, 2026.
 
 ## Recently sold in the Pacific Sky area
 

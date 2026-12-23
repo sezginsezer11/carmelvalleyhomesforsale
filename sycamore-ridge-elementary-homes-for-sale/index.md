@@ -37,7 +37,7 @@ Dashed line: the Sycamore Ridge Elementary attendance boundary from the Del Mar 
 
 ## Few sales, larger homes
 
-This is one of the quietest school areas for sales: only 9 single-family homes inside the boundary sold in the last 12 months. The ones that did were big, with a typical size near 3,800 sq ft and five bedrooms the most common. The median was $3,040,000, above the $2,606,800 median for Carmel Valley.
+This is one of the quietest school areas for sales: only 9 single-family homes inside the boundary sold in the last 12 months. The ones that did were big, with a typical size near 3,800 sq ft and five bedrooms the most common. The median was $3,040,000, above the $2,608,400 median for Carmel Valley.
 
 The spread is wide. Smaller homes in Arabella and Bordeaux sold near the bottom of the range at $1,880,000; the larger Paso Fino homes at the top reached $4,000,000. With so few sales, look at the individual homes rather than leaning on the median.
 
@@ -87,7 +87,7 @@ From where homes sold in the last 12 months.
 
 4 sales · about $793/sq ft · last sold $4M, Nov 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 23, 2026.
 
 ## Recently sold in the Sycamore Ridge area
 

@@ -1,12 +1,12 @@
 # Homes for Sale in the Ashley Falls Elementary Area | Carmel Valley 92130
 
-> Carmel Valley houses in the Ashley Falls Elementary attendance area: 12-month median $2.8M, neighborhoods in the boundary, sold prices and a map.
+> Carmel Valley houses in the Ashley Falls Elementary attendance area: 12-month median $2.76M, neighborhoods in the boundary, sold prices and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/
 
 ## Ashley Falls Elementary Homes for Sale Del Mar Union School District
 
-11 neighborhoods · 1,147+ homes · median $2.8M
+11 neighborhoods · 1,147+ homes · median $2.76M
 
 Ashley Falls Elementary, on Ashley Falls Drive, serves a cluster of mid-1990s tracts in north-central Carmel Valley: Sonoma, Palisades, Huntington Heights, Estates, Private Collection, Watercolors and Amador among them. Almost all of it was built between 1993 and 1999, and five bedrooms is the most common size sold.
 
@@ -22,16 +22,16 @@ The single-family neighborhoods inside the Ashley Falls Elementary attendance bo
 
 Dashed line: the Ashley Falls Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
 
-- **Median sale, last 12 mo:** $2.8M
-- **Sold, last 12 mo:** 17
-- **Per sq ft, last 12 mo:** $821
+- **Median sale, last 12 mo:** $2.76M
+- **Sold, last 12 mo:** 18
+- **Per sq ft, last 12 mo:** $816
 - **On market, last 12 mo:** 10 days
 
 ## Mid-1990s family homes, mostly without an HOA
 
 One thing sets this school area apart: very few homes here have an HOA. Only about one in twenty homes sold in the last five years listed HOA dues, compared with roughly half in the newer tracts. Mello-Roos is a different story, with close to half of recent sales showing a Mello-Roos line, so check the tax bill on every listing.
 
-The typical home sold in the last year had about 3,400 sq ft on a lot near 7,500 sq ft. At the low end, smaller Watercolors and Palisades plans sold in the low $2 millions; at the top, larger homes in Sonoma, Amador and Private Collection reached up to $3,835,000. The median was $2,800,000.
+The typical home sold in the last year had about 3,400 sq ft on a lot near 7,500 sq ft. At the low end, smaller Watercolors and Palisades plans sold in the low $2 millions; at the top, larger homes in Sonoma, Amador and Private Collection reached up to $3,835,000. The median was $2,762,500.
 
 ## Parks within walking distance
 
@@ -55,7 +55,7 @@ This search shows all of 92130. Ask me which listings are inside the Ashley Fall
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| Sonoma | 6 | $2.65M–$3.33M |
+| Sonoma | 7 | $2.65M–$3.33M |
 | Palisades | 3 | $2.25M–$2.6M |
 | Provence | 3 | $2.7M–$2.98M |
 | Estates | 2 | $2.57M–$2.8M |
@@ -77,7 +77,7 @@ From where homes sold in the last 12 months.
 
 **$2.65M–$3.01M**
 
-8 sales · about $825/sq ft · last sold $2.65M, Sep 2026
+9 sales · about $811/sq ft · last sold $2.68M, Dec 2026
 
 ### 4,000–5,000 sq ft
 
@@ -85,12 +85,13 @@ From where homes sold in the last 12 months.
 
 4 sales · about $805/sq ft · last sold $3.44M, Sep 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 23, 2026.
 
 ## Recently sold in the Ashley Falls area
 
 | Address | Bd / Ba | Sq ft | Price | Closed |
 |---|---|---|---|---|
+| 5051 Zimmer Cove — Sonoma | 5 / 5 | 3,516 | $2,677,000 | Dec 9, 2026 |
 | 5012 Seagrove Cove — Amador | 4 / 4 | 4,329 | $3,435,000 | Sep 14, 2026 |
 | 4953 McGill Way — Sonoma | 5 / 5 | 3,516 | $2,650,000 | Sep 4, 2026 |
 | 12797 Jordan Ridge Ct — Estates | 5 / 3 | 2,969 | $2,570,000 | Sep 4, 2026 |
@@ -100,7 +101,6 @@ What single-family homes inside the boundary sold for in the last 12 months. As 
 | 4939 Riding Ridge Road — Palisades | 3 / 3 | 2,844 | $2,600,000 | Jun 22, 2026 |
 | 4874 Alberson — Sonoma | 5 / 5 | 4,130 | $3,300,000 | Jun 3, 2026 |
 | 5012 Pearlman Way — Provence | 5 / 4 | 3,521 | $2,980,000 | Jun 1, 2026 |
-| 4913 Smith Canyon Ct — Sonoma | 4 / 4 | 3,221 | $2,995,000 | May 29, 2026 |
 
 ## School path
 
@@ -128,7 +128,7 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 ### What do homes near Ashley Falls Elementary cost?
 
-Over the last 12 months, 17 single-family homes in the Ashley Falls attendance area sold at a median of $2,800,000, about $821 per square foot. Sales ranged from $2,175,000 to $3,835,000.
+Over the last 12 months, 18 single-family homes in the Ashley Falls attendance area sold at a median of $2,762,500, about $816 per square foot. Sales ranged from $2,175,000 to $3,835,000.
 
 ### Do homes in the Ashley Falls area have HOA fees?
 

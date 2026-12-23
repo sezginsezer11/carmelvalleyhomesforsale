@@ -99,7 +99,7 @@ $2.61M
 
 Median sale price
 
-207
+208
 
 Homes sold
 
@@ -111,25 +111,25 @@ Median per sq ft
 
 Median on market
 
-Single-family closed sales, ZIP 92130, as of December 14, 2026.
+Single-family closed sales, ZIP 92130, as of December 23, 2026.
 
 #### Under $2M
 
-26 sold
+24 sold
 
-13% of sales · median $1.87M
+12% of sales · median $1.85M
 
 #### $2M to $3M
 
-112 sold
+114 sold
 
-54% of sales · median $2.39M
+55% of sales · median $2.37M
 
 #### $3M to $4M
 
-48 sold
+49 sold
 
-23% of sales · median $3.38M
+24% of sales · median $3.35M
 
 #### $4M and up
 
@@ -147,12 +147,12 @@ Each part of Carmel Valley has its own age of homes, lot sizes and price range. 
 
 | Area | Sold, 12 mo | Median price |
 |---|---|---|
-| North of Del Mar Heights Road [Area guide →](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) | 33 | $2.61M |
-| South of Del Mar Heights Road [Area guide →](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/) | 50 | $2.33M |
-| Carmel Country Highlands [Area guide →](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/) | 19 | $3.23M |
-| Pacific Highlands Ranch [Area guide →](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/) | 22 | $2.19M |
+| North of Del Mar Heights Road [Area guide →](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) | 34 | $2.63M |
+| South of Del Mar Heights Road [Area guide →](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/) | 50 | $2.34M |
+| Carmel Country Highlands [Area guide →](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/) | 20 | $3.17M |
+| Pacific Highlands Ranch [Area guide →](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/) | 20 | $2.17M |
 | Torrey Highlands [Area guide →](https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/) | 4 | $2.08M |
-| Torrey Hills [Area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) | 23 | $2.5M |
+| Torrey Hills [Area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) | 22 | $2.53M |
 | Del Mar Mesa [Area guide →](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/) | 9 | $4.28M |
 | Rancho Pacifica | 3 | $6.35M |
 
@@ -176,11 +176,11 @@ Every property type for sale in Carmel Valley in one search.
 
 #### What is the median price of a single-family home in Carmel Valley?
 
-$2,606,800, based on 207 single-family homes that closed in the last 12 months in ZIP 92130 (about $882 per square foot). Condos and townhomes are not included.
+$2,608,400, based on 208 single-family homes that closed in the last 12 months in ZIP 92130 (about $882 per square foot). Condos and townhomes are not included.
 
 #### Can you still buy a house in Carmel Valley for under $2 million?
 
-Yes, but there are few of them. 26 of 207 single-family sales in the last 12 months closed under $2M, mostly smaller or older homes and newer homes on compact lots. They tend to sell quickly, so set up alerts and be ready to act.
+Yes, but there are few of them. 24 of 208 single-family sales in the last 12 months closed under $2M, mostly smaller or older homes and newer homes on compact lots. They tend to sell quickly, so set up alerts and be ready to act.
 
 #### How fast do Carmel Valley houses sell?
 
@@ -255,6 +255,8 @@ Every single-family neighborhood in Carmel Valley, grouped by area. Open an area
 
 #### Torrey Hills17
 
+- [Guide to Trilogy →](https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/)
+
 [Torrey Hills area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
 
 #### Del Mar Mesa14
@@ -275,7 +277,7 @@ This map shows 127 single-family neighborhoods in Carmel Valley (San Diego, 9213
 
 #### Which Carmel Valley neighborhoods have the lowest and highest home prices?
 
-Among neighborhoods with at least three house sales in the last 12 months, Sands had the lowest median ($1.87M) and Rancho Pacifica the highest ($6.35M). Lot size, home age and school area explain most of the gap.
+Among neighborhoods with at least three house sales in the last 12 months, San Remo had the lowest median ($1.91M) and Rancho Pacifica the highest ($6.35M). Lot size, home age and school area explain most of the gap.
 
 #### What are the largest single-family neighborhoods in Carmel Valley?
 
@@ -312,9 +314,13 @@ Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is inde
 
 ## Pacific Highlands Ranch, Carmel Valley: Neighborhoods & Sold Prices
 
-> Pacific Highlands Ranch single-family homes in Carmel Valley: 12-month median $2.49M, 36 neighborhoods, sold prices, schools and a map.
+> Pacific Highlands Ranch single-family homes in Carmel Valley: 12-month median $2.44M, 36 neighborhoods, sold prices, schools and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/
+
+![Aerial view of The Village at Pacific Highlands Ranch, with the entrance arch over Village Center Loop Road](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/the-village/the-village-arch-aerial.jpg)
+
+The Village at Pacific Highlands Ranch, from the air.
 
 *Carmel Valley · San Diego 92130*
 
@@ -324,16 +330,24 @@ Pacific Highlands Ranch is the newest part of Carmel Valley and one of the busie
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
-- **Median sale, last 12 mo:** $2.49M
-- **Sold, last 12 mo:** 53
+- **Median sale, last 12 mo:** $2.44M
+- **Sold, last 12 mo:** 50
 - **Neighborhoods:** 36
-- **On market, last 12 mo:** 13 days
+- **On market, last 12 mo:** 12 days
 
 ### Lots of homes, and the newest ones
 
-Plenty of homes come up here: 53 single-family sales in the last 12 months. The median was $2,490,000, a little below the $2,606,800 Carmel Valley median, because most homes are four-bedroom plans of about 3,000 sq ft on lots near 5,700 sq ft.
+Plenty of homes come up here: 50 single-family sales in the last 12 months. The median was $2,437,500, a little below the $2,608,400 Carmel Valley median, because most homes are four-bedroom plans of about 3,000 sq ft on lots near 5,700 sq ft.
 
 The range is wide. Older 2003 homes in Villa Andalucia and Costa Del Sol sold near the bottom at $1,550,000, while the newest large homes in Vista Santa Fe, built around 2019 and 2020 on lots of a third of an acre, reached $5,380,000.
+
+![Sterling entrance sign in Pacific Highlands Ranch, with homes on the hill behind it](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/sterling/sterling-entrance-sign.jpg)
+
+The entrance to Sterling.
+
+![Portofino entrance sign in Pacific Highlands Ranch, with homes behind it](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/portofino/portofino-entrance-sign.jpg)
+
+The entrance to Portofino.
 
 ### The Village, parks and trails
 
@@ -341,15 +355,59 @@ The Village at Pacific Highlands Ranch, which opened in 2015, gives the area its
 
 For buyers coming from older parts of Carmel Valley, the difference is the newness: modern plans and building systems throughout, but smaller yards.
 
+The playground at Pacific Highlands Ranch Community Park.
+
+![Pacific Highlands Ranch Community Park entrance sign, City of San Diego Parks and Recreation](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/parks/community-park-sign.jpg)
+
+Pacific Highlands Ranch Community Park.
+
+![Shops and restaurants along the main street of The Village at Pacific Highlands Ranch](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/the-village/the-village-street-aerial.jpg)
+
+Shops and restaurants at The Village.
+
 ### Costs and schools
 
 Pacific Highlands Ranch was built with Mello-Roos districts, and over half of recent sales showed a Mello-Roos line, along with an HOA in most tracts. The amounts vary by tract and year, so compare the full monthly cost, not just the price, against an older home elsewhere in Carmel Valley.
 
 Elementary school depends on the street: [Pacific Sky](https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) and [Sycamore Ridge](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) in the Del Mar Union district serve parts of the area, and Solana Beach School District schools serve much of the rest. High school is Torrey Pines High, with Canyon Crest Academy and San Dieguito Academy by lottery; confirm by address.
 
+Pacific Trails Middle School, on Village Center Loop Road.
+
+![Pacific Sky School sign on Solterra Vista Parkway, Del Mar Union School District](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/schools/pacific-sky-school-sign.jpg)
+
+Pacific Sky School.
+
+![Sycamore Ridge School building with its name on the front wall and palm trees outside](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/pacific-highlands-ranch/schools/sycamore-ridge-school.jpg)
+
+Sycamore Ridge School.
+
 ### Pacific Highlands Ranch neighborhoods on the map
 
 Tap a neighborhood for what its homes sold for. Boundaries are approximate.
+
+### Pacific Highlands Ranch from above
+
+Short drone clips Sez shot around Pacific Highlands Ranch. Tap one to watch full screen.
+
+![Costa Del Sol homes from above, with a hot-air balloon over the hills](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=540,format=auto,quality=45,metadata=none/pacific-highlands-ranch/video/reels/phr-reel-costa-del-sol-poster.jpg)
+
+[Costa Del Sol](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/#neighborhoods)
+
+![The clock tower and shops at The Village at Pacific Highlands Ranch, from above](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=540,format=auto,quality=45,metadata=none/pacific-highlands-ranch/video/reels/phr-reel-village-poster.jpg)
+
+[The Village](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/#guide)
+
+![The Pacific Highlands Ranch Recreation Center pool, from straight above](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=540,format=auto,quality=45,metadata=none/pacific-highlands-ranch/video/reels/phr-reel-rec-center-poster.jpg)
+
+[Rec Center & pool](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/#guide)
+
+![Pacific Sky School and its field, from above](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=540,format=auto,quality=45,metadata=none/pacific-highlands-ranch/video/reels/phr-reel-pacific-sky-poster.jpg)
+
+[Pacific Sky School](https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/)
+
+![Pacific Trails Middle School buildings, from above](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=540,format=auto,quality=45,metadata=none/pacific-highlands-ranch/video/reels/phr-reel-pacific-trails-poster.jpg)
+
+[Pacific Trails Middle](https://www.carmelvalleyhomesforsale.com/carmel-valley-schools/)
 
 ### Carmel Valley houses for sale now
 
@@ -364,36 +422,36 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 | Arabella — 140 homes · built 2005–2008 | 4 | $1.88M–$2.15M |
 | Vista Del Mar — built 2019–2020 | 4 | $3.9M–$4.49M |
 | Portico — 186 homes · built 2005–2009 | 3 | $1.95M–$2.14M |
-| Carmel — built 2018–2023 | 3 | $3.5M–$3.8M |
 | Casabella — built 2015–2017 | 3 | $2.15M–$2.27M |
-| Santa Barbara — 98 homes · built 2003 | 3 | $2.89M–$3.1M |
 | Sendero Collection — built 2021–2023 | 2 | $2.95M–$3.39M |
 | Almeria — built 2017–2018 | 2 | $3.7M–$4.2M |
+| Carmel — built 2018–2023 | 2 | $3.75M–$3.8M |
 | Cassavia — built 2017–2018 | 2 | $2.2M–$2.25M |
 | Verana — built 2015–2016 | 2 | $2.43M–$2.45M |
 | Brightwater — 77 homes · built 2012–2015 | 2 | $2.63M–$2.9M |
 | Hampton Lane — 118 homes · built 2012–2013 | 2 | $2.11M–$2.14M |
 | Olvera — built 2015–2018 | 2 | $3.37M–$3.45M |
 | Bordeaux — 106 homes · built 2003–2004 | 2 | $2.18M–$2.49M |
+| Santa Barbara — 98 homes · built 2003 | 2 | $2.89M–$3.1M |
 | Ivy — built 2016–2017 | 2 | $1.78M–$2M |
 | Vista Santa Fe — built 2019–2020 | 2 | $5.3M–$5.38M |
 | Rancho Glens Estates — 33 homes · built 1996–2003 | 2 | $3.25M–$4.15M |
 | The Highlands — built 2020–2023 | 2 | $4.4M–$4.55M |
 | Elms — built 2015–2017 | 1 | $2.39M |
 | Soleil at Bordeaux — 163 homes · built 2004–2006 | 1 | $2.34M |
-| Santa Rosa — 124 homes · built 2005–2007 | 1 | $2.66M |
 | Canterra — built 2015–2016 | 1 | $1.76M |
 | Costa Del Sol — 165 homes · built 2003–2004 | 1 | $1.69M |
 | Costa Del Sol West — built 2003 | 1 | $1.71M |
 | Manzanita Trail — 148 homes · built 2009–2011 | 1 | $2.2M |
 | Artesana — built 2018 | 1 | $3.73M |
 | Villa Andalucia — built 2003 | 1 | $1.55M |
+| Santa Rosa — 124 homes · built 2005–2007 | — | — |
 | Palomar — built 2019–2020 | — | — |
 | Sterling — built 2017 | — | — |
 | Terraza — built 2019–2020 | — | — |
 | Portofino — built 2017–2018 | — | — |
-| Sendero — built 2019–2020 | — | — |
 | Meadowood — built 2016–2018 | — | — |
+| Sendero — built 2019–2020 | — | — |
 | Casabella Collection — built 2017 | — | — |
 | Alta Del Mar-Coastal | — | — |
 | Sandy Lane | — | — |
@@ -410,13 +468,13 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 
 **$2.39M–$3.45M**
 
-12 sales · about $846/sq ft · last sold $2.39M, Nov 2026
+10 sales · about $846/sq ft · last sold $2.39M, Nov 2026
 
 #### 4,000–5,000 sq ft
 
-**$3.5M–$5.38M**
+**$3.7M–$5.38M**
 
-13 sales · about $922/sq ft · last sold $4.49M, Sep 2026
+12 sales · about $925/sq ft · last sold $4.49M, Sep 2026
 
 #### 5,000+ sq ft
 
@@ -424,7 +482,7 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 
 2 sales · about $1,059/sq ft · last sold $4.15M, Oct 2026
 
-53 single-family sales inside Pacific Highlands Ranch, last 12 months, as of December 14, 2026.
+50 single-family sales inside Pacific Highlands Ranch, last 12 months, as of December 23, 2026.
 
 ### Elementary schools
 
@@ -455,7 +513,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 #### What do homes in Pacific Highlands Ranch sell for?
 
-In the last 12 months, 53 single-family homes sold at a median of $2,490,000, about $879 per square foot, with sales from $1,550,000 to $5,380,000.
+In the last 12 months, 50 single-family homes sold at a median of $2,437,500, about $882 per square foot, with sales from $1,550,000 to $5,380,000.
 
 #### How new are Pacific Highlands Ranch homes?
 
@@ -496,7 +554,7 @@ Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is inde
 
 ## North of Del Mar Heights Road Homes for Sale | Carmel Valley, San Diego 92130
 
-> North of Del Mar Heights Road single-family homes in Carmel Valley: 12-month median $2.68M, 19 neighborhoods, sold prices, schools and a map.
+> North of Del Mar Heights Road single-family homes in Carmel Valley: 12-month median $2.69M, 19 neighborhoods, sold prices, schools and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/
 
@@ -508,16 +566,16 @@ North of Del Mar Heights Road is the older northern band of Carmel Valley, runni
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
-- **Median sale, last 12 mo:** $2.68M
-- **Sold, last 12 mo:** 28
+- **Median sale, last 12 mo:** $2.69M
+- **Sold, last 12 mo:** 29
 - **Neighborhoods:** 19
-- **On market, last 12 mo:** 8 days
+- **On market, last 12 mo:** 9 days
 
 ### Bigger lots, older homes
 
 The median lot for homes sold here in the last five years was about 8,300 sq ft, noticeably larger than in the newer tracts east of the SR-56. That extra land is why many buyers choose this side: room for a pool, a side yard or an addition.
 
-The homes themselves date mostly from 1985 to 1991, so many have been remodeled and many still need it. Prices reflect both: in the last 12 months, 28 homes sold at a median of $2,683,832, from $1,595,000 for a small original house to $3,700,000 for a large updated one. Condition matters more here than in a new-build area, so look closely at what has been redone.
+The homes themselves date mostly from 1985 to 1991, so many have been remodeled and many still need it. Prices reflect both: in the last 12 months, 29 homes sold at a median of $2,687,000, from $1,595,000 for a small original house to $3,700,000 for a large updated one. Condition matters more here than in a new-build area, so look closely at what has been redone.
 
 ### Schools: Solana Beach School District
 
@@ -553,10 +611,10 @@ This search shows all of 92130. Zoom the map to North of Del Mar Heights Road, o
 | Vista Santa Barbara — 85 homes · built 2004–2005 | 2 | $2.78M–$3.7M |
 | San Remo — 289 homes · built 1989–1991 | 1 | $1.6M |
 | Stallions Crossing — 48 homes · built 2003–2005 | 1 | $2.21M |
+| Venezia — 42 homes · built 1999 | 1 | $3.1M |
 | Sundowner Estates — 6 homes · built 1996 | 1 | $2.87M |
 | Lexington Summit — 14 homes · built 2003–2004 | — | — |
 | Torrey Del Mar West — 47 homes · built 1993–1999 | — | — |
-| Venezia — 42 homes · built 1999 | — | — |
 | 4x4 Construction — 4 homes · built 1996 | — | — |
 | Del Mar Summit — 5 homes · built 2021 | — | — |
 | Derby Point — 10 homes · built 1999 | — | — |
@@ -583,7 +641,7 @@ This search shows all of 92130. Zoom the map to North of Del Mar Heights Road, o
 
 **$2.21M–$3.7M**
 
-11 sales · about $892/sq ft · last sold $2.78M, Oct 2026
+12 sales · about $892/sq ft · last sold $3.1M, Dec 2026
 
 #### 4,000–5,000 sq ft
 
@@ -591,7 +649,7 @@ This search shows all of 92130. Zoom the map to North of Del Mar Heights Road, o
 
 2 sales · about $855/sq ft · last sold $2.87M, Oct 2026
 
-28 single-family sales inside North of Del Mar Heights Road, last 12 months, as of December 14, 2026.
+29 single-family sales inside North of Del Mar Heights Road, last 12 months, as of December 23, 2026.
 
 ### Elementary schools
 
@@ -603,6 +661,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 | Address | Bd / Ba | Price | Closed |
 |---|---|---|---|
+| 3772 Modena Pl — Venezia | 4 / 3 | $3,100,000 | Dec 2, 2026 |
 | 13253 Evening Sky Court — Vista Santa Barbara | 5 / 5 | $2,780,000 | Oct 28, 2026 |
 | 3674 Newcrest Pt — Heights | 4 / 3 | $2,850,000 | Oct 19, 2026 |
 | 5116 White Emerald Drive — Sundowner Estates | 5 / 5 | $2,870,000 | Oct 15, 2026 |
@@ -612,13 +671,12 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 | 13416 Landfair Rd — Heights | 3 / 3 | $2,650,000 | Aug 18, 2026 |
 | 13383 Gelbourne Pl — Heights | 4 / 3 | $2,680,665 | Aug 11, 2026 |
 | 13275 Jacarte Court — Alta Mar | 3 / 2 | $2,100,000 | Jul 17, 2026 |
-| 3216 Lower Ridge Road — Heights | 4 / 3 | $2,687,000 | Jul 14, 2026 |
 
 ### North of Del Mar Heights Road Homes: Common Questions
 
 #### What do houses north of Del Mar Heights Road sell for?
 
-In the last 12 months, 28 single-family homes sold at a median of $2,683,832 and about $950 per square foot. Sales ran from $1,595,000 to $3,700,000.
+In the last 12 months, 29 single-family homes sold at a median of $2,687,000 and about $948 per square foot. Sales ran from $1,595,000 to $3,700,000.
 
 #### Which neighborhoods are north of Del Mar Heights Road?
 
@@ -659,7 +717,7 @@ Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is inde
 
 ## South of Del Mar Heights Road Homes for Sale | Carmel Valley, San Diego 92130
 
-> South of Del Mar Heights Road single-family homes in Carmel Valley: 12-month median $2.34M, 25 neighborhoods, sold prices, schools and a map.
+> South of Del Mar Heights Road single-family homes in Carmel Valley: 12-month median $2.36M, 25 neighborhoods, sold prices, schools and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/
 
@@ -671,7 +729,7 @@ South of Del Mar Heights Road is one of the busiest parts of Carmel Valley for s
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
-- **Median sale, last 12 mo:** $2.34M
+- **Median sale, last 12 mo:** $2.36M
 - **Sold, last 12 mo:** 45
 - **Neighborhoods:** 25
 - **On market, last 12 mo:** 9 days
@@ -680,7 +738,7 @@ By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2
 
 With 45 single-family sales in the last 12 months, buyers have a lot to choose from, across a wide range of sizes. Three, four and five bedrooms all sell in good numbers, from about 2,000 to 4,100 sq ft.
 
-That range shows in prices. The median was $2,335,000, below the $2,606,800 Carmel Valley median, with sales from $1,490,000 for an original 1985 home in the Pines to $3,835,000 for a large late-1990s home. For buyers, this is often the best place to find a first Carmel Valley house; for move-up buyers, Sonoma, Amador and Private Collection have the larger plans.
+That range shows in prices. The median was $2,360,000, below the $2,608,400 Carmel Valley median, with sales from $1,490,000 for an original 1985 home in the Pines to $3,835,000 for a large late-1990s home. For buyers, this is often the best place to find a first Carmel Valley house; for move-up buyers, Sonoma, Amador and Private Collection have the larger plans.
 
 ### Parks, paths and shopping
 
@@ -709,12 +767,12 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
 | Cantamar — 227 homes · built 1989–1994 | 9 | $2M–$3.28M |
-| Sonoma — 219 homes · built 1990–1997 | 6 | $2.65M–$3.33M |
+| Sonoma — 219 homes · built 1990–1997 | 7 | $2.65M–$3.33M |
 | San Remo — 289 homes · built 1987–1991 | 5 | $1.9M–$2.29M |
 | Del Mar Place — 241 homes · built 1987–2002 | 3 | $2.1M–$3.13M |
-| Seabridge — 171 homes · built 1986–1996 | 3 | $1.9M–$2.25M |
 | Palisades — 164 homes · built 1995–1997 | 3 | $2.25M–$2.6M |
 | Provence — 57 homes · built 1998–1999 | 3 | $2.7M–$2.98M |
+| Seabridge — 171 homes · built 1986–1996 | 2 | $2.18M–$2.25M |
 | Creek Park — 155 homes · built 1984–1985 | 2 | $2.03M–$2.1M |
 | Pines — 176 homes · built 1985 | 2 | $1.49M–$1.83M |
 | Estates — 99 homes · built 1994–1995 | 2 | $2.57M–$2.8M |
@@ -724,12 +782,12 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 | Amador — 38 homes · built 1999 | 1 | $3.44M |
 | Hunt Club — 50 homes · built 2002 | 1 | $3.04M |
 | Triple Crown — 41 homes · built 2002 | 1 | $3.08M |
-| Huntington Heights — 132 homes · built 1996–1998 | — | — |
 | Granada — 73 homes · built 1991–1994 | — | — |
-| Heights — 566 homes · built 1988–1989 | — | — |
+| Huntington Heights — 132 homes · built 1996–1998 | — | — |
 | Wild Horse — 55 homes · built 2000–2002 | — | — |
 | Bayshore — 149 homes · built 1986–1987 | — | — |
 | Carmel Village — 51 homes · built 2000 | — | — |
+| Heights — 566 homes · built 1988–1989 | — | — |
 | Palma Del Mar — 78 homes · built 1998–1999 | — | — |
 | Promontory — 190 homes · built 1998 | — | — |
 | Verona — 8 homes | — | — |
@@ -744,15 +802,15 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 
 #### 2,000–3,000 sq ft
 
-**$1.9M–$2.6M**
+**$1.92M–$2.6M**
 
-24 sales · about $919/sq ft · last sold $2M, Nov 2026
+23 sales · about $919/sq ft · last sold $2M, Nov 2026
 
 #### 3,000–4,000 sq ft
 
 **$2.65M–$3.28M**
 
-11 sales · about $846/sq ft · last sold $3.13M, Oct 2026
+12 sales · about $846/sq ft · last sold $2.68M, Dec 2026
 
 #### 4,000–5,000 sq ft
 
@@ -760,14 +818,14 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 
 6 sales · about $799/sq ft · last sold $3.44M, Sep 2026
 
-45 single-family sales inside South of Del Mar Heights Road, last 12 months, as of December 14, 2026.
+45 single-family sales inside South of Del Mar Heights Road, last 12 months, as of December 23, 2026.
 
 ### Elementary schools
 
-- [Ashley Falls Elementary](https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) — 40% of sales
+- [Ashley Falls Elementary](https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) — 41% of sales
 - Carmel Del Mar Elementary — 19% of sales
 - [Sycamore Ridge Elementary](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 6% of sales
-- Other schools, mostly Solana Beach School District — 35% of sales
+- Other schools, mostly Solana Beach School District — 34% of sales
 
 Share of the last 5 years of sales inside each attendance area. High school is Torrey Pines High; Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with [Del Mar Union](https://www.dmusd.org/Page/191), Solana Beach SD or [San Dieguito Union HSD](https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/).
 
@@ -775,6 +833,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 | Address | Bd / Ba | Price | Closed |
 |---|---|---|---|
+| 5051 Zimmer Cove — Sonoma | 5 / 5 | $2,677,000 | Dec 9, 2026 |
 | 12645 Intermezzo Way — Cantamar | 3 / 3 | $1,995,000 | Nov 13, 2026 |
 | 4505 Falcon Ridge Court — Del Mar Place | 3 / 3 | $2,100,000 | Nov 2, 2026 |
 | 12661 MONTEREY CYPRESS — Del Mar Place | 5 / 4 | $3,125,000 | Oct 30, 2026 |
@@ -784,13 +843,12 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 | 3970 Carmel Brooks Way — Pines | 3 / 3 | $1,490,000 | Sep 9, 2026 |
 | 4953 McGill Way — Sonoma | 5 / 5 | $2,650,000 | Sep 4, 2026 |
 | 12797 Jordan Ridge Ct — Estates | 5 / 3 | $2,570,000 | Sep 4, 2026 |
-| 12699 Brubaker Ct — Palisades | 4 / 3 | $2,250,000 | Sep 2, 2026 |
 
 ### South of Del Mar Heights Road Homes: Common Questions
 
 #### What do houses south of Del Mar Heights Road sell for?
 
-In the last 12 months, 45 single-family homes sold at a median of $2,335,000, about $892 per square foot, ranging from $1,490,000 to $3,835,000.
+In the last 12 months, 45 single-family homes sold at a median of $2,360,000, about $892 per square foot, ranging from $1,490,000 to $3,835,000.
 
 #### Which neighborhoods are south of Del Mar Heights Road?
 
@@ -831,7 +889,7 @@ Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is inde
 
 ## Carmel Country Highlands Homes for Sale | Carmel Valley, San Diego 92130
 
-> Carmel Country Highlands single-family homes in Carmel Valley: 12-month median $3.23M, 8 neighborhoods, sold prices, schools and a map.
+> Carmel Country Highlands single-family homes in Carmel Valley: 12-month median $3.17M, 8 neighborhoods, sold prices, schools and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/
 
@@ -843,16 +901,16 @@ Carmel Country Highlands is the hillside part of Carmel Valley south of the SR-5
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
-- **Median sale, last 12 mo:** $3.23M
-- **Sold, last 12 mo:** 19
+- **Median sale, last 12 mo:** $3.17M
+- **Sold, last 12 mo:** 20
 - **Neighborhoods:** 8
-- **On market, last 12 mo:** 6 days
+- **On market, last 12 mo:** 7 days
 
 ### Built for big households
 
 Of the homes sold here in the last five years, about six in ten had five bedrooms, and roughly one in seven had six or more. A typical home runs about 3,500 sq ft on a lot near 7,100 sq ft, and the Derby Hill and Lexington homes on the larger hillside lots go well beyond that.
 
-In the last 12 months, 19 homes sold at a median of $3,225,000, well above the $2,606,800 Carmel Valley median, with sales from $2,132,000 for a smaller Carriage Run home to $4,100,000 for a large Derby Hill home on a lot of more than a third of an acre.
+In the last 12 months, 20 homes sold at a median of $3,171,948, well above the $2,608,400 Carmel Valley median, with sales from $2,132,000 for a smaller Carriage Run home to $4,100,000 for a large Derby Hill home on a lot of more than a third of an acre.
 
 ### One school, one park, short commute
 
@@ -862,7 +920,7 @@ The SR-56 is close by, so the I-5, Sorrento Valley and Del Mar Highlands Town Ce
 
 ### How the market behaves here
 
-Homes here sell fast: the median home in the last 12 months went under contract in 6 days. Large family homes in a single-school area attract a steady pool of buyers, so a well-presented home rarely sits.
+Homes here sell fast: the median home in the last 12 months went under contract in 7 days. Large family homes in a single-school area attract a steady pool of buyers, so a well-presented home rarely sits.
 
 About six in ten recent sales listed an HOA and a similar share a Mello-Roos line. Because the homes are now roughly 18 to 26 years old, check the original systems as well as the cosmetic updates.
 
@@ -880,7 +938,7 @@ This search shows all of 92130. Zoom the map to Carmel Country Highlands, or ask
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| [Lexington](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/) — 265 homes · built 1998–2003 | 10 | $3.1M–$3.7M |
+| [Lexington](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/) — 265 homes · built 1998–2003 | 11 | $3M–$3.7M |
 | Belmont — 316 homes · built 1999–2011 | 3 | $2.5M–$3.1M |
 | Steeplechase — 193 homes · built 1999–2001 | 3 | $2.28M–$2.42M |
 | Derby Hill — 172 homes · built 2005–2009 | 2 | $3.23M–$4.1M |
@@ -901,7 +959,7 @@ This search shows all of 92130. Zoom the map to Carmel Country Highlands, or ask
 
 **$2.66M–$3.7M**
 
-6 sales · about $914/sq ft · last sold $3.1M, Oct 2026
+7 sales · about $862/sq ft · last sold $3M, Nov 2026
 
 #### 4,000–5,000 sq ft
 
@@ -909,7 +967,7 @@ This search shows all of 92130. Zoom the map to Carmel Country Highlands, or ask
 
 7 sales · about $740/sq ft · last sold $3.5M, Oct 2026
 
-19 single-family sales inside Carmel Country Highlands, last 12 months, as of December 14, 2026.
+20 single-family sales inside Carmel Country Highlands, last 12 months, as of December 23, 2026.
 
 ### Elementary schools
 
@@ -922,6 +980,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 | Address | Bd / Ba | Price | Closed |
 |---|---|---|---|
+| 5742 Brittany Forrest Lane — Lexington | 5 / 5 | $3,000,000 | Nov 25, 2026 |
 | 10636 Briarlake Woods Drive — Steeplechase | 5 / 3 | $2,282,000 | Nov 23, 2026 |
 | 5439 Harvest Run Dr — Lexington | 6 / 6 | $3,500,000 | Oct 30, 2026 |
 | 5722 Brittany Forrest — Lexington | 5 / 5 | $3,100,825 | Oct 23, 2026 |
@@ -931,13 +990,12 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 | 11326 Manorgate Drive — Carriage Run | 4 / 3 | $2,132,000 | Jul 23, 2026 |
 | 10648 Briarlake Woods Dr — Steeplechase | 5 / 3 | $2,405,000 | Jul 22, 2026 |
 | 5202 Greenwillow Lane — Lexington | 5 / 5 | $3,300,000 | Jul 20, 2026 |
-| 5255 Greenwillow Ln — Lexington | 6 / 6 | $3,118,896 | Jul 17, 2026 |
 
 ### Carmel Country Highlands Homes: Common Questions
 
 #### What do homes in Carmel Country Highlands sell for?
 
-In the last 12 months, 19 single-family homes sold at a median of $3,225,000, about $879 per square foot, from $2,132,000 to $4,100,000.
+In the last 12 months, 20 single-family homes sold at a median of $3,171,948, about $871 per square foot, from $2,132,000 to $4,100,000.
 
 #### Which neighborhoods make up Carmel Country Highlands?
 
@@ -1030,8 +1088,8 @@ This search shows all of 92130. Zoom the map to Torrey Highlands, or ask me for 
 | Palma Real — 82 homes · built 2002–2003 | 1 | $2.21M |
 | Collins Ranch — 53 homes · built 2002–2003 | — | — |
 | Terrazzo — 59 homes · built 2001–2003 | — | — |
-| Valencia Collection — 8 homes · built 2002 | — | — |
 | Maricel — built 2012–2013 | — | — |
+| Valencia Collection — 8 homes · built 2002 | — | — |
 
 ### Prices by home size
 
@@ -1041,7 +1099,7 @@ This search shows all of 92130. Zoom the map to Torrey Highlands, or ask me for 
 
 2 sales · about $745/sq ft · last sold $1.95M, Sep 2026
 
-4 single-family sales inside Torrey Highlands, last 12 months, as of December 14, 2026.
+4 single-family sales inside Torrey Highlands, last 12 months, as of December 23, 2026.
 
 ### Elementary schools
 
@@ -1105,7 +1163,7 @@ Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is inde
 
 ## Torrey Hills Homes for Sale | Carmel Valley, San Diego 92130
 
-> Torrey Hills single-family homes in Carmel Valley: 12-month median $2.56M, 17 neighborhoods, sold prices, schools and a map.
+> Torrey Hills single-family homes in Carmel Valley: 12-month median $2.58M, 17 neighborhoods, sold prices, schools and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/
 
@@ -1117,10 +1175,10 @@ Torrey Hills sits on its own south of the SR-56, between Carmel Valley and Sorre
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
-- **Median sale, last 12 mo:** $2.56M
-- **Sold, last 12 mo:** 25
+- **Median sale, last 12 mo:** $2.58M
+- **Sold, last 12 mo:** 24
 - **Neighborhoods:** 17
-- **On market, last 12 mo:** 10 days
+- **On market, last 12 mo:** 9 days
 
 ### What daily life looks like in Torrey Hills
 
@@ -1132,7 +1190,7 @@ The location is the other draw. The I-5 and SR-56 junction is minutes away, whic
 
 ### The homes: what you get for the money
 
-Over the last 12 months, 25 houses in Torrey Hills sold, at a median of $2,560,000, close to the $2,606,800 median for Carmel Valley as a whole. You get less house than in the five-bedroom parts of Carmel Valley, but a newer build than most of the 1980s tracts, and a shorter drive to the I-5.
+Over the last 12 months, 24 houses in Torrey Hills sold, at a median of $2,580,000, close to the $2,608,400 median for Carmel Valley as a whole. You get less house than in the five-bedroom parts of Carmel Valley, but a newer build than most of the 1980s tracts, and a shorter drive to the I-5.
 
 The tracts were built close together in time, so floor plans repeat and comparable sales are easy to find. That helps both sides of a deal: buyers can check a price against a near-identical house down the street, and sellers can price with confidence. The flip side is that a home that has been remodeled needs to show it clearly, because the market will compare it to the original version of the same plan.
 
@@ -1159,18 +1217,18 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
 | Sands — 107 homes · built 1999–2000 | 4 | $1.84M–$2.22M |
-| Torrey View — 121 homes · built 1997–1999 | 3 | $1.95M–$2.6M |
+| Torrey View — 121 homes · built 1997–1999 | 2 | $2.44M–$2.6M |
 | Torrey Woods Estates — 93 homes · built 2001–2003 | 2 | $2.75M–$2.84M |
 | Sansonnet — 183 homes · built 2000 | 2 | $2.56M–$2.96M |
 | Gables — 44 homes · built 2001–2003 | 2 | $2.7M–$2.83M |
 | Monte Claire — 50 homes · built 2000–2001 | 2 | $2.97M–$3.14M |
-| Trilogy — 189 homes · built 1996–1999 | 1 | $1.6M |
+| [Trilogy](https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/) — 189 homes · built 1996–1999 | 1 | $1.6M |
 | Greenbriar — 107 homes · built 2001–2003 | 1 | $2.1M |
 | St. Augustine — 108 homes · built 2000–2001 | 1 | $2.5M |
-| La Strada — 69 homes · built 2002–2004 | 1 | $3.1M |
 | Montecito — 81 homes · built 2000 | 1 | $2.85M |
 | Torrey Point — 81 homes · built 1999–2000 | 1 | $2.45M |
 | Coves — 108 homes · built 2000 | 1 | $2.1M |
+| La Strada — 69 homes · built 2002–2004 | 1 | $3.1M |
 | Vantage Point — 24 homes · built 2001–2003 | 1 | $2.3M |
 | Shores — 111 homes · built 1998–2000 | — | — |
 | Searidge — 57 homes · built 2001 | — | — |
@@ -1182,7 +1240,7 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 
 **$1.84M–$3.54M**
 
-14 sales · about $917/sq ft · last sold $1.87M, Nov 2026
+13 sales · about $917/sq ft · last sold $1.87M, Nov 2026
 
 #### 3,000–4,000 sq ft
 
@@ -1190,12 +1248,12 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 
 9 sales · about $804/sq ft · last sold $2.97M, Oct 2026
 
-25 single-family sales inside Torrey Hills, last 12 months, as of December 14, 2026.
+24 single-family sales inside Torrey Hills, last 12 months, as of December 23, 2026.
 
 ### Elementary schools
 
-- [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) — 62% of sales
-- [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) — 38% of sales
+- [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) — 64% of sales
+- [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) — 36% of sales
 
 Share of the last 5 years of sales inside each attendance area. High school is Torrey Pines High; Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with [Del Mar Union](https://www.dmusd.org/Page/191), Solana Beach SD or [San Dieguito Union HSD](https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/).
 
@@ -1218,7 +1276,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 #### What do houses in Torrey Hills sell for?
 
-In the last 12 months, 25 single-family homes in Torrey Hills sold, at a median of $2,560,000 and about $868 per square foot. The lowest sale was $1,600,667 and the highest $4,800,000.
+In the last 12 months, 24 single-family homes in Torrey Hills sold, at a median of $2,580,000 and about $870 per square foot. The lowest sale was $1,600,667 and the highest $4,800,000.
 
 #### Is Torrey Hills the same as Torrey Highlands?
 
@@ -1230,7 +1288,7 @@ Either Ocean Air Elementary or Torrey Hills Elementary, both in the Del Mar Unio
 
 #### How quickly do Torrey Hills homes sell?
 
-The median home in the last 12 months went under contract in 10 days. Well-priced four-bedroom homes in the popular tracts often go faster.
+The median home in the last 12 months went under contract in 9 days. Well-priced four-bedroom homes in the popular tracts often go faster.
 
 #### Do Torrey Hills homes have HOA fees or Mello-Roos?
 
@@ -1280,7 +1338,7 @@ By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2
 
 The median lot for homes sold here in the last five years was about 21,500 sq ft, roughly three times the Carmel Valley norm, and one in ten sat on well over an acre. Homes are large too, with a typical size near 5,600 sq ft and five or six bedrooms.
 
-That shows in the price. The 10 homes sold in the last 12 months had a median of $4,387,500, from $3,625,000 to $5,250,000, far above the $2,606,800 Carmel Valley median.
+That shows in the price. The 10 homes sold in the last 12 months had a median of $4,387,500, from $3,625,000 to $5,250,000, far above the $2,608,400 Carmel Valley median.
 
 ### A slower, more individual market
 
@@ -1337,7 +1395,7 @@ This search shows all of 92130. Zoom the map to Del Mar Mesa, or ask me for ever
 
 5 sales · about $742/sq ft · last sold $5.25M, Aug 2026
 
-10 single-family sales inside Del Mar Mesa, last 12 months, as of December 14, 2026.
+10 single-family sales inside Del Mar Mesa, last 12 months, as of December 23, 2026.
 
 ### Every community in Del Mar Mesa: HOA, sizes and last sale
 
@@ -1562,38 +1620,38 @@ Elementary areas from the Del Mar Union School District map and the Solana Beach
 | School | Neighborhoods | Median, 12 mo | Sold, 12 mo |
 |---|---|---|---|
 | Del Mar Union School District |  |  |  |
-| [Sage Canyon Elementary](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) | 16 | $3.12M | 37 |
+| [Sage Canyon Elementary](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) | 16 | $3.1M | 37 |
 | Alta Del Mar, Belmont, Breakers, Bridle Ridge, Carriage Run, Derby Hill, Lexington, Meadows Del Mar, and more |  |  |  |
 | [Pacific Sky Elementary](https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) | 13 | $2.18M | 16 |
 | Canterra, Casabella, Cassavia, Costa Del Sol, Costa Del Sol West, Elms, Ivy, Portofino, and more |  |  |  |
-| [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) | 10 | $2.7M | 19 |
+| [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) | 10 | $2.72M | 18 |
 | Coves, Derby Hill, Gables, Greenbriar, Monte Claire, Montecito, Sands, Sansonnet, and more |  |  |  |
-| [Ashley Falls Elementary](https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) | 11 | $2.8M | 17 |
+| [Ashley Falls Elementary](https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) | 11 | $2.76M | 18 |
 | Amador, Carmel Village, Estates, Huntington Heights, Palisades, Palma Del Mar, Private Collection, Promontory, and more |  |  |  |
 | [Sycamore Ridge Elementary](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) | 13 | $3.04M | 9 |
 | Arabella, Bordeaux, Bougainvillea, Del Mar Mesa Estates, Duck Pond Ranch, Hunt Club, Paso Fino, Soleil at Bordeaux, and more |  |  |  |
-| [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) | 8 | $2.45M | 7 |
+| [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) | 8 | $2.47M | 6 |
 | La Strada, Sea Country, Searidge, Shores, St. Augustine, Torrey Point, Torrey View, Vantage Point |  |  |  |
-| Carmel Del Mar Elementary | 6 | $2.13M | 11 |
+| Carmel Del Mar Elementary | 6 | $2.15M | 10 |
 | Bayshore, Cantamar, Creek Park, Pines, Seabridge, Verona |  |  |  |
 | Solana Beach School District |  |  |  |
-| Solana Ranch Elementary | 10 | $2.41M | 22 |
+| Solana Ranch Elementary | 10 | $2.2M | 17 |
 | Almeria, Arabella, Brightwater, Hampton Lane, Manzanita Trail, Olvera, Portico, Santa Barbara, and more |  |  |  |
-| Solana Highlands Elementary | 17 | $2.68M | 29 |
+| Solana Highlands Elementary | 17 | $2.69M | 29 |
 | 4x4 Construction, Alta Mar, Del Mar Summit, Derby Point, Heights, Lexington Summit, Mayfield, Promontory, and more |  |  |  |
 | Solana Santa Fe Elementary | 10 | $3.33M | 18 |
 | Artesana, Casabella Collection, Meadowood, Palomar, Rancho Pacifica, Sendero Collection, Senterra, Stratford, and more |  |  |  |
-| Carmel Creek Elementary | 10 | $2.36M | 23 |
+| Carmel Creek Elementary | 10 | $2.33M | 21 |
 | Bayshore, Cantamar, Carmel, Del Mar Bluffs, Del Mar Place, Granada, Heights, San Remo, and more |  |  |  |
 | Middle schools |  |  |  |
-| Carmel Valley Middle | 107 | $2.58M | 181 |
+| Carmel Valley Middle | 107 | $2.6M | 174 |
 | 4x4 Construction, Almeria, Alta Del Mar, Alta Mar, Amador, Arabella, Bayshore, Belmont, and more |  |  |  |
-| Earl Warren Middle | 13 | $3.5M | 24 |
+| Earl Warren Middle | 13 | $3.59M | 22 |
 | Alta Del Mar-Coastal, Artesana, Brightwater, Carmel, Olvera, Palomar, Rancho Pacifica, Senterra, and more |  |  |  |
-| Pacific Trails Middle | 54 | $2.82M | 75 |
+| Pacific Trails Middle | 54 | $2.8M | 69 |
 | Almeria, Amador, Arabella, Artesana, Bordeaux, Bougainvillea, Brightwater, Canterra, and more |  |  |  |
 | High school |  |  |  |
-| Torrey Pines High | 118 | $2.63M | 205 |
+| Torrey Pines High | 118 | $2.64M | 196 |
 | 4x4 Construction, Almeria, Alta Del Mar, Alta Del Mar-Coastal, Alta Mar, Amador, Arabella, Artesana, and more |  |  |  |
 
 Single-family homes inside each attendance boundary. Confirm any address with [Del Mar Union School District](https://www.dmusd.org/Page/191) or the [Solana Beach SD locator](https://www.schoolsitelocator.com/apps/solanabeach/).
@@ -1665,13 +1723,13 @@ Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is inde
 
 ## Homes for Sale in the Sage Canyon Elementary Area | Carmel Valley 92130
 
-> Carmel Valley houses in the Sage Canyon Elementary attendance area: 12-month median $3.11M, neighborhoods in the boundary, sold prices and a map.
+> Carmel Valley houses in the Sage Canyon Elementary attendance area: 12-month median $3.1M, neighborhoods in the boundary, sold prices and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/
 
 ### Sage Canyon Elementary Homes for Sale Del Mar Union School District
 
-16 neighborhoods · 2,264+ homes · median $3.11M
+16 neighborhoods · 2,264+ homes · median $3.1M
 
 Sage Canyon Elementary sits on Harvest Run Drive on the south-east side of Carmel Valley, and its attendance area has some of the larger single-family homes among the Del Mar Union schools. Five bedrooms is the most common size sold here, and the area reaches from tracts like [Lexington](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/), Belmont and Steeplechase up to [Palacio Del Mar](https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/) and the western edge of Del Mar Mesa.
 
@@ -1695,16 +1753,16 @@ The single-family neighborhoods inside the Sage Canyon Elementary attendance bou
 
 Dashed line: the Sage Canyon Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
 
-- **Median sale, last 12 mo:** $3.11M
-- **Sold, last 12 mo:** 36
-- **Per sq ft, last 12 mo:** $873
-- **On market, last 12 mo:** 8 days
+- **Median sale, last 12 mo:** $3.1M
+- **Sold, last 12 mo:** 37
+- **Per sq ft, last 12 mo:** $867
+- **On market, last 12 mo:** 9 days
 
 ### Who buys in the Sage Canyon area
 
 Most buyers here want room: a home office, a guest suite, a bedroom for every child, and often a bigger yard than a standard tract lot. The median home sold in the last 12 months had about 3,400 sq ft, and a meaningful share had six bedrooms or more.
 
-That size shows up in the price. The median sale over the last 12 months was $3,109,860, against $2,606,800 for all Carmel Valley houses, with sales running from $1,980,000 to $5,250,000. The low end is mostly smaller 1990s homes, several of them in Palacio Del Mar; the top end is the newer, larger homes in Meadows Del Mar, Alta Del Mar and Whitehorse, toward Del Mar Mesa.
+That size shows up in the price. The median sale over the last 12 months was $3,100,825, against $2,608,400 for all Carmel Valley houses, with sales running from $1,980,000 to $5,250,000. The low end is mostly smaller 1990s homes, several of them in Palacio Del Mar; the top end is the newer, larger homes in Meadows Del Mar, Alta Del Mar and Whitehorse, toward Del Mar Mesa.
 
 ### The school and the park next door
 
@@ -1728,7 +1786,7 @@ This search shows all of 92130. Ask me which listings are inside the Sage Canyon
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| [Lexington](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/) | 10 | $3.1M–$3.7M |
+| [Lexington](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/) | 11 | $3M–$3.7M |
 | [Palacio Del Mar](https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/) | 10 | $1.98M–$2.43M |
 | Belmont | 3 | $2.5M–$3.1M |
 | Meadows Del Mar | 3 | $3.63M–$4.75M |
@@ -1758,7 +1816,7 @@ From where homes sold in the last 12 months. 1 more sales had no neighborhood na
 
 **$2.66M–$3.7M**
 
-6 sales · about $914/sq ft · last sold $3.1M, Oct 2026
+7 sales · about $862/sq ft · last sold $3M, Nov 2026
 
 #### 4,000–5,000 sq ft
 
@@ -1772,12 +1830,13 @@ From where homes sold in the last 12 months. 1 more sales had no neighborhood na
 
 5 sales · about $742/sq ft · last sold $5.25M, Aug 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 23, 2026.
 
 ### Recently sold in the Sage Canyon area
 
 | Address | Bd / Ba | Sq ft | Price | Closed |
 |---|---|---|---|---|
+| 5742 Brittany Forrest Lane — Lexington | 5 / 5 | 3,827 | $3,000,000 | Nov 25, 2026 |
 | 10636 Briarlake Woods Drive — Steeplechase | 5 / 3 | 2,597 | $2,282,000 | Nov 23, 2026 |
 | 5227 Ruette De Mer — Palacio Del Mar | 5 / 4 | 2,991 | $2,425,000 | Nov 9, 2026 |
 | 5439 Harvest Run Dr — Lexington | 6 / 6 | 4,454 | $3,500,000 | Oct 30, 2026 |
@@ -1787,7 +1846,6 @@ What single-family homes inside the boundary sold for in the last 12 months. As 
 | 5529 Caminito Mundano — Palacio Del Mar | 4 / 3 | 2,478 | $2,325,000 | Sep 18, 2026 |
 | 12436 Caminito Valioso — Palacio Del Mar | 4 / 3 | 1,912 | $2,110,000 | Sep 8, 2026 |
 | 5259 Meadows Del Mar — Meadows Del Mar | 5 / 6 | 4,941 | $4,275,000 | Aug 28, 2026 |
-| 10902 Cloverhurst Way — Belmont | 5 / 3 | 2,763 | $2,500,000 | Aug 18, 2026 |
 
 ### School path
 
@@ -1815,7 +1873,7 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 #### What do homes near Sage Canyon Elementary cost?
 
-Over the last 12 months, 36 single-family homes in the Sage Canyon attendance area sold, at a median of $3,109,860 (about $873 per square foot). Prices ran from $1,980,000 to $5,250,000.
+Over the last 12 months, 37 single-family homes in the Sage Canyon attendance area sold, at a median of $3,100,825 (about $867 per square foot). Prices ran from $1,980,000 to $5,250,000.
 
 #### Which neighborhoods go to Sage Canyon Elementary?
 
@@ -1831,7 +1889,7 @@ Middle school depends on the address, in the San Dieguito Union High School Dist
 
 #### How fast do homes sell in the Sage Canyon area?
 
-The median home in the last 12 months sold in 8 days, and many well-priced homes go under contract in the first week.
+The median home in the last 12 months sold in 9 days, and many well-priced homes go under contract in the first week.
 
 ### Looking in the Sage Canyon Area?
 
@@ -1864,7 +1922,7 @@ Source page: https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-hom
 
 13 neighborhoods · 198+ homes · median $2.18M
 
-Pacific Sky Elementary, on Solterra Vista Parkway, serves the newest part of Carmel Valley: the Pacific Highlands Ranch tracts east of the SR-56, most of them built after 2010. Elms, Verana, Casabella, Cassavia and Canterra account for many of the sales, and the median home sold in the last year cost $2,177,500, below the $2,606,800 median for Carmel Valley.
+Pacific Sky Elementary, on Solterra Vista Parkway, serves the newest part of Carmel Valley: the Pacific Highlands Ranch tracts east of the SR-56, most of them built after 2010. Elms, Verana, Casabella, Cassavia and Canterra account for many of the sales, and the median home sold in the last year cost $2,177,500, below the $2,608,400 median for Carmel Valley.
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
@@ -1936,7 +1994,7 @@ From where homes sold in the last 12 months.
 
 3 sales · about $773/sq ft · last sold $2.39M, Nov 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 23, 2026.
 
 ### Recently sold in the Pacific Sky area
 
@@ -2042,6 +2100,8 @@ The single-family neighborhoods inside the Ocean Air Elementary attendance bound
 
 #### Torrey Hills9
 
+- [Guide to Trilogy →](https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/)
+
 [Torrey Hills area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
 
 Dashed line: the Ocean Air Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
@@ -2055,7 +2115,7 @@ Dashed line: the Ocean Air Elementary attendance boundary from the Del Mar Union
 
 The bulk of recent sales came from Torrey Hills tracts such as Trilogy, Sands, Torrey Woods Estates, Sansonnet and Greenbriar, along with Derby Hill. The typical home sold in the last year had about 2,900 sq ft and four bedrooms on a lot of roughly 7,000 sq ft.
 
-Over the last 12 months, 18 houses sold here at a median of $2,723,000, against $2,606,800 for Carmel Valley as a whole. The range ran from $1,600,667 to $4,800,000, with the top sales coming from the few larger homes on bigger lots.
+Over the last 12 months, 18 houses sold here at a median of $2,723,000, against $2,608,400 for Carmel Valley as a whole. The range ran from $1,600,667 to $4,800,000, with the top sales coming from the few larger homes on bigger lots.
 
 ### Parks, shopping and getting around
 
@@ -2087,7 +2147,7 @@ This search shows all of 92130. Ask me which listings are inside the Ocean Air b
 | Coves | 1 | $2.1M |
 | Greenbriar | 1 | $2.1M |
 | Montecito | 1 | $2.85M |
-| Trilogy | 1 | $1.6M |
+| [Trilogy](https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/) | 1 | $1.6M |
 
 From where homes sold in the last 12 months. 2 more sales had no neighborhood name.
 
@@ -2105,7 +2165,7 @@ From where homes sold in the last 12 months. 2 more sales had no neighborhood na
 
 7 sales · about $855/sq ft · last sold $2.97M, Oct 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 23, 2026.
 
 ### Recently sold in the Ocean Air area
 
@@ -2185,13 +2245,13 @@ Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is inde
 
 ## Homes for Sale in the Ashley Falls Elementary Area | Carmel Valley 92130
 
-> Carmel Valley houses in the Ashley Falls Elementary attendance area: 12-month median $2.8M, neighborhoods in the boundary, sold prices and a map.
+> Carmel Valley houses in the Ashley Falls Elementary attendance area: 12-month median $2.76M, neighborhoods in the boundary, sold prices and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/
 
 ### Ashley Falls Elementary Homes for Sale Del Mar Union School District
 
-11 neighborhoods · 1,147+ homes · median $2.8M
+11 neighborhoods · 1,147+ homes · median $2.76M
 
 Ashley Falls Elementary, on Ashley Falls Drive, serves a cluster of mid-1990s tracts in north-central Carmel Valley: Sonoma, Palisades, Huntington Heights, Estates, Private Collection, Watercolors and Amador among them. Almost all of it was built between 1993 and 1999, and five bedrooms is the most common size sold.
 
@@ -2207,16 +2267,16 @@ The single-family neighborhoods inside the Ashley Falls Elementary attendance bo
 
 Dashed line: the Ashley Falls Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
 
-- **Median sale, last 12 mo:** $2.8M
-- **Sold, last 12 mo:** 17
-- **Per sq ft, last 12 mo:** $821
+- **Median sale, last 12 mo:** $2.76M
+- **Sold, last 12 mo:** 18
+- **Per sq ft, last 12 mo:** $816
 - **On market, last 12 mo:** 10 days
 
 ### Mid-1990s family homes, mostly without an HOA
 
 One thing sets this school area apart: very few homes here have an HOA. Only about one in twenty homes sold in the last five years listed HOA dues, compared with roughly half in the newer tracts. Mello-Roos is a different story, with close to half of recent sales showing a Mello-Roos line, so check the tax bill on every listing.
 
-The typical home sold in the last year had about 3,400 sq ft on a lot near 7,500 sq ft. At the low end, smaller Watercolors and Palisades plans sold in the low $2 millions; at the top, larger homes in Sonoma, Amador and Private Collection reached up to $3,835,000. The median was $2,800,000.
+The typical home sold in the last year had about 3,400 sq ft on a lot near 7,500 sq ft. At the low end, smaller Watercolors and Palisades plans sold in the low $2 millions; at the top, larger homes in Sonoma, Amador and Private Collection reached up to $3,835,000. The median was $2,762,500.
 
 ### Parks within walking distance
 
@@ -2240,7 +2300,7 @@ This search shows all of 92130. Ask me which listings are inside the Ashley Fall
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| Sonoma | 6 | $2.65M–$3.33M |
+| Sonoma | 7 | $2.65M–$3.33M |
 | Palisades | 3 | $2.25M–$2.6M |
 | Provence | 3 | $2.7M–$2.98M |
 | Estates | 2 | $2.57M–$2.8M |
@@ -2262,7 +2322,7 @@ From where homes sold in the last 12 months.
 
 **$2.65M–$3.01M**
 
-8 sales · about $825/sq ft · last sold $2.65M, Sep 2026
+9 sales · about $811/sq ft · last sold $2.68M, Dec 2026
 
 #### 4,000–5,000 sq ft
 
@@ -2270,12 +2330,13 @@ From where homes sold in the last 12 months.
 
 4 sales · about $805/sq ft · last sold $3.44M, Sep 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 23, 2026.
 
 ### Recently sold in the Ashley Falls area
 
 | Address | Bd / Ba | Sq ft | Price | Closed |
 |---|---|---|---|---|
+| 5051 Zimmer Cove — Sonoma | 5 / 5 | 3,516 | $2,677,000 | Dec 9, 2026 |
 | 5012 Seagrove Cove — Amador | 4 / 4 | 4,329 | $3,435,000 | Sep 14, 2026 |
 | 4953 McGill Way — Sonoma | 5 / 5 | 3,516 | $2,650,000 | Sep 4, 2026 |
 | 12797 Jordan Ridge Ct — Estates | 5 / 3 | 2,969 | $2,570,000 | Sep 4, 2026 |
@@ -2285,7 +2346,6 @@ What single-family homes inside the boundary sold for in the last 12 months. As 
 | 4939 Riding Ridge Road — Palisades | 3 / 3 | 2,844 | $2,600,000 | Jun 22, 2026 |
 | 4874 Alberson — Sonoma | 5 / 5 | 4,130 | $3,300,000 | Jun 3, 2026 |
 | 5012 Pearlman Way — Provence | 5 / 4 | 3,521 | $2,980,000 | Jun 1, 2026 |
-| 4913 Smith Canyon Ct — Sonoma | 4 / 4 | 3,221 | $2,995,000 | May 29, 2026 |
 
 ### School path
 
@@ -2313,7 +2373,7 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 #### What do homes near Ashley Falls Elementary cost?
 
-Over the last 12 months, 17 single-family homes in the Ashley Falls attendance area sold at a median of $2,800,000, about $821 per square foot. Sales ranged from $2,175,000 to $3,835,000.
+Over the last 12 months, 18 single-family homes in the Ashley Falls attendance area sold at a median of $2,762,500, about $816 per square foot. Sales ranged from $2,175,000 to $3,835,000.
 
 #### Do homes in the Ashley Falls area have HOA fees?
 
@@ -2391,7 +2451,7 @@ Dashed line: the Sycamore Ridge Elementary attendance boundary from the Del Mar 
 
 ### Few sales, larger homes
 
-This is one of the quietest school areas for sales: only 9 single-family homes inside the boundary sold in the last 12 months. The ones that did were big, with a typical size near 3,800 sq ft and five bedrooms the most common. The median was $3,040,000, above the $2,606,800 median for Carmel Valley.
+This is one of the quietest school areas for sales: only 9 single-family homes inside the boundary sold in the last 12 months. The ones that did were big, with a typical size near 3,800 sq ft and five bedrooms the most common. The median was $3,040,000, above the $2,608,400 median for Carmel Valley.
 
 The spread is wide. Smaller homes in Arabella and Bordeaux sold near the bottom of the range at $1,880,000; the larger Paso Fino homes at the top reached $4,000,000. With so few sales, look at the individual homes rather than leaning on the median.
 
@@ -2441,7 +2501,7 @@ From where homes sold in the last 12 months.
 
 4 sales · about $793/sq ft · last sold $4M, Nov 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 23, 2026.
 
 ### Recently sold in the Sycamore Ridge area
 
@@ -2525,13 +2585,13 @@ Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is inde
 
 ## Homes for Sale in the Torrey Hills Elementary Area | Carmel Valley 92130
 
-> Carmel Valley houses in the Torrey Hills Elementary attendance area: 12-month median $2.45M, neighborhoods in the boundary, sold prices and a map.
+> Carmel Valley houses in the Torrey Hills Elementary attendance area: 12-month median $2.47M, neighborhoods in the boundary, sold prices and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/
 
 ### Torrey Hills Elementary Homes for Sale Del Mar Union School District
 
-8 neighborhoods · 624+ homes · median $2.45M
+8 neighborhoods · 624+ homes · median $2.47M
 
 Torrey Hills Elementary, on Calle Mar De Mariposa, has one of the smallest attendance areas in the Del Mar Union district by number of homes sold. It covers the southern half of Torrey Hills, tracts like Torrey View, Shores, Searidge, St. Augustine and La Strada, so only a handful of houses inside it come up for sale in a typical year.
 
@@ -2547,14 +2607,14 @@ The single-family neighborhoods inside the Torrey Hills Elementary attendance bo
 
 Dashed line: the Torrey Hills Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
 
-- **Median sale, last 12 mo:** $2.45M
-- **Sold, last 12 mo:** 7
-- **Per sq ft, last 12 mo:** $868
-- **On market, last 12 mo:** 26 days
+- **Median sale, last 12 mo:** $2.47M
+- **Sold, last 12 mo:** 6
+- **Per sq ft, last 12 mo:** $872
+- **On market, last 12 mo:** 23 days
 
 ### A small area with few sales
 
-Only 7 single-family homes inside this boundary sold in the last 12 months, at a median of $2,450,000. With so few sales, one unusual house can move the median noticeably, so treat the figures on this page as a rough guide and look at the individual sales below.
+Only 6 single-family homes inside this boundary sold in the last 12 months, at a median of $2,472,500. With so few sales, one unusual house can move the median noticeably, so treat the figures on this page as a rough guide and look at the individual sales below.
 
 Almost everything here was built between about 1998 and 2002, and every home sold in the last year had four bedrooms. Lots are compact, with a median near 5,700 sq ft, which keeps yard upkeep low but leaves less room for a pool or an addition.
 
@@ -2580,7 +2640,7 @@ This search shows all of 92130. Ask me which listings are inside the Torrey Hill
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| Torrey View | 3 | $1.95M–$2.6M |
+| Torrey View | 2 | $2.44M–$2.6M |
 | La Strada | 1 | $3.1M |
 | St. Augustine | 1 | $2.5M |
 | Torrey Point | 1 | $2.45M |
@@ -2592,9 +2652,9 @@ From where homes sold in the last 12 months.
 
 #### 2,000–3,000 sq ft
 
-**$1.95M–$2.6M**
+**$2.44M–$2.6M**
 
-5 sales · about $876/sq ft · last sold $2.5M, Aug 2026
+4 sales · about $897/sq ft · last sold $2.5M, Aug 2026
 
 #### 3,000–4,000 sq ft
 
@@ -2602,7 +2662,7 @@ From where homes sold in the last 12 months.
 
 2 sales · about $790/sq ft · last sold $3.1M, Feb 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 23, 2026.
 
 ### Recently sold in the Torrey Hills area
 
@@ -2645,7 +2705,7 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 #### What do homes cost near Torrey Hills Elementary?
 
-In the last 12 months, 7 homes inside the attendance area sold at a median of $2,450,000, from $1,949,000 to $3,100,000. Sales are few, so the median can swing from year to year.
+In the last 12 months, 6 homes inside the attendance area sold at a median of $2,472,500, from $2,300,000 to $3,100,000. Sales are few, so the median can swing from year to year.
 
 #### Which tracts are in the Torrey Hills Elementary boundary?
 
@@ -2692,10 +2752,10 @@ Source page: https://www.carmelvalleyhomesforsale.com/carmel-valley-luxury-homes
 
 Carmel Valley luxury homes for sale are single-family houses of $3 million and up, from the newest homes in Pacific Highlands Ranch to the large lots of Del Mar Mesa. Here is where they sit, what the top homes sold for in the last 12 months and what to expect when you buy one.
 
-- **Sold at $3M+, last 12 mo:** 72
+- **Sold at $3M+, last 12 mo:** 70
 - **Median $3M+ sale, 12 mo:** $3.58M
 - **Per sq ft, 12 mo:** $886
-- **On market, 12 mo:** 11 days
+- **On market, 12 mo:** 10 days
 
 ### Carmel Valley luxury listings
 
@@ -2707,47 +2767,29 @@ Live single-family listings in 92130. Set **Price Min** to $3,000,000 to see onl
 
 | Area | $3M+ sold | Price range |
 |---|---|---|
-| [Pacific Highlands Ranch](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/) — 39% of its sales | 22 | $3.1M–$5.38M |
-| [Carmel Country Highlands](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/) — 68% of its sales | 13 | $3.1M–$4.1M |
-| [Del Mar Mesa](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/) — 100% of its sales | 11 | $3.63M–$5.25M |
+| [Pacific Highlands Ranch](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/) — 38% of its sales | 19 | $3.1M–$5.38M |
+| [Carmel Country Highlands](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/) — 70% of its sales | 14 | $3M–$4.1M |
+| [Del Mar Mesa](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/) — 100% of its sales | 10 | $3.63M–$5.25M |
 | [South of Del Mar Heights Road](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/) — 20% of its sales | 9 | $3.01M–$3.84M |
-| [North of Del Mar Heights Road](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) — 24% of its sales | 7 | $3.13M–$3.7M |
-| [Torrey Hills](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) — 15% of its sales | 4 | $3.1M–$4.8M |
+| [North of Del Mar Heights Road](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) — 28% of its sales | 8 | $3.1M–$3.7M |
+| [Torrey Hills](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) — 17% of its sales | 4 | $3.1M–$4.8M |
 | [Torrey Highlands](https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/) — 25% of its sales | 1 | $4.2M |
 
-Single-family sales of $3 million or more in the last 12 months, and their share of each area’s sales, as of December 4, 2026. 5 more were in parts of 92130 outside these areas.
+Single-family sales of $3 million or more in the last 12 months, and their share of each area’s sales, as of December 23, 2026. 5 more were in parts of 92130 outside these areas.
 
 ### Neighborhoods with the most $3M+ sales
 
 #### [Lexington](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/)
 
-**$3.1M–$3.7M**
+**$3M–$3.7M**
 
-10 sales of $3M+ in the last 12 months · median $3.33M
+11 sales of $3M+ in the last 12 months · median $3.3M
 
 #### Vista Del Mar
 
 **$3.9M–$4.49M**
 
 4 sales of $3M+ in the last 12 months · median $3.92M
-
-#### Almeria
-
-**$3.5M–$4.2M**
-
-3 sales of $3M+ in the last 12 months · median $3.7M
-
-#### Alta Del Mar
-
-**$4.21M–$5.1M**
-
-3 sales of $3M+ in the last 12 months · median $4.5M
-
-#### Carmel
-
-**$3.5M–$3.8M**
-
-3 sales of $3M+ in the last 12 months · median $3.75M
 
 #### Meadows Del Mar
 
@@ -2772,6 +2814,24 @@ Single-family sales of $3 million or more in the last 12 months, and their share
 **$3.01M–$3.33M**
 
 3 sales of $3M+ in the last 12 months · median $3.3M
+
+#### Almeria
+
+**$3.7M–$4.2M**
+
+2 sales of $3M+ in the last 12 months · median $3.95M
+
+#### Alta Del Mar
+
+**$4.5M–$5.1M**
+
+2 sales of $3M+ in the last 12 months · median $4.8M
+
+#### Carmel
+
+**$3.75M–$3.8M**
+
+2 sales of $3M+ in the last 12 months · median $3.78M
 
 #### Derby Hill
 
@@ -2798,24 +2858,24 @@ Closed single-family MLS sales in 92130. Information deemed reliable but not gua
 
 ### Carmel Valley homes over $3 million: the market now
 
-In the last 12 months, 72 of 214 single-family homes in Carmel Valley sold for $3 million or more. That is about 34% of all house sales, up from 32% in the 12 months before. 22 sold for $4 million or more and 6 for $5 million or more.
+In the last 12 months, 70 of 208 single-family homes in Carmel Valley sold for $3 million or more. That is about 34% of all house sales, up from 32% in the 12 months before. 21 sold for $4 million or more and 6 for $5 million or more.
 
-The typical luxury home here has 5 bedrooms (35 of the 72 sales), about 4,192 sq ft of living space and a lot of about 10,526 sq ft. They were built between 1978 and 2023, with a median year of 2003.
+The typical luxury home here has 5 bedrooms (34 of the 70 sales), about 4,192 sq ft of living space and a lot of about 10,507 sq ft. They were built between 1978 and 2023, with a median year of 2003.
 
-High end homes in Carmel Valley still move quickly: half of the $3M+ sales went under contract within 11 days on market. That leaves little time to decide, so compare a home with recent sales in its own neighborhood before you tour it.
+High end homes in Carmel Valley still move quickly: half of the $3M+ sales went under contract within 10 days on market. That leaves little time to decide, so compare a home with recent sales in its own neighborhood before you tour it.
 
 ### Carmel Valley estates for sale
 
-For a larger lot, start with Del Mar Mesa: every one of its 11 sales in the last 12 months was over $3 million (median $4.28M), on lots of about 19,756 sq ft. Pacific Highlands Ranch had the most luxury sales, and its $3M+ homes are the newest (median year built 2019) on lots of about 10,516 sq ft.
+For a larger lot, start with Del Mar Mesa: every one of its 10 sales in the last 12 months was over $3 million (median $4.39M), on lots of about 21,780 sq ft. Pacific Highlands Ranch had the most luxury sales, and its $3M+ homes are the newest (median year built 2019) on lots of about 10,526 sq ft.
 
 ### Elementary schools for $3M+ homes
 
-- [Sage Canyon Elementary](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) — 21 of 72 sales
-- [Sycamore Ridge Elementary](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 5 of 72 sales
-- [Ashley Falls Elementary](https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) — 5 of 72 sales
-- [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) — 3 of 72 sales
-- [Pacific Sky Elementary](https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) — 2 of 72 sales
-- [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) — 1 of 72 sales
+- [Sage Canyon Elementary](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) — 21 of 70 sales
+- [Sycamore Ridge Elementary](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 5 of 70 sales
+- [Ashley Falls Elementary](https://www.carmelvalleyhomesforsale.com/ashley-falls-elementary-homes-for-sale/) — 5 of 70 sales
+- [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) — 3 of 70 sales
+- [Pacific Sky Elementary](https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) — 2 of 70 sales
+- [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) — 1 of 70 sales
 
 Attendance area of each $3M+ sale, last 12 months. Confirm any address with the school district.
 
@@ -2827,7 +2887,7 @@ Most $3M+ buyers here are choosing between a school area and a lot size. Compare
 
 #### What counts as a luxury home in Carmel Valley?
 
-On this page, a luxury home is a single-family house that sells for $3 million or more. In the last 12 months 72 of the 214 single-family sales in Carmel Valley (92130) reached that mark, about 34% of them.
+On this page, a luxury home is a single-family house that sells for $3 million or more. In the last 12 months 70 of the 208 single-family sales in Carmel Valley (92130) reached that mark, about 34% of them.
 
 #### What is the most expensive home sold in Carmel Valley recently?
 
@@ -2835,11 +2895,11 @@ The top sale of the last 12 months closed at $8,580,000 in Jun 26, 2026, a 7-bed
 
 #### Which Carmel Valley neighborhoods have the most luxury homes?
 
-By sales of $3M and up over the last 12 months, Pacific Highlands Ranch led with 22. Every one of the 11 Del Mar Mesa sales was over $3M. The neighborhoods with the most $3M+ sales were Lexington (10), Vista Del Mar (4), Almeria (3), Alta Del Mar (3).
+By sales of $3M and up over the last 12 months, Pacific Highlands Ranch led with 19. Every one of the 10 Del Mar Mesa sales was over $3M. The neighborhoods with the most $3M+ sales were Lexington (11), Vista Del Mar (4), Meadows Del Mar (3), Rancho Pacifica (3).
 
 #### How fast do luxury homes sell in Carmel Valley?
 
-Half of the $3M+ homes that sold in the last 12 months went under contract within 11 days on market. Compare a home with recent sales in its own neighborhood before you tour it.
+Half of the $3M+ homes that sold in the last 12 months went under contract within 10 days on market. Compare a home with recent sales in its own neighborhood before you tour it.
 
 #### What do Carmel Valley homes over $3 million cost per square foot?
 
@@ -2847,7 +2907,7 @@ The median was about $886 per sq ft over the last 12 months, for a median home o
 
 #### Which schools serve Carmel Valley's luxury homes?
 
-Sage Canyon Elementary served the most $3M+ sales (21 of 72). High school for most of Carmel Valley is Torrey Pines High in the San Dieguito Union High School District, with Canyon Crest Academy and San Dieguito Academy by lottery. School boundaries change, so confirm any address with the district.
+Sage Canyon Elementary served the most $3M+ sales (21 of 70). High school for most of Carmel Valley is Torrey Pines High in the San Dieguito Union High School District, with Canyon Crest Academy and San Dieguito Academy by lottery. School boundaries change, so confirm any address with the district.
 
 ### Looking for a luxury home in Carmel Valley?
 
@@ -2935,12 +2995,12 @@ Lexington homes come in a few floor-plan sizes. Each card shows the most recent 
 
 3,708–3,827 sq ft · usually 5 bed
 
-- **Sold for:** $2.8M–$3.7M
+- **Sold for:** $3M–$3.7M
 - **Per sq ft:** about $836
+- $3,000,000 — 3,827 sq ft · 5 bd · Nov 2026
 - $3,100,825 — 3,827 sq ft · 5 bd · Oct 2026
 - $3,300,000 — 3,827 sq ft · 5 bd · Jul 2026
 - $3,700,000 — 3,827 sq ft · 5 bd · Apr 2026
-- $2,750,000 — 3,827 sq ft · 5 bd · Aug 2025
 
 4 most recent sales, last 2 years
 
@@ -2968,7 +3028,7 @@ Lexington homes come in a few floor-plan sizes. Each card shows the most recent 
 
 4 most recent sales, last 2 years
 
-Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 4, 2026.
+Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 23, 2026.
 
 ### Life at Lexington
 
@@ -3025,7 +3085,7 @@ Next door in Carmel Country Highlands. Homes about 3,470–3,927 sq ft, built 20
 
 #### Alta Del Mar
 
-12-mo median $4.5M
+12-mo median $4.8M
 
 0.1 miles away in Del Mar Mesa. Homes about 4,191–6,235 sq ft, built 2013–2016.
 
@@ -3035,7 +3095,7 @@ Next door in Carmel Country Highlands. Homes about 3,470–3,927 sq ft, built 20
 
 ### Lexington Prices & Sales
 
-In the last 12 months, 10 Lexington homes sold, at a median of $3,325,000 ($811/sq ft). They sold for between $3,100,825 and $3,700,000. The most recent sale was a 6-bedroom, 4,454 sq ft home that closed at $3,500,000 on Oct 30, 2026. MLS closed sales as of Dec 4, 2026.
+In the last 12 months, 11 Lexington homes sold, at a median of $3,300,000 ($809/sq ft). They sold for between $3,000,000 and $3,700,000. The most recent sale was a 5-bedroom, 3,827 sq ft home that closed at $3,000,000 on Nov 25, 2026. MLS closed sales as of Dec 23, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -3059,6 +3119,7 @@ The most recent closed sales, grouped by bedroom count.
 
 | Address | Beds / Baths | Sq Ft | Year Built | Sold Price | Close Date |
 |---|---|---|---|---|---|
+| 5742 Brittany Forrest Lane | 5 / 5 | 3,827 | 2000 | $3,000,000 | Nov 25, 2026 |
 | 5722 Brittany Forrest | 5 / 5 | 3,827 | 2000 | $3,100,825 | Oct 23, 2026 |
 | 5034 Greenwillow Ln | 5 / 3 | 2,945 | 1998 | $3,250,000 | Aug 7, 2026 |
 | 5202 Greenwillow Lane | 5 / 5 | 3,827 | 1999 | $3,300,000 | Jul 20, 2026 |
@@ -3066,7 +3127,6 @@ The most recent closed sales, grouped by bedroom count.
 | 10616 Gingerwood Cove | 5 / 5 | 3,827 | 2001 | $2,750,000 | Aug 15, 2025 |
 | 5275 Raven Hill Point | 5 / 5 | 3,827 | 2000 | $3,160,725 | Apr 14, 2025 |
 | 5273 Greenwillow Lane | 5 / 6 | 4,620 | 2003 | $3,145,000 | Jan 21, 2025 |
-| 5640 Shannon Ridge Lane | 5 / 6 | 4,658 | 2001 | $3,883,083 | Jun 5, 2024 |
 
 #### 6 Bedroom
 
@@ -3106,15 +3166,15 @@ Every closed sale over the last 5 years, plotted by close date and price.
 
 ### What's Your Lexington Home Worth?
 
-$3,325,000
+$3,300,000
 
 Median sale price, last 12 months
 
-$811
+$809
 
 Average price per sq ft, last 12 months
 
-10 sales
+11 sales
 
 Closed in the last 12 months
 
@@ -3174,7 +3234,7 @@ Check the property tax bill for the Lexington home you like: Mello-Roos and othe
 
 #### How big are homes in Lexington, and what do they sell for?
 
-Homes here come in a few floor-plan sizes: about 3,850 sq ft ($2.8M to $3.7M); about 4,450 sq ft ($2.6M to $3.5M); about 4,700 sq ft ($3.1M to $3.5M). These ranges use the most recent sales of each size; see the size cards on this page.
+Homes here come in a few floor-plan sizes: about 3,850 sq ft ($3M to $3.7M); about 4,450 sq ft ($2.6M to $3.5M); about 4,700 sq ft ($3.1M to $3.5M). These ranges use the most recent sales of each size; see the size cards on this page.
 
 ### Thinking About Lexington?
 
@@ -3328,7 +3388,7 @@ Palacio Del Mar homes come in a few floor-plan sizes. Each card shows the most r
 
 2 most recent sales, last 2 years
 
-Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 4, 2026.
+Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 23, 2026.
 
 ### Life at Palacio Del Mar
 
@@ -3410,7 +3470,7 @@ Next door in South of Del Mar Heights Road. Homes about 2,449–3,020 sq ft, bui
 
 ### Palacio Del Mar Prices & Sales
 
-In the last 12 months, 10 Palacio Del Mar homes sold, at a median of $2,230,000 ($943/sq ft). They sold for between $1,980,000 and $2,425,000. The most recent sale was a 5-bedroom, 2,991 sq ft home that closed at $2,425,000 on Nov 9, 2026. MLS closed sales as of Dec 4, 2026.
+In the last 12 months, 10 Palacio Del Mar homes sold, at a median of $2,230,000 ($943/sq ft). They sold for between $1,980,000 and $2,425,000. The most recent sale was a 5-bedroom, 2,991 sq ft home that closed at $2,425,000 on Nov 9, 2026. MLS closed sales as of Dec 23, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -3680,7 +3740,7 @@ Built at about 3,732 sq ft · up to 5 bed. Sales recorded at 3,482–4,215 sq ft
 
 4 most recent sales, last 2 years
 
-Closed MLS sales: up to 4 most recent per plan from the last 2 years (5 years when a plan has fewer than 2 recent sales). As of Dec 4, 2026.
+Closed MLS sales: up to 4 most recent per plan from the last 2 years (5 years when a plan has fewer than 2 recent sales). As of Dec 23, 2026.
 
 *Floor Plans*
 
@@ -3778,7 +3838,7 @@ Next door to Santa Fe Summit. Homes about 3,736–3,922 sq ft.
 
 ### Santa Fe Summit Prices & Sales
 
-In the last 12 months, 4 Santa Fe Summit homes sold, at a median of $3,137,000 ($925/sq ft). They sold for between $2,575,000 and $3,675,000. The most recent sale was a 4-bedroom, 3,307 sq ft home that closed at $3,149,000 on Jul 7, 2026. MLS closed sales as of Dec 4, 2026.
+In the last 12 months, 4 Santa Fe Summit homes sold, at a median of $3,137,000 ($925/sq ft). They sold for between $2,575,000 and $3,675,000. The most recent sale was a 4-bedroom, 3,307 sq ft home that closed at $3,149,000 on Jul 7, 2026. MLS closed sales as of Dec 23, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -3918,6 +3978,326 @@ Santa Fe Summit was built with 4 floor plans, and recent sales by plan were: Pla
 ### Thinking About Santa Fe Summit?
 
 Looking at Santa Fe Summit, or thinking of selling there? I follow every sale in the neighborhood and can show you the comps behind any price.
+
+![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
+
+Sez Sezer
+
+Keller Williams Realty · DRE #01988197
+
+[(858) 436-6585](tel:+18584366585)
+
+[Call Now](tel:+18584366585) [Email Sez](mailto:sez@carmelvalley.com) [Search All Listings](https://carmelvalley.com)
+
+---
+
+Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is independently owned and operated. Information deemed reliable but not guaranteed. This is not intended to solicit properties already listed. Equal Housing Opportunity. This site is not the homeowners association or its management company.
+
+
+---
+
+## Trilogy Carmel Valley Homes for Sale | Sez Sezer
+
+> Trilogy in Torrey Hills, Carmel Valley: 189 gated single-family homes built 1996–1999. Sold prices, HOA dues, schools and a map, from Sez Sezer, Keller Williams Realty.
+
+Source page: https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/
+
+![Trilogy in Torrey Hills from the air: two-story homes on curving streets above a canyon](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=78,metadata=keep/torrey-hills/trilogy/trilogy-homes-aerial.jpg)
+
+*Torrey Hills · Single-family*
+
+### Trilogy Homes for Sale in Carmel Valley
+
+A gated pocket of 189 single-family homes built 1996–1999 off Carmel Creek Road, in the Ocean Air Elementary area. The smaller detached houses of Carmel Valley: 1,174–1,944 sq ft, and about three change hands a year.
+
+- **Homes:** 189
+- **Built:** 1996–1999
+- **Sq ft sold:** 1,174–1,944
+- **Median, last 5 yr:** $1.45M
+- **On market, last 5 yr:** 13 days
+- **HOA:** $295–$299/mo
+- **Mello-Roos:** Yes
+
+### For sale now in Trilogy
+
+[Trilogy Homes for Sale Listings](https://sezsezer.realscout.com/homesearch/map?ptype=SFR&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
+
+*Location*
+
+### Where Trilogy Sits in Carmel Valley
+
+Trilogy is in [Torrey Hills](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/), on Carmel Creek Road where it meets Carmel Mountain Road, with El Camino Real along its western edge. Its closest neighbors are Greenbriar, Monte Claire, Sands, Sansonnet and Torrey Point.
+
+[Open in Google Maps ↗](https://www.google.com/maps/search/?api=1&query=32.923205%2C-117.227056)
+
+*Schools*
+
+### Assigned Schools
+
+- Elementary — Ocean Air Elementary — Del Mar Union School District
+- Middle School — Depends on the address — San Dieguito Union High School District
+- High School — Torrey Pines High — San Dieguito Union High School District (Canyon Crest Academy and San Dieguito Academy by lottery)
+
+School assignments can change. Verify current boundaries directly with [Del Mar Union SD](https://www.dmusd.org/Page/191) and [San Dieguito Union HSD](https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/) before relying on them for a purchase decision.
+
+*Getting Around*
+
+### What's Nearby
+
+- Greenbriar — next door
+- Monte Claire — next door
+- Sands — next door
+- Sansonnet — next door
+- San Raphael — next door
+- Torrey Point — next door
+
+*The First Question*
+
+### What a Trilogy Home Costs by Size
+
+Trilogy homes come in a few floor-plan sizes. Each card shows the most recent sales of that size, so you can compare like with like.
+
+#### About 1,400 sq ft
+
+1,348–1,426 sq ft · usually 3 bed
+
+- **Sold for:** $1.4M–$1.5M
+- **Per sq ft:** about $1,041
+- $1,400,000 — 1,410 sq ft · 2 bd · Jul 2025
+- $1,535,000 — 1,410 sq ft · 3 bd · Dec 2024
+
+2 most recent sales, last 5 years
+
+#### About 1,600 sq ft
+
+1,621–1,628 sq ft · usually 3 bed
+
+- **Sold for:** $1.3M–$1.5M
+- **Per sq ft:** about $859
+- $1,470,000 — 1,621 sq ft · 3 bd · Oct 2025
+- $1,320,000 — 1,628 sq ft · 3 bd · Aug 2025
+
+2 most recent sales, last 2 years
+
+#### About 1,850 sq ft
+
+1,818–1,944 sq ft · usually 3 bed
+
+- **Sold for:** $1.4M–$1.6M
+- **Per sq ft:** about $802
+- $1,600,667 — 1,871 sq ft · 2 bd · Apr 2026
+- $1,500,000 — 1,871 sq ft · 3 bd · Nov 2025
+- $1,425,000 — 1,871 sq ft · 2 bd · Jun 2025
+
+3 most recent sales, last 2 years
+
+Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 23, 2026.
+
+### Life at Trilogy
+
+Trilogy is 189 two-story houses built between 1996 and 1999 on the hillside above Carmel Creek Road, behind a gate. The homes that have sold here ran 1,174 to 1,944 sq ft with two or three bedrooms, which makes them some of the smaller detached houses in Carmel Valley and, as a rule, the least expensive. They are laid out in three phases, and the community keeps a pool and spa of its own.
+
+![The Trilogy entrance on Carmel Creek Road: a stone monument reading Trilogy I-II beside the gated entry drive](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/torrey-hills/trilogy/trilogy-torrey-hills-18.jpg)
+
+The Trilogy I–II entrance on Carmel Creek Road.
+
+![The Trilogy community pool and spa from the air, with lawn and patio around it](https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1280,format=auto,quality=78,metadata=keep/torrey-hills/trilogy/trilogy-pool-and-spa.jpg)
+
+The community pool and spa, from my drone in October.
+
+#### Why buyers choose Trilogy
+
+- **Three bedrooms, not three thousand square feet.** Forty-three of the fifty-six recorded sales were three-bedroom homes, most between 1,348 and 1,871 sq ft. If you want a detached house in Carmel Valley without a big one, this is one of the few places to look.
+- **The entry price into Torrey Hills.** The last five years of sales ran $1.30M to $1.67M, at a median of $1.45M. Every other neighborhood in Torrey Hills is bigger and dearer.
+- **A gate and a pool.** The entrance off Carmel Creek Road is gated, and the HOA keeps a pool and spa inside the community.
+- **School area.** Homes here are in the [Ocean Air Elementary](https://www.carmelvalleyhomesforsale.com/ocean-air-elementary-homes-for-sale/) attendance area, and Torrey Pines High for high school.
+- **They don't sit.** Fourteen homes have sold in the last five years, about three a year, and the median one went into escrow in under two weeks. Be ready before you tour.
+
+*HOA & Mello-Roos*
+
+### Does Trilogy Have an HOA?
+
+What Trilogy owners reported paying each month in HOA dues.
+
+$295–$299/month
+
+**Yes, Trilogy has an HOA.** The six homes sold in 2025 and 2026 reported dues of $295 to $299 a month. The dues cover the gate and the community pool and spa; the seller’s HOA documents list the rest. Source: amounts reported by the six Trilogy homes sold in 2025 and 2026.
+
+**Mello-Roos:** Yes. Recent sales also reported Mello-Roos of roughly $1,430 to $1,440 a year, billed on the property tax bill. The amount differs by home, so check the bill for the one you are buying.
+
+*Explore More*
+
+### Neighborhoods Near Trilogy
+
+Worth comparing if you like Trilogy's location.
+
+#### Greenbriar
+
+12-mo median $2.1M
+
+Next door in Torrey Hills. Homes about 1,809–2,274 sq ft, built 2001–2003.
+
+[Torrey Hills guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
+
+#### Monte Claire
+
+12-mo median $3.1M
+
+Next door in Torrey Hills. Homes about 3,599–3,864 sq ft, built 2000–2001.
+
+[Torrey Hills guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
+
+#### Sands
+
+12-mo median $1.9M
+
+Next door in Torrey Hills. Homes about 1,954–2,806 sq ft, built 1999–2000.
+
+[Torrey Hills guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
+
+#### Sansonnet
+
+12-mo median $2.8M
+
+Next door in Torrey Hills. Homes about 2,802–3,721 sq ft, built 2000.
+
+[Torrey Hills guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
+
+#### Torrey Point
+
+12-mo median $2.5M
+
+Next door in Torrey Hills. Homes about 2,796–3,172 sq ft, built 1999–2000.
+
+[Torrey Hills guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
+
+*Sold Data · Last 5 Years*
+
+### Trilogy Prices & Sales
+
+One Trilogy home sold in the last 12 months, at $1,600,667 ($856/sq ft). The most recent sale was a 2-bedroom, 1,871 sq ft home that closed at $1,600,667 on Apr 8, 2026. MLS closed sales as of Dec 23, 2026.
+
+The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
+
+*Live MLS data: this section loads current closed-sale figures on the web page. See https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/#sold-data*
+
+The most recent closed sales, grouped by bedroom count.
+
+#### 2 Bedroom
+
+8 most recent
+
+| Address | Beds / Baths | Sq Ft | Year Built | Sold Price | Close Date |
+|---|---|---|---|---|---|
+| 11247 Carmel Creek Rd | 2 / 3 | 1,871 | 1998 | $1,600,667 | Apr 8, 2026 |
+| 11377 Carmel Creek Rd | 2 / 3 | 1,410 | 1999 | $1,400,000 | Jul 31, 2025 |
+| 11241 Carmel Creek Rd | 2 / 3 | 1,871 | 1998 | $1,425,000 | Jun 20, 2025 |
+| 11261 Carmel Creek Rd | 2 / 3 | 1,410 | 1996 | $1,400,000 | Feb 7, 2024 |
+| 11243 Carmel Creek Rd | 2 / 3 | 1,410 | 1998 | $1,300,000 | Feb 2, 2024 |
+| 11311 Carmel Creek Rd | 2 / 3 | 1,410 | 1998 | $1,305,000 | Jul 15, 2022 |
+| 11281 Carmel Creek Rd | 2 / 3 | 1,410 | 1998 | $1,175,000 | Nov 15, 2021 |
+| 11210 Carmel Creek Rd | 2 / 3 | 1,348 | 1998 | $1,000,000 | Sep 2, 2021 |
+
+#### 3 Bedroom
+
+8 most recent
+
+| Address | Beds / Baths | Sq Ft | Year Built | Sold Price | Close Date |
+|---|---|---|---|---|---|
+| 11325 Carmel Creek Rd | 3 / 3 | 1,871 | 1998 | $1,500,000 | Nov 10, 2025 |
+| 11280 Carmel Creek Rd | 3 / 3 | 1,621 | 1999 | $1,470,000 | Oct 10, 2025 |
+| 11229 Carmel Creek 4 | 3 / 3 | 1,628 | 1998 | $1,320,000 | Aug 28, 2025 |
+| 11249 Carmel Creek Rd | 3 / 3 | 1,410 | 1998 | $1,535,000 | Dec 17, 2024 |
+| 11203 Carmel Creek Rd 2 | 3 / 3 | 1,409 | 1998 | $1,485,000 | Nov 7, 2024 |
+| 11259 Carmel Creek Rd | 3 / 3 | 1,818 | 1999 | $1,480,000 | Sep 9, 2024 |
+| 11373 Carmel Creek Rd | 3 / 3 | 1,944 | 1999 | $1,668,888 | Aug 22, 2024 |
+| 11274 Carmel Creek Rd | 3 / 3 | 1,409 | 1999 | $1,320,000 | Mar 17, 2022 |
+
+Every closed sale over the last 5 years, plotted by close date and price.
+
+*Live MLS data: this section loads current closed-sale figures on the web page. See https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/#sold-data*
+
+*Thinking of Selling?*
+
+### What's Your Trilogy Home Worth?
+
+$1,600,667
+
+Median sale price, last 12 months
+
+$856
+
+Average price per sq ft, last 12 months
+
+1 sale
+
+Closed in the last 12 months
+
+Your home's value depends on its size, lot, floor plan, view and updates, not just the community median. I track every Trilogy sale and can tell you what yours would likely sell for today, with the comps to back it up.
+
+[Get my Trilogy home value](https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/#contact) [Call Sez · (858) 436-6585](tel:+18584366585)
+
+*Find Your Fit*
+
+### Is Trilogy the Right Community for You?
+
+Who it suits best, and the honest tradeoffs to weigh before you buy.
+
+#### A great fit for
+
+- **Buyers who want a detached house, not a big one** — Two and three bedrooms in 1,174–1,944 sq ft, which is small for a Carmel Valley house.
+- **Buyers priced out of the rest of Torrey Hills** — A median of $1.45M over five years, against neighborhoods nearby that start well above it.
+- **Families in the Ocean Air area** — Ocean Air Elementary for elementary, Torrey Pines High for high school.
+
+#### Tradeoffs to weigh
+
+- **Only about three a year come up** — Fourteen sales in five years, and the median home went into escrow in under two weeks. Waiting for the right floor plan can take a while.
+- **Homes are twenty-five years old or more** — Check roofs, windows and HVAC, and budget for updates in homes that haven’t been remodeled.
+- **Dues on top of the mortgage** — Around $295–$299 a month in HOA dues, plus roughly $1,430–$1,440 a year of Mello-Roos on the tax bill.
+
+*Good to Know*
+
+### Trilogy Homes: Common Questions
+
+#### How much do homes in Trilogy cost?
+
+Fourteen homes have sold in the last five years, between $1,300,000 and $1,668,888, at a median of $1,447,500. The most recent closed in April 2026 at $1,600,667 for a two-bedroom of 1,871 sq ft. The price cards and the price history on this page break that down by home size.
+
+#### What are Trilogy I, II and III?
+
+Three phases of the same community. The directory board inside the gate gives the address ranges: Trilogy I is 11201–11237 odd numbers, Trilogy II is 11239–11393 odd numbers, and Trilogy III is 11202–11306 even numbers, all on Carmel Creek Road. Trilogy I and II sit on the southeast side of the road and Trilogy III on the northwest side.
+
+#### How many homes are in Trilogy?
+
+189, all detached single-family houses built between 1996 and 1999. Thirteen of the fifty-six recorded sales were two-bedroom homes and forty-three were three-bedroom.
+
+#### Is Trilogy gated, and what does the HOA cover?
+
+Yes, the entrance off Carmel Creek Road is gated. The six homes sold in 2025 and 2026 reported HOA dues of $295 to $299 a month, covering the gate and the community pool and spa. They also reported Mello-Roos of roughly $1,430 to $1,440 a year on the property tax bill. Ask for the current figures and the HOA documents on any home you are serious about.
+
+#### What school area is Trilogy in?
+
+The Del Mar Union School District attendance map puts Trilogy in the Ocean Air Elementary area, and Torrey Pines High serves it for high school, with Canyon Crest Academy and San Dieguito Academy by lottery. Middle school depends on the address. Parts of Torrey Hills are district option areas where families may apply to another school, so check the address in the district’s own school locator before you buy.
+
+#### How often do homes come up in Trilogy?
+
+About three a year: fourteen single-family sales in the last five years, fifty-six since 2009. The median one went into escrow in under two weeks, so it is worth being on an alert rather than watching for a sign.
+
+#### Does Trilogy have an HOA?
+
+Yes. Trilogy has a homeowners association, and recent listings show dues of $295–$299 a month. Confirm the current amount in the HOA documents before you write an offer.
+
+#### Is there Mello-Roos in Trilogy?
+
+Yes. Homes in Trilogy are in a Mello-Roos district (CFD), which appears as a special tax on the property tax bill. Ask the title company for the exact amount during escrow.
+
+#### How big are homes in Trilogy, and what do they sell for?
+
+Homes here come in a few floor-plan sizes: about 1,400 sq ft ($1.4M to $1.5M); about 1,600 sq ft ($1.3M to $1.5M); about 1,850 sq ft ($1.4M to $1.6M). These ranges use the most recent sales of each size; see the size cards on this page.
+
+### Thinking About Trilogy?
+
+Thinking about Trilogy? About three homes a year come up and they go quickly, so the useful thing is to know before the sign does. Tell me what you’re after and I’ll watch it for you.
 
 ![Sez Sezer, Carmel Valley real estate agent with Keller Williams Realty](https://www.carmelvalleyhomesforsale.com/images/sez-sezer-carmel-valley-realtor.jpg?v=2)
 

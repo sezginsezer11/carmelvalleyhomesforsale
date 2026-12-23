@@ -1,0 +1,319 @@
+{
+  "slug": "trilogy",
+  "name": "Trilogy",
+  "path": "/trilogy-carmel-valley/",
+  "type": "sfr",
+  "parent_name": "Neighborhoods",
+  "parent_url": "/carmel-valley-neighborhoods/",
+  "api_community": "Trilogy",
+  "seo": {
+    "title": "Trilogy Carmel Valley Homes for Sale | Sez Sezer",
+    "description": "Trilogy in Torrey Hills, Carmel Valley: 189 gated single-family homes built 1996–1999. Sold prices, HOA dues, schools and a map, from Sez Sezer, Keller Williams Realty.",
+    "jsonld_description": "Trilogy, a gated community of 189 single-family homes built 1996–1999 in Torrey Hills, Carmel Valley, San Diego. Last sale $1.6M, April 2026."
+  },
+  "geo": {
+    "lat": 32.923205,
+    "lng": -117.227056
+  },
+  "boundary": [
+    [
+      [
+        32.9237,
+        -117.23013
+      ],
+      [
+        32.92343,
+        -117.23015
+      ],
+      [
+        32.92249,
+        -117.22846
+      ],
+      [
+        32.92178,
+        -117.22746
+      ],
+      [
+        32.92128,
+        -117.22682
+      ],
+      [
+        32.92176,
+        -117.22613
+      ],
+      [
+        32.92373,
+        -117.22302
+      ],
+      [
+        32.92376,
+        -117.22336
+      ],
+      [
+        32.92376,
+        -117.22495
+      ],
+      [
+        32.9237,
+        -117.22519
+      ],
+      [
+        32.92342,
+        -117.2257
+      ],
+      [
+        32.92366,
+        -117.22679
+      ],
+      [
+        32.92365,
+        -117.22709
+      ],
+      [
+        32.92371,
+        -117.22738
+      ],
+      [
+        32.92375,
+        -117.23013
+      ],
+      [
+        32.9237,
+        -117.23013
+      ]
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Torrey Hills &middot; Single-family",
+    "h1": "Trilogy Homes for Sale in Carmel Valley",
+    "lead": "A gated pocket of 189 single-family homes built 1996&ndash;1999 off Carmel Creek Road, in the Ocean Air Elementary area. The smaller detached houses of Carmel Valley: 1,174&ndash;1,944 sq ft, and about three change hands a year.",
+    "img": "https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=78,metadata=keep/torrey-hills/trilogy/trilogy-homes-aerial.jpg",
+    "alt": "Trilogy in Torrey Hills from the air: two-story homes on curving streets above a canyon"
+  },
+  "facts": [
+    {
+      "icon": "units",
+      "value": "189",
+      "label": "Homes"
+    },
+    {
+      "icon": "built",
+      "value": "1996&ndash;1999",
+      "label": "Built"
+    },
+    {
+      "icon": "sqft",
+      "value": "1,174&ndash;1,944",
+      "label": "Sq ft sold"
+    },
+    {
+      "icon": "price",
+      "value": "$1.45M",
+      "label": "Median, last 5 yr"
+    },
+    {
+      "icon": "time",
+      "value": "13 days",
+      "label": "On market, last 5 yr"
+    }
+  ],
+  "location_intro": "Trilogy is in <a href=\"/torrey-hills-homes-for-sale/\">Torrey Hills</a>, on Carmel Creek Road where it meets Carmel Mountain Road, with El Camino Real along its western edge. Its closest neighbors are Greenbriar, Monte Claire, Sands, Sansonnet and Torrey Point.",
+  "schools": [
+    {
+      "level": "Elementary",
+      "name": "Ocean Air Elementary",
+      "district": "Del Mar Union School District"
+    },
+    {
+      "level": "Middle School",
+      "name": "Depends on the address",
+      "district": "San Dieguito Union High School District"
+    },
+    {
+      "level": "High School",
+      "name": "Torrey Pines High",
+      "district": "San Dieguito Union High School District (Canyon Crest Academy and San Dieguito Academy by lottery)"
+    }
+  ],
+  "nearby": [
+    [
+      "Greenbriar",
+      "next door"
+    ],
+    [
+      "Monte Claire",
+      "next door"
+    ],
+    [
+      "Sands",
+      "next door"
+    ],
+    [
+      "Sansonnet",
+      "next door"
+    ],
+    [
+      "San Raphael",
+      "next door"
+    ],
+    [
+      "Torrey Point",
+      "next door"
+    ]
+  ],
+  "glance": {
+    "mode": "auto",
+    "h2": "",
+    "lede": "",
+    "cards": [],
+    "ratio": ""
+  },
+  "life": {
+    "lead": "Trilogy is 189 two-story houses built between 1996 and 1999 on the hillside above Carmel Creek Road, behind a gate. The homes that have sold here ran 1,174 to 1,944 sq ft with two or three bedrooms, which makes them some of the smaller detached houses in Carmel Valley and, as a rule, the least expensive. They are laid out in three phases, and the community keeps a pool and spa of its own.",
+    "photos": [
+      {
+        "img": "torrey-hills/trilogy/trilogy-torrey-hills-18.jpg",
+        "wh": [
+          2400,
+          1800
+        ],
+        "alt": "The Trilogy entrance on Carmel Creek Road: a stone monument reading Trilogy I-II beside the gated entry drive",
+        "caption": "The Trilogy I&ndash;II entrance on Carmel Creek Road."
+      },
+      {
+        "img": "torrey-hills/trilogy/trilogy-pool-and-spa.jpg",
+        "wh": [
+          2400,
+          1800
+        ],
+        "alt": "The Trilogy community pool and spa from the air, with lawn and patio around it",
+        "caption": "The community pool and spa, from my drone in October."
+      }
+    ],
+    "reasons": [
+      [
+        "Three bedrooms, not three thousand square feet.",
+        "Forty-three of the fifty-six recorded sales were three-bedroom homes, most between 1,348 and 1,871 sq ft. If you want a detached house in Carmel Valley without a big one, this is one of the few places to look."
+      ],
+      [
+        "The entry price into Torrey Hills.",
+        "The last five years of sales ran $1.30M to $1.67M, at a median of $1.45M. Every other neighborhood in Torrey Hills is bigger and dearer."
+      ],
+      [
+        "A gate and a pool.",
+        "The entrance off Carmel Creek Road is gated, and the HOA keeps a pool and spa inside the community."
+      ],
+      [
+        "School area.",
+        "Homes here are in the <a href=\"/ocean-air-elementary-homes-for-sale/\">Ocean Air Elementary</a> attendance area, and Torrey Pines High for high school."
+      ],
+      [
+        "They don't sit.",
+        "Fourteen homes have sold in the last five years, about three a year, and the median one went into escrow in under two weeks. Be ready before you tour."
+      ]
+    ]
+  },
+  "similar": {
+    "auto": true,
+    "h2": "Neighborhoods Near Trilogy",
+    "intro": "Worth comparing if you like Trilogy's location.",
+    "cards": [
+      {
+        "href": "/torrey-hills-homes-for-sale/",
+        "img": "",
+        "alt": "",
+        "name": "Greenbriar",
+        "meta": "7 sales in 5 yrs &middot; 12-mo median $2.1M",
+        "desc": "Next door in Torrey Hills.",
+        "cta": "Torrey Hills guide"
+      },
+      {
+        "href": "/torrey-hills-homes-for-sale/",
+        "img": "",
+        "alt": "",
+        "name": "Monte Claire",
+        "meta": "4 sales in 5 yrs &middot; 12-mo median $3.06M",
+        "desc": "Next door in Torrey Hills.",
+        "cta": "Torrey Hills guide"
+      },
+      {
+        "href": "/torrey-hills-homes-for-sale/",
+        "img": "",
+        "alt": "",
+        "name": "Sands",
+        "meta": "12 sales in 5 yrs &middot; 12-mo median $1.93M",
+        "desc": "Next door in Torrey Hills.",
+        "cta": "Torrey Hills guide"
+      }
+    ]
+  },
+  "fit": {
+    "good": [
+      [
+        "Buyers who want a detached house, not a big one",
+        "Two and three bedrooms in 1,174&ndash;1,944 sq ft, which is small for a Carmel Valley house."
+      ],
+      [
+        "Buyers priced out of the rest of Torrey Hills",
+        "A median of $1.45M over five years, against neighborhoods nearby that start well above it."
+      ],
+      [
+        "Families in the Ocean Air area",
+        "Ocean Air Elementary for elementary, Torrey Pines High for high school."
+      ]
+    ],
+    "weigh": [
+      [
+        "Only about three a year come up",
+        "Fourteen sales in five years, and the median home went into escrow in under two weeks. Waiting for the right floor plan can take a while."
+      ],
+      [
+        "Homes are twenty-five years old or more",
+        "Check roofs, windows and HVAC, and budget for updates in homes that haven&rsquo;t been remodeled."
+      ],
+      [
+        "Dues on top of the mortgage",
+        "Around $295&ndash;$299 a month in HOA dues, plus roughly $1,430&ndash;$1,440 a year of Mello-Roos on the tax bill."
+      ]
+    ]
+  },
+  "faq_h2": "Trilogy Homes: Common Questions",
+  "faq": [
+    {
+      "q": "How much do homes in Trilogy cost?",
+      "a": "<p>Fourteen homes have sold in the last five years, between $1,300,000 and $1,668,888, at a median of $1,447,500. The most recent closed in April 2026 at $1,600,667 for a two-bedroom of 1,871 sq ft. The price cards and the price history on this page break that down by home size.</p>"
+    },
+    {
+      "q": "What are Trilogy I, II and III?",
+      "a": "<p>Three phases of the same community. The directory board inside the gate gives the address ranges: Trilogy I is 11201&ndash;11237 odd numbers, Trilogy II is 11239&ndash;11393 odd numbers, and Trilogy III is 11202&ndash;11306 even numbers, all on Carmel Creek Road. Trilogy I and II sit on the southeast side of the road and Trilogy III on the northwest side.</p>"
+    },
+    {
+      "q": "How many homes are in Trilogy?",
+      "a": "<p>189, all detached single-family houses built between 1996 and 1999. Thirteen of the fifty-six recorded sales were two-bedroom homes and forty-three were three-bedroom.</p>"
+    },
+    {
+      "q": "Is Trilogy gated, and what does the HOA cover?",
+      "a": "<p>Yes, the entrance off Carmel Creek Road is gated. The six homes sold in 2025 and 2026 reported HOA dues of $295 to $299 a month, covering the gate and the community pool and spa. They also reported Mello-Roos of roughly $1,430 to $1,440 a year on the property tax bill. Ask for the current figures and the HOA documents on any home you are serious about.</p>"
+    },
+    {
+      "q": "What school area is Trilogy in?",
+      "a": "<p>The Del Mar Union School District attendance map puts Trilogy in the Ocean Air Elementary area, and Torrey Pines High serves it for high school, with Canyon Crest Academy and San Dieguito Academy by lottery. Middle school depends on the address. Parts of Torrey Hills are district option areas where families may apply to another school, so check the address in the district&rsquo;s own school locator before you buy.</p>"
+    },
+    {
+      "q": "How often do homes come up in Trilogy?",
+      "a": "<p>About three a year: fourteen single-family sales in the last five years, fifty-six since 2009. The median one went into escrow in under two weeks, so it is worth being on an alert rather than watching for a sign.</p>"
+    }
+  ],
+  "contact_lead": "Thinking about Trilogy? About three homes a year come up and they go quickly, so the useful thing is to know before the sign does. Tell me what you&rsquo;re after and I&rsquo;ll watch it for you.",
+  "hoa": {
+    "status": "yes",
+    "fee_low": 295,
+    "fee_high": 299,
+    "mello": "yes",
+    "source": "amounts reported by the six Trilogy homes sold in 2025 and 2026",
+    "intro": "What Trilogy owners reported paying each month in HOA dues.",
+    "note": "The six homes sold in 2025 and 2026 reported dues of $295 to $299 a month. The dues cover the gate and the community pool and spa; the seller&rsquo;s HOA documents list the rest.",
+    "mello_note": "Recent sales also reported Mello-Roos of roughly $1,430 to $1,440 a year, billed on the property tax bill. The amount differs by home, so check the bill for the one you are buying."
+  },
+  "publish_on": "2026-12-23"
+}

@@ -92,7 +92,7 @@ $2.61M
 
 Median sale price
 
-207
+208
 
 Homes sold
 
@@ -104,25 +104,25 @@ Median per sq ft
 
 Median on market
 
-Single-family closed sales, ZIP 92130, as of December 14, 2026.
+Single-family closed sales, ZIP 92130, as of December 23, 2026.
 
 ### Under $2M
 
-26 sold
+24 sold
 
-13% of sales · median $1.87M
+12% of sales · median $1.85M
 
 ### $2M to $3M
 
-112 sold
+114 sold
 
-54% of sales · median $2.39M
+55% of sales · median $2.37M
 
 ### $3M to $4M
 
-48 sold
+49 sold
 
-23% of sales · median $3.38M
+24% of sales · median $3.35M
 
 ### $4M and up
 
@@ -140,12 +140,12 @@ Each part of Carmel Valley has its own age of homes, lot sizes and price range. 
 
 | Area | Sold, 12 mo | Median price |
 |---|---|---|
-| North of Del Mar Heights Road [Area guide →](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) | 33 | $2.61M |
-| South of Del Mar Heights Road [Area guide →](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/) | 50 | $2.33M |
-| Carmel Country Highlands [Area guide →](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/) | 19 | $3.23M |
-| Pacific Highlands Ranch [Area guide →](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/) | 22 | $2.19M |
+| North of Del Mar Heights Road [Area guide →](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) | 34 | $2.63M |
+| South of Del Mar Heights Road [Area guide →](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/) | 50 | $2.34M |
+| Carmel Country Highlands [Area guide →](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/) | 20 | $3.17M |
+| Pacific Highlands Ranch [Area guide →](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/) | 20 | $2.17M |
 | Torrey Highlands [Area guide →](https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/) | 4 | $2.08M |
-| Torrey Hills [Area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) | 23 | $2.5M |
+| Torrey Hills [Area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) | 22 | $2.53M |
 | Del Mar Mesa [Area guide →](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/) | 9 | $4.28M |
 | Rancho Pacifica | 3 | $6.35M |
 
@@ -169,11 +169,11 @@ Every property type for sale in Carmel Valley in one search.
 
 ### What is the median price of a single-family home in Carmel Valley?
 
-$2,606,800, based on 207 single-family homes that closed in the last 12 months in ZIP 92130 (about $882 per square foot). Condos and townhomes are not included.
+$2,608,400, based on 208 single-family homes that closed in the last 12 months in ZIP 92130 (about $882 per square foot). Condos and townhomes are not included.
 
 ### Can you still buy a house in Carmel Valley for under $2 million?
 
-Yes, but there are few of them. 26 of 207 single-family sales in the last 12 months closed under $2M, mostly smaller or older homes and newer homes on compact lots. They tend to sell quickly, so set up alerts and be ready to act.
+Yes, but there are few of them. 24 of 208 single-family sales in the last 12 months closed under $2M, mostly smaller or older homes and newer homes on compact lots. They tend to sell quickly, so set up alerts and be ready to act.
 
 ### How fast do Carmel Valley houses sell?
 

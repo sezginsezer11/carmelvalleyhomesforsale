@@ -35,6 +35,7 @@ Every page listed below has a clean Markdown version at the same path (index.md)
 - [Lexington Homes for Sale](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/index.md): Lexington: single-family neighborhood in Carmel Country Highlands, in the Sage Canyon Elementary area - prices by bedroom, sold data, schools, map, FAQs.
 - [Palacio Del Mar Carmel Valley: Prices & HOA](https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/index.md): Palacio Del Mar: single-family community in Carmel Valley - prices by home size, HOA and Mello-Roos, sold data, schools, map, FAQs.
 - [Santa Fe Summit Carmel Valley Homes for Sale](https://www.carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/index.md): Santa Fe Summit: single-family neighborhood north of Del Mar Heights Road in Carmel Valley, Solana Highlands Elementary area - listings, prices by home size, HOA and Mello-Roos, schools, map, FAQs.
+- [Trilogy Carmel Valley Homes for Sale](https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/index.md): Trilogy: single-family community in Carmel Valley - prices by home size, HOA and Mello-Roos, sold data, schools, map, FAQs.
 
 ## FAQs
 
@@ -58,6 +59,7 @@ Every page listed below has a clean Markdown version at the same path (index.md)
 - [Lexington Homes for Sale - FAQs](https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/index.md): 8 questions and answers (the FAQ section near the end of https://www.carmelvalleyhomesforsale.com/lexington-carmel-valley-homes-for-sale/).
 - [Palacio Del Mar Carmel Valley: Prices & HOA - FAQs](https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/index.md): 8 questions and answers (the FAQ section near the end of https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/).
 - [Santa Fe Summit Carmel Valley Homes for Sale - FAQs](https://www.carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/index.md): 11 questions and answers (the FAQ section near the end of https://www.carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/).
+- [Trilogy Carmel Valley Homes for Sale - FAQs](https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/index.md): 9 questions and answers (the FAQ section near the end of https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/).
 
 ## Contact
 

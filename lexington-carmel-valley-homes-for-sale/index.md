@@ -63,12 +63,12 @@ Lexington homes come in a few floor-plan sizes. Each card shows the most recent 
 
 3,708–3,827 sq ft · usually 5 bed
 
-- **Sold for:** $2.8M–$3.7M
+- **Sold for:** $3M–$3.7M
 - **Per sq ft:** about $836
+- $3,000,000 — 3,827 sq ft · 5 bd · Nov 2026
 - $3,100,825 — 3,827 sq ft · 5 bd · Oct 2026
 - $3,300,000 — 3,827 sq ft · 5 bd · Jul 2026
 - $3,700,000 — 3,827 sq ft · 5 bd · Apr 2026
-- $2,750,000 — 3,827 sq ft · 5 bd · Aug 2025
 
 4 most recent sales, last 2 years
 
@@ -96,7 +96,7 @@ Lexington homes come in a few floor-plan sizes. Each card shows the most recent 
 
 4 most recent sales, last 2 years
 
-Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 4, 2026.
+Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 23, 2026.
 
 ## Life at Lexington
 
@@ -153,7 +153,7 @@ Next door in Carmel Country Highlands. Homes about 3,470–3,927 sq ft, built 20
 
 ### Alta Del Mar
 
-12-mo median $4.5M
+12-mo median $4.8M
 
 0.1 miles away in Del Mar Mesa. Homes about 4,191–6,235 sq ft, built 2013–2016.
 
@@ -163,7 +163,7 @@ Next door in Carmel Country Highlands. Homes about 3,470–3,927 sq ft, built 20
 
 ## Lexington Prices & Sales
 
-In the last 12 months, 10 Lexington homes sold, at a median of $3,325,000 ($811/sq ft). They sold for between $3,100,825 and $3,700,000. The most recent sale was a 6-bedroom, 4,454 sq ft home that closed at $3,500,000 on Oct 30, 2026. MLS closed sales as of Dec 4, 2026.
+In the last 12 months, 11 Lexington homes sold, at a median of $3,300,000 ($809/sq ft). They sold for between $3,000,000 and $3,700,000. The most recent sale was a 5-bedroom, 3,827 sq ft home that closed at $3,000,000 on Nov 25, 2026. MLS closed sales as of Dec 23, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 
@@ -187,6 +187,7 @@ The most recent closed sales, grouped by bedroom count.
 
 | Address | Beds / Baths | Sq Ft | Year Built | Sold Price | Close Date |
 |---|---|---|---|---|---|
+| 5742 Brittany Forrest Lane | 5 / 5 | 3,827 | 2000 | $3,000,000 | Nov 25, 2026 |
 | 5722 Brittany Forrest | 5 / 5 | 3,827 | 2000 | $3,100,825 | Oct 23, 2026 |
 | 5034 Greenwillow Ln | 5 / 3 | 2,945 | 1998 | $3,250,000 | Aug 7, 2026 |
 | 5202 Greenwillow Lane | 5 / 5 | 3,827 | 1999 | $3,300,000 | Jul 20, 2026 |
@@ -194,7 +195,6 @@ The most recent closed sales, grouped by bedroom count.
 | 10616 Gingerwood Cove | 5 / 5 | 3,827 | 2001 | $2,750,000 | Aug 15, 2025 |
 | 5275 Raven Hill Point | 5 / 5 | 3,827 | 2000 | $3,160,725 | Apr 14, 2025 |
 | 5273 Greenwillow Lane | 5 / 6 | 4,620 | 2003 | $3,145,000 | Jan 21, 2025 |
-| 5640 Shannon Ridge Lane | 5 / 6 | 4,658 | 2001 | $3,883,083 | Jun 5, 2024 |
 
 ### 6 Bedroom
 
@@ -234,15 +234,15 @@ Every closed sale over the last 5 years, plotted by close date and price.
 
 ## What's Your Lexington Home Worth?
 
-$3,325,000
+$3,300,000
 
 Median sale price, last 12 months
 
-$811
+$809
 
 Average price per sq ft, last 12 months
 
-10 sales
+11 sales
 
 Closed in the last 12 months
 
@@ -302,7 +302,7 @@ Check the property tax bill for the Lexington home you like: Mello-Roos and othe
 
 ### How big are homes in Lexington, and what do they sell for?
 
-Homes here come in a few floor-plan sizes: about 3,850 sq ft ($2.8M to $3.7M); about 4,450 sq ft ($2.6M to $3.5M); about 4,700 sq ft ($3.1M to $3.5M). These ranges use the most recent sales of each size; see the size cards on this page.
+Homes here come in a few floor-plan sizes: about 3,850 sq ft ($3M to $3.7M); about 4,450 sq ft ($2.6M to $3.5M); about 4,700 sq ft ($3.1M to $3.5M). These ranges use the most recent sales of each size; see the size cards on this page.
 
 ## Thinking About Lexington?
 

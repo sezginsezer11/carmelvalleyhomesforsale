@@ -27,7 +27,7 @@ The location is the other draw. The I-5 and SR-56 junction is minutes away, whic
 
 ## The homes: what you get for the money
 
-Over the last 12 months, 24 houses in Torrey Hills sold, at a median of $2,580,000, close to the $2,610,000 median for Carmel Valley as a whole. You get less house than in the five-bedroom parts of Carmel Valley, but a newer build than most of the 1980s tracts, and a shorter drive to the I-5.
+Over the last 12 months, 24 houses in Torrey Hills sold, at a median of $2,580,000, close to the $2,608,400 median for Carmel Valley as a whole. You get less house than in the five-bedroom parts of Carmel Valley, but a newer build than most of the 1980s tracts, and a shorter drive to the I-5.
 
 The tracts were built close together in time, so floor plans repeat and comparable sales are easy to find. That helps both sides of a deal: buyers can check a price against a near-identical house down the street, and sellers can price with confidence. The flip side is that a home that has been remodeled needs to show it clearly, because the market will compare it to the original version of the same plan.
 
@@ -59,7 +59,7 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 | Sansonnet — 183 homes · built 2000 | 2 | $2.56M–$2.96M |
 | Gables — 44 homes · built 2001–2003 | 2 | $2.7M–$2.83M |
 | Monte Claire — 50 homes · built 2000–2001 | 2 | $2.97M–$3.14M |
-| Trilogy — 189 homes · built 1996–1999 | 1 | $1.6M |
+| [Trilogy](https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/) — 189 homes · built 1996–1999 | 1 | $1.6M |
 | Greenbriar — 107 homes · built 2001–2003 | 1 | $2.1M |
 | St. Augustine — 108 homes · built 2000–2001 | 1 | $2.5M |
 | Montecito — 81 homes · built 2000 | 1 | $2.85M |
@@ -85,7 +85,7 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 
 9 sales · about $804/sq ft · last sold $2.97M, Oct 2026
 
-24 single-family sales inside Torrey Hills, last 12 months, as of December 21, 2026.
+24 single-family sales inside Torrey Hills, last 12 months, as of December 23, 2026.
 
 ## Elementary schools
 

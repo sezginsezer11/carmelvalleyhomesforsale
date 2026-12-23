@@ -21,7 +21,7 @@ By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2
 
 Of the homes sold here in the last five years, about six in ten had five bedrooms, and roughly one in seven had six or more. A typical home runs about 3,500 sq ft on a lot near 7,100 sq ft, and the Derby Hill and Lexington homes on the larger hillside lots go well beyond that.
 
-In the last 12 months, 20 homes sold at a median of $3,171,948, well above the $2,610,000 Carmel Valley median, with sales from $2,132,000 for a smaller Carriage Run home to $4,100,000 for a large Derby Hill home on a lot of more than a third of an acre.
+In the last 12 months, 20 homes sold at a median of $3,171,948, well above the $2,608,400 Carmel Valley median, with sales from $2,132,000 for a smaller Carriage Run home to $4,100,000 for a large Derby Hill home on a lot of more than a third of an acre.
 
 ## One school, one park, short commute
 
@@ -78,7 +78,7 @@ This search shows all of 92130. Zoom the map to Carmel Country Highlands, or ask
 
 7 sales · about $740/sq ft · last sold $3.5M, Oct 2026
 
-20 single-family sales inside Carmel Country Highlands, last 12 months, as of December 21, 2026.
+20 single-family sales inside Carmel Country Highlands, last 12 months, as of December 23, 2026.
 
 ## Elementary schools
 

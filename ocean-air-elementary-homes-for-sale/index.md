@@ -22,6 +22,8 @@ The single-family neighborhoods inside the Ocean Air Elementary attendance bound
 
 ### Torrey Hills9
 
+- [Guide to Trilogy →](https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/)
+
 [Torrey Hills area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
 
 Dashed line: the Ocean Air Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
@@ -35,7 +37,7 @@ Dashed line: the Ocean Air Elementary attendance boundary from the Del Mar Union
 
 The bulk of recent sales came from Torrey Hills tracts such as Trilogy, Sands, Torrey Woods Estates, Sansonnet and Greenbriar, along with Derby Hill. The typical home sold in the last year had about 2,900 sq ft and four bedrooms on a lot of roughly 7,000 sq ft.
 
-Over the last 12 months, 18 houses sold here at a median of $2,723,000, against $2,606,800 for Carmel Valley as a whole. The range ran from $1,600,667 to $4,800,000, with the top sales coming from the few larger homes on bigger lots.
+Over the last 12 months, 18 houses sold here at a median of $2,723,000, against $2,608,400 for Carmel Valley as a whole. The range ran from $1,600,667 to $4,800,000, with the top sales coming from the few larger homes on bigger lots.
 
 ## Parks, shopping and getting around
 
@@ -67,7 +69,7 @@ This search shows all of 92130. Ask me which listings are inside the Ocean Air b
 | Coves | 1 | $2.1M |
 | Greenbriar | 1 | $2.1M |
 | Montecito | 1 | $2.85M |
-| Trilogy | 1 | $1.6M |
+| [Trilogy](https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/) | 1 | $1.6M |
 
 From where homes sold in the last 12 months. 2 more sales had no neighborhood name.
 
@@ -85,7 +87,7 @@ From where homes sold in the last 12 months. 2 more sales had no neighborhood na
 
 7 sales · about $855/sq ft · last sold $2.97M, Oct 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 23, 2026.
 
 ## Recently sold in the Ocean Air area
 

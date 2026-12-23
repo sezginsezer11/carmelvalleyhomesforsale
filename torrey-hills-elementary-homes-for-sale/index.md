@@ -1,12 +1,12 @@
 # Homes for Sale in the Torrey Hills Elementary Area | Carmel Valley 92130
 
-> Carmel Valley houses in the Torrey Hills Elementary attendance area: 12-month median $2.45M, neighborhoods in the boundary, sold prices and a map.
+> Carmel Valley houses in the Torrey Hills Elementary attendance area: 12-month median $2.47M, neighborhoods in the boundary, sold prices and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/
 
 ## Torrey Hills Elementary Homes for Sale Del Mar Union School District
 
-8 neighborhoods · 624+ homes · median $2.45M
+8 neighborhoods · 624+ homes · median $2.47M
 
 Torrey Hills Elementary, on Calle Mar De Mariposa, has one of the smallest attendance areas in the Del Mar Union district by number of homes sold. It covers the southern half of Torrey Hills, tracts like Torrey View, Shores, Searidge, St. Augustine and La Strada, so only a handful of houses inside it come up for sale in a typical year.
 
@@ -22,14 +22,14 @@ The single-family neighborhoods inside the Torrey Hills Elementary attendance bo
 
 Dashed line: the Torrey Hills Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
 
-- **Median sale, last 12 mo:** $2.45M
-- **Sold, last 12 mo:** 7
-- **Per sq ft, last 12 mo:** $868
-- **On market, last 12 mo:** 26 days
+- **Median sale, last 12 mo:** $2.47M
+- **Sold, last 12 mo:** 6
+- **Per sq ft, last 12 mo:** $872
+- **On market, last 12 mo:** 23 days
 
 ## A small area with few sales
 
-Only 7 single-family homes inside this boundary sold in the last 12 months, at a median of $2,450,000. With so few sales, one unusual house can move the median noticeably, so treat the figures on this page as a rough guide and look at the individual sales below.
+Only 6 single-family homes inside this boundary sold in the last 12 months, at a median of $2,472,500. With so few sales, one unusual house can move the median noticeably, so treat the figures on this page as a rough guide and look at the individual sales below.
 
 Almost everything here was built between about 1998 and 2002, and every home sold in the last year had four bedrooms. Lots are compact, with a median near 5,700 sq ft, which keeps yard upkeep low but leaves less room for a pool or an addition.
 
@@ -55,7 +55,7 @@ This search shows all of 92130. Ask me which listings are inside the Torrey Hill
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| Torrey View | 3 | $1.95M–$2.6M |
+| Torrey View | 2 | $2.44M–$2.6M |
 | La Strada | 1 | $3.1M |
 | St. Augustine | 1 | $2.5M |
 | Torrey Point | 1 | $2.45M |
@@ -67,9 +67,9 @@ From where homes sold in the last 12 months.
 
 ### 2,000–3,000 sq ft
 
-**$1.95M–$2.6M**
+**$2.44M–$2.6M**
 
-5 sales · about $876/sq ft · last sold $2.5M, Aug 2026
+4 sales · about $897/sq ft · last sold $2.5M, Aug 2026
 
 ### 3,000–4,000 sq ft
 
@@ -77,7 +77,7 @@ From where homes sold in the last 12 months.
 
 2 sales · about $790/sq ft · last sold $3.1M, Feb 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 23, 2026.
 
 ## Recently sold in the Torrey Hills area
 
@@ -120,7 +120,7 @@ Confirm middle and high school with [San Dieguito Union HSD](https://www.sduhsd.
 
 ### What do homes cost near Torrey Hills Elementary?
 
-In the last 12 months, 7 homes inside the attendance area sold at a median of $2,450,000, from $1,949,000 to $3,100,000. Sales are few, so the median can swing from year to year.
+In the last 12 months, 6 homes inside the attendance area sold at a median of $2,472,500, from $2,300,000 to $3,100,000. Sales are few, so the median can swing from year to year.
 
 ### Which tracts are in the Torrey Hills Elementary boundary?
 

@@ -1,6 +1,6 @@
 # Pacific Highlands Ranch, Carmel Valley: Neighborhoods & Sold Prices
 
-> Pacific Highlands Ranch single-family homes in Carmel Valley: 12-month median $2.45M, 36 neighborhoods, sold prices, schools and a map.
+> Pacific Highlands Ranch single-family homes in Carmel Valley: 12-month median $2.44M, 36 neighborhoods, sold prices, schools and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/
 
@@ -16,14 +16,14 @@ Pacific Highlands Ranch is the newest part of Carmel Valley and one of the busie
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
-- **Median sale, last 12 mo:** $2.45M
-- **Sold, last 12 mo:** 51
+- **Median sale, last 12 mo:** $2.44M
+- **Sold, last 12 mo:** 50
 - **Neighborhoods:** 36
-- **On market, last 12 mo:** 13 days
+- **On market, last 12 mo:** 12 days
 
 ## Lots of homes, and the newest ones
 
-Plenty of homes come up here: 51 single-family sales in the last 12 months. The median was $2,450,000, a little below the $2,610,000 Carmel Valley median, because most homes are four-bedroom plans of about 3,000 sq ft on lots near 5,700 sq ft.
+Plenty of homes come up here: 50 single-family sales in the last 12 months. The median was $2,437,500, a little below the $2,608,400 Carmel Valley median, because most homes are four-bedroom plans of about 3,000 sq ft on lots near 5,700 sq ft.
 
 The range is wide. Older 2003 homes in Villa Andalucia and Costa Del Sol sold near the bottom at $1,550,000, while the newest large homes in Vista Santa Fe, built around 2019 and 2020 on lots of a third of an acre, reached $5,380,000.
 
@@ -109,7 +109,6 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 | Vista Del Mar — built 2019–2020 | 4 | $3.9M–$4.49M |
 | Portico — 186 homes · built 2005–2009 | 3 | $1.95M–$2.14M |
 | Casabella — built 2015–2017 | 3 | $2.15M–$2.27M |
-| Santa Barbara — 98 homes · built 2003 | 3 | $2.89M–$3.1M |
 | Sendero Collection — built 2021–2023 | 2 | $2.95M–$3.39M |
 | Almeria — built 2017–2018 | 2 | $3.7M–$4.2M |
 | Carmel — built 2018–2023 | 2 | $3.75M–$3.8M |
@@ -119,6 +118,7 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 | Hampton Lane — 118 homes · built 2012–2013 | 2 | $2.11M–$2.14M |
 | Olvera — built 2015–2018 | 2 | $3.37M–$3.45M |
 | Bordeaux — 106 homes · built 2003–2004 | 2 | $2.18M–$2.49M |
+| Santa Barbara — 98 homes · built 2003 | 2 | $2.89M–$3.1M |
 | Ivy — built 2016–2017 | 2 | $1.78M–$2M |
 | Vista Santa Fe — built 2019–2020 | 2 | $5.3M–$5.38M |
 | Rancho Glens Estates — 33 homes · built 1996–2003 | 2 | $3.25M–$4.15M |
@@ -154,7 +154,7 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 
 **$2.39M–$3.45M**
 
-11 sales · about $846/sq ft · last sold $2.39M, Nov 2026
+10 sales · about $846/sq ft · last sold $2.39M, Nov 2026
 
 ### 4,000–5,000 sq ft
 
@@ -168,7 +168,7 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 
 2 sales · about $1,059/sq ft · last sold $4.15M, Oct 2026
 
-51 single-family sales inside Pacific Highlands Ranch, last 12 months, as of December 21, 2026.
+50 single-family sales inside Pacific Highlands Ranch, last 12 months, as of December 23, 2026.
 
 ## Elementary schools
 
@@ -199,7 +199,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 ### What do homes in Pacific Highlands Ranch sell for?
 
-In the last 12 months, 51 single-family homes sold at a median of $2,450,000, about $882 per square foot, with sales from $1,550,000 to $5,380,000.
+In the last 12 months, 50 single-family homes sold at a median of $2,437,500, about $882 per square foot, with sales from $1,550,000 to $5,380,000.
 
 ### How new are Pacific Highlands Ranch homes?
 

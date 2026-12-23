@@ -83,6 +83,12 @@
   .page-hero{background:var(--white);color:var(--ink)}
   .page-hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center;padding-top:28px;padding-bottom:28px}
   .page-hero-img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px;background:var(--mist)}
+  /* Sez's own photographs of the place, at their own proportions */
+  .cphotos{margin:26px 0 4px;display:grid;gap:16px}
+  .cphotos-pair{grid-template-columns:1fr 1fr}
+  .cfig{margin:0}
+  .cfig img{width:100%;height:auto;display:block;border-radius:14px;background:var(--mist)}
+  .cfig figcaption{margin-top:8px;font-size:13px;color:var(--label);line-height:1.5}
   .page-hero-inner{max-width:560px}
   .page-hero .wrap:not(:has(img)){grid-template-columns:minmax(0,1fr)}
   .page-hero .wrap:not(:has(img)) .page-hero-inner{max-width:760px}
@@ -506,6 +512,7 @@
 
     .page-hero .wrap{grid-template-columns:minmax(0,1fr);gap:14px;padding-top:12px;padding-bottom:16px}
     .page-hero-img{aspect-ratio:16/9;border-radius:12px}
+    .cphotos-pair{grid-template-columns:1fr}
     .page-hero .eyebrow{font-size:11px;padding:4px 10px;margin-bottom:8px}
     .page-hero h1{font-size:clamp(22px,6.6vw,28px)}
     .page-hero p{font-size:14.5px;margin-top:8px}
@@ -678,11 +685,39 @@
   }
 
   .guide-copy{padding-top:24px;padding-bottom:8px}
-  .guide-copy .gc{max-width:760px}
+  /* the text column and the pictures share one centre line: the pictures are wider than the text,
+     so a left-aligned column would leave them hanging off to the right */
+  .guide-copy .gc{max-width:760px;margin-left:auto;margin-right:auto}
   .guide-copy h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:22px 0 8px}
-  .guide-copy h2:first-child{margin-top:0}
+  .guide-copy .gc:first-child h2{margin-top:0}
   .guide-copy p{font-size:16px;line-height:1.65;color:#2e3740;margin-top:10px}
   .byline{font-size:13px;color:#46555f;margin-top:10px}
+
+  /* ---- pictures in the copy: wider than the text column, never cropped ---- */
+  .gmedia{margin:22px auto 30px;display:grid;gap:18px;max-width:1100px}
+  .gpair{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+  .gfig{margin:0;min-width:0}
+  .gfig img,.gfig video{width:100%;height:auto;display:block;border-radius:14px;background:var(--mist)}
+  .gfig figcaption{font-size:13px;line-height:1.5;color:var(--label);margin-top:10px;padding-left:12px;
+    border-left:2px solid #c9a96e}
+  /* the page hero: full width, its own shape */
+  .ar-shot{margin:0;position:relative;background:var(--mist)}
+  .ar-shot img{width:100%;height:auto;display:block}
+  .ar-frame{position:relative}
+  /* the loop sits on the still and fades in once it is playing, so there is never a blank frame */
+  .hero-loop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease}
+  .hero-loop.on{opacity:1}
+  .hero-pause{position:absolute;right:14px;bottom:14px;z-index:2;border:0;border-radius:999px;cursor:pointer;
+    padding:7px 14px;font:600 12px/1 var(--sans);letter-spacing:.01em;color:#fff;background:rgba(18,24,30,.55);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+  .hero-pause:hover{background:rgba(18,24,30,.78)}
+  .hero-pause:focus-visible{outline:2px solid #fff;outline-offset:2px}
+  @media(max-width:700px){.hero-pause{right:10px;bottom:10px;padding:6px 12px;font-size:11.5px}}
+  .ar-shot figcaption{font-size:12.5px;color:var(--label);padding:10px 0 0}
+  @media(max-width:760px){
+    .gmedia{margin:18px 0 24px}
+    .gfig figcaption{font-size:12.5px}
+  }
 
   .hub-intro .lead{font-size:16px;line-height:1.6;color:#3f4852;margin-top:10px;max-width:760px}
 
@@ -870,7 +905,7 @@
     </a>
     <nav class="primary-nav" id="pnav" aria-label="Main menu">
       <div class="dd"><div class="dd-top"><a href="/">Homes for Sale</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd1" aria-label="Show homes for sale pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd1"><a href="/" class="dd-all">All single-family homes</a><a href="/carmel-country-highlands-homes-for-sale/">Carmel Country Highlands</a><a href="/del-mar-mesa-homes-for-sale/">Del Mar Mesa</a><a href="/north-of-del-mar-heights-road-homes-for-sale/">North of Del Mar Heights Road</a><a href="/pacific-highlands-ranch-homes-for-sale/">Pacific Highlands Ranch</a><a href="/south-of-del-mar-heights-road-homes-for-sale/">South of Del Mar Heights Road</a><a href="/torrey-highlands-homes-for-sale/">Torrey Highlands</a><a href="/torrey-hills-homes-for-sale/">Torrey Hills</a><a href="/carmel-valley-luxury-homes-for-sale/">Luxury homes $3M+</a></div></div>
-      <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/">Lexington</a><a href="/palacio-del-mar-carmel-valley/">Palacio Del Mar</a><a href="/santa-fe-summit-carmel-valley/">Santa Fe Summit</a></div></div>
+      <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/">Lexington</a><a href="/palacio-del-mar-carmel-valley/">Palacio Del Mar</a><a href="/santa-fe-summit-carmel-valley/">Santa Fe Summit</a><a href="/trilogy-carmel-valley/">Trilogy</a></div></div>
       <div class="dd"><div class="dd-top"><a href="/carmel-valley-schools/">Homes by School</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd3" aria-label="Show homes by school pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd3"><a href="/carmel-valley-schools/" class="dd-all">Schools map</a><a href="/sage-canyon-elementary-homes-for-sale/">Sage Canyon Elementary area</a><a href="/pacific-sky-elementary-homes-for-sale/" aria-current="page">Pacific Sky Elementary area</a><a href="/ocean-air-elementary-homes-for-sale/">Ocean Air Elementary area</a><a href="/ashley-falls-elementary-homes-for-sale/">Ashley Falls Elementary area</a><a href="/sycamore-ridge-elementary-homes-for-sale/">Sycamore Ridge Elementary area</a><a href="/torrey-hills-elementary-homes-for-sale/">Torrey Hills Elementary area</a></div></div>
       <a href="#contact" class="nav-cta">Contact</a>
       <div class="nav-group">
@@ -904,7 +939,7 @@
     <h1>Pacific Sky Elementary Homes for Sale <span>Del Mar Union School District</span></h1>
     <p class="hub-stats">13 neighborhoods &middot; 198+ homes &middot; median $2.18M</p>
   </div>
-  <div class="wrap"><p class="lead">Pacific Sky Elementary, on Solterra Vista Parkway, serves the newest part of Carmel Valley: the Pacific Highlands Ranch tracts east of the SR-56, most of them built after 2010. Elms, Verana, Casabella, Cassavia and Canterra account for many of the sales, and the median home sold in the last year cost $2,177,500, below the $2,606,800 median for Carmel Valley.</p><p class="byline">By Sez Sezer, Keller Williams Realty &middot; DRE #01988197 &middot; Reviewed <time datetime="2026-12-14">December 14, 2026</time></p></div>
+  <div class="wrap"><p class="lead">Pacific Sky Elementary, on Solterra Vista Parkway, serves the newest part of Carmel Valley: the Pacific Highlands Ranch tracts east of the SR-56, most of them built after 2010. Elms, Verana, Casabella, Cassavia and Canterra account for many of the sales, and the median home sold in the last year cost $2,177,500, below the $2,608,400 median for Carmel Valley.</p><p class="byline">By Sez Sezer, Keller Williams Realty &middot; DRE #01988197 &middot; Reviewed <time datetime="2026-12-14">December 14, 2026</time></p></div>
 </section>
 
 <section class="map-sec" id="map-section">
@@ -946,7 +981,7 @@
 </section>
 
 <section class="guide-copy" id="guide">
-  <div class="wrap"><div class="gc"><h2>Newer homes on smaller lots</h2><p>Most homes sold here in the last five years were built between about 2003 and 2017, so buyers get modern floor plans and building systems. The trade-off is lot size: the median lot is under 5,000 sq ft, smaller than in most of Carmel Valley's older tracts.</p><p>Four bedrooms is the usual size, with a typical home of about 2,600 sq ft. The low end of the range is the older 2003 tracts such as Costa Del Sol and Villa Andalucia; the high end is the larger homes in Rancho Glens Estates.</p><h2>Mello-Roos and HOA: budget for both</h2><p>Newer Pacific Highlands Ranch tracts were built with Mello-Roos districts (special taxes that help pay for local infrastructure), and well over half of the homes sold here in the last five years showed a Mello-Roos line. Most also have an HOA. Together they can add meaningfully to the monthly cost, so get the current tax bill and HOA dues for any home before comparing it with an older tract elsewhere.</p><h2>Trails and the community park</h2><p>Robert's Ravine Trail and Lucas Rim Trail are both within about half a kilometer of the school, and the Pacific Highlands Ranch Community Park and Recreation Center, opened in 2019, adds a skate park, pickleball courts, an off-leash dog area and three play areas a little over a kilometer away.</p><p>Homes here have tended to sell a bit more slowly than in the Ocean Air and Sage Canyon areas, with a median of 16 days on market over the last year, which gives buyers slightly more time to decide.</p></div></div>
+  <div class="wrap"><div class="gc"><h2>Newer homes on smaller lots</h2><p>Most homes sold here in the last five years were built between about 2003 and 2017, so buyers get modern floor plans and building systems. The trade-off is lot size: the median lot is under 5,000 sq ft, smaller than in most of Carmel Valley's older tracts.</p><p>Four bedrooms is the usual size, with a typical home of about 2,600 sq ft. The low end of the range is the older 2003 tracts such as Costa Del Sol and Villa Andalucia; the high end is the larger homes in Rancho Glens Estates.</p></div><div class="gc"><h2>Mello-Roos and HOA: budget for both</h2><p>Newer Pacific Highlands Ranch tracts were built with Mello-Roos districts (special taxes that help pay for local infrastructure), and well over half of the homes sold here in the last five years showed a Mello-Roos line. Most also have an HOA. Together they can add meaningfully to the monthly cost, so get the current tax bill and HOA dues for any home before comparing it with an older tract elsewhere.</p></div><div class="gc"><h2>Trails and the community park</h2><p>Robert's Ravine Trail and Lucas Rim Trail are both within about half a kilometer of the school, and the Pacific Highlands Ranch Community Park and Recreation Center, opened in 2019, adds a skate park, pickleball courts, an off-leash dog area and three play areas a little over a kilometer away.</p><p>Homes here have tended to sell a bit more slowly than in the Ocean Air and Sage Canyon areas, with a median of 16 days on market over the last year, which gives buyers slightly more time to decide.</p></div></div>
 </section>
 
 <section class="listings" id="listings" style="padding-top:12px;padding-bottom:16px">
@@ -970,7 +1005,7 @@
     <div id="prices">
       <h2 class="h3">Prices by home size</h2>
       <div class="bcs"><div class="bc"><div class="bc-h"><h3>2,000&ndash;3,000 sq ft</h3><b>$1.69M&ndash;$2.45M</b></div><div class="bc-bar"><i style="width:100%"></i></div><div class="bc-m">11 sales &middot; about $808/sq ft &middot; last sold $1.76M, Nov 2026</div></div><div class="bc"><div class="bc-h"><h3>3,000&ndash;4,000 sq ft</h3><b>$2.39M&ndash;$3.25M</b></div><div class="bc-bar"><i style="width:27%"></i></div><div class="bc-m">3 sales &middot; about $773/sq ft &middot; last sold $2.39M, Nov 2026</div></div></div>
-      <p class="note">What single-family homes inside the boundary sold for in the last 12 months. As of December 14, 2026.</p>
+      <p class="note">What single-family homes inside the boundary sold for in the last 12 months. As of December 23, 2026.</p>
     </div>
   </div>
 </section>

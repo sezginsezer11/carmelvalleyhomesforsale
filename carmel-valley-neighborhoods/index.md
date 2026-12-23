@@ -38,6 +38,8 @@ Every single-family neighborhood in Carmel Valley, grouped by area. Open an area
 
 ### Torrey Hills17
 
+- [Guide to Trilogy →](https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/)
+
 [Torrey Hills area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
 
 ### Del Mar Mesa14
@@ -58,7 +60,7 @@ This map shows 127 single-family neighborhoods in Carmel Valley (San Diego, 9213
 
 ### Which Carmel Valley neighborhoods have the lowest and highest home prices?
 
-Among neighborhoods with at least three house sales in the last 12 months, Sands had the lowest median ($1.87M) and Rancho Pacifica the highest ($6.35M). Lot size, home age and school area explain most of the gap.
+Among neighborhoods with at least three house sales in the last 12 months, San Remo had the lowest median ($1.91M) and Rancho Pacifica the highest ($6.35M). Lot size, home age and school area explain most of the gap.
 
 ### What are the largest single-family neighborhoods in Carmel Valley?
 

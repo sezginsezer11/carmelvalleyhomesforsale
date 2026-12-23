@@ -101,11 +101,38 @@ def render_glance_after(c):
     return f'<p class="glance-lede" style="margin-top:14px;margin-bottom:0"><span id="g-ratio">{c["glance"]["ratio"]}</span>{link}</p>'
 
 
+PHOTOS = "https://photos.liveincarmelvalley.com"
+
+
+def photo_src(path, w, q=78):
+    return f"{PHOTOS}/cdn-cgi/image/width={w},format=auto,quality={q},metadata=keep/{path}"
+
+
+def photo_srcset(path):
+    return ", ".join(f"{photo_src(path, w)} {w}w" for w in (640, 960, 1280, 1600))
+
+
+def render_photos(items):
+    """Sez's own pictures of the place, at their own proportions. One or two across."""
+    if not items:
+        return ""
+    figs = []
+    for it in items:
+        w, h = it.get("wh", (2400, 1800))
+        cap = f'<figcaption>{it["caption"]}</figcaption>' if it.get("caption") else ""
+        figs.append(f'<figure class="cfig"><img src="{photo_src(it["img"], 1280)}" '
+                    f'srcset="{photo_srcset(it["img"])}" sizes="(max-width:760px) 92vw, 46vw" '
+                    f'width="{w}" height="{h}" alt="{html.escape(it["alt"], quote=True)}" '
+                    f'loading="lazy" decoding="async">{cap}</figure>')
+    pair = " cphotos-pair" if len(figs) > 1 else ""
+    return f'\n    <div class="cphotos{pair}">' + "".join(figs) + "</div>"
+
+
 def render_life(c):
     L = c["life"]
     reasons = "\n".join(f'      <li><strong>{t}</strong> {d}</li>' for t, d in L["reasons"])
     return f'''    <h2>Life at {c["name"]}</h2>
-    <p class="lead">{L["lead"]}</p>
+    <p class="lead">{L["lead"]}</p>{render_photos(L.get("photos"))}
     <h3 class="life-sub">Why buyers choose {c["name"]}</h3>
     <ul class="reasons">
 {reasons}
@@ -545,14 +572,18 @@ def render_sales_summary(c, st):
         return ""
     n = c["name"]
     parts = []
-    if st["t12"]:
-        parts.append(f'In the last 12 months, {len(st["t12"])} {n} home{"s" if len(st["t12"]) != 1 else ""} sold, '
-                     f'at a median of {money(st["t12_median"])}' + (f' ({money(st["t12_psf"])}/sq ft)' if st["t12_psf"] else '') + '.')
-    else:
-        parts.append(f'No {n} homes sold in the last 12 months.')
     p12 = [r["close_price"] for r in st["t12"]]
-    if p12:
+    # A median and a range of one sale read like statistics and are not: in a small community a
+    # year often holds one sale or none, so say which it is.
+    if len(st["t12"]) == 1:
+        parts.append(f'One {n} home sold in the last 12 months, at {money(p12[0])}'
+                     + (f' ({money(st["t12_psf"])}/sq ft)' if st["t12_psf"] else '') + '.')
+    elif st["t12"]:
+        parts.append(f'In the last 12 months, {len(st["t12"])} {n} homes sold, '
+                     f'at a median of {money(st["t12_median"])}' + (f' ({money(st["t12_psf"])}/sq ft)' if st["t12_psf"] else '') + '.')
         parts.append(f'They sold for between {money(min(p12))} and {money(max(p12))}.')
+    else:
+        parts.append(f'No {n} home sold in the last 12 months. The sales below go back five years.')
     if st["latest"]:
         r = st["latest"]
         desc = f'{r.get("beds_total")}-bedroom' + (f', {r["living_area"]:,} sq ft' if r.get("living_area") else "")
@@ -745,7 +776,8 @@ def build(slug):
         "contact_lead": c["contact_lead"], "jsonld_html": render_jsonld(c),
         "hero_img_html": (f'  <img class="page-hero-img" src="{c["hero"]["img"]}" alt="{html.escape(c["hero"]["alt"], quote=True)}" width="1200" height="800" fetchpriority="high">\n'
                           if c["hero"].get("img") else ""),
-        "og_image_html": (f'<meta property="og:image" content="{SITE}{c["hero"]["img"]}">\n' if c["hero"].get("img") else ""),
+        "og_image_html": (f'<meta property="og:image" content="{c["hero"]["img"] if c["hero"]["img"].startswith("http") else SITE + c["hero"]["img"]}">\n'
+                          if c["hero"].get("img") else ""),
         "sales_summary_html": render_sales_summary(c, st),
         "sold_static_html": render_sold_static(rows or []),
         "seller_html": render_seller(c, st),
