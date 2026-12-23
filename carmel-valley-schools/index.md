@@ -6,7 +6,7 @@ Source page: https://www.carmelvalleyhomesforsale.com/carmel-valley-schools/
 
 ## Carmel Valley Schools Homes by school area
 
-11 elementary schools · 116 neighborhoods
+11 elementary schools · 117 neighborhoods
 
 ## Carmel Valley Schools
 
@@ -49,7 +49,7 @@ Elementary areas from the Del Mar Union School District map and the Solana Beach
 | Carmel Del Mar Elementary | 6 | $2.15M | 10 |
 | Bayshore, Cantamar, Creek Park, Pines, Seabridge, Verona |  |  |  |
 | Solana Beach School District |  |  |  |
-| Solana Ranch Elementary | 10 | $2.2M | 17 |
+| Solana Ranch Elementary | 11 | $2.2M | 17 |
 | Almeria, Arabella, Brightwater, Hampton Lane, Manzanita Trail, Olvera, Portico, Santa Barbara, and more |  |  |  |
 | Solana Highlands Elementary | 17 | $2.69M | 29 |
 | 4x4 Construction, Alta Mar, Del Mar Summit, Derby Point, Heights, Lexington Summit, Mayfield, Promontory, and more |  |  |  |
@@ -61,11 +61,11 @@ Elementary areas from the Del Mar Union School District map and the Solana Beach
 | Carmel Valley Middle | 107 | $2.6M | 174 |
 | 4x4 Construction, Almeria, Alta Del Mar, Alta Mar, Amador, Arabella, Bayshore, Belmont, and more |  |  |  |
 | Earl Warren Middle | 13 | $3.59M | 22 |
-| Alta Del Mar-Coastal, Artesana, Brightwater, Carmel, Olvera, Palomar, Rancho Pacifica, Senterra, and more |  |  |  |
-| Pacific Trails Middle | 54 | $2.8M | 69 |
+| Alta Del Mar-Coastal, Artesana, Carmel, Olvera, Palomar, Rancho Pacifica, Senterra, Stallions Crossing, and more |  |  |  |
+| Pacific Trails Middle | 55 | $2.8M | 69 |
 | Almeria, Amador, Arabella, Artesana, Bordeaux, Bougainvillea, Brightwater, Canterra, and more |  |  |  |
 | High school |  |  |  |
-| Torrey Pines High | 118 | $2.64M | 196 |
+| Torrey Pines High | 119 | $2.64M | 196 |
 | 4x4 Construction, Almeria, Alta Del Mar, Alta Del Mar-Coastal, Alta Mar, Amador, Arabella, Artesana, and more |  |  |  |
 
 Single-family homes inside each attendance boundary. Confirm any address with [Del Mar Union School District](https://www.dmusd.org/Page/191) or the [Solana Beach SD locator](https://www.schoolsitelocator.com/apps/solanabeach/).

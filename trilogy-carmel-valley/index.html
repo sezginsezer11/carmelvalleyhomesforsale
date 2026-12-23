@@ -687,6 +687,13 @@
 
 <link rel="stylesheet" href="/assets/rs-embed.css?v=3">
 <script src="/assets/rs-embed.js?v=3" defer></script>
+<style id="bn-style">
+  @media(max-width:760px){
+    .bottom-nav a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+      gap:2px;padding:5px 1px;color:var(--label,#5b6470);font:600 9.5px/1.1 var(--sans,system-ui);text-align:center;white-space:nowrap}
+    .bottom-nav .is-here{color:var(--lake,#0b5c8c)}
+  }
+</style>
 <style id="tn-style">
   .primary-nav .dd{position:relative;display:flex;align-items:center}
   .dd-top{display:flex;align-items:center}
@@ -713,19 +720,21 @@
     .primary-nav .dd-panel a{padding:13px 28px 13px 44px;font-size:14px;white-space:normal;border-bottom:1px solid var(--mist);border-radius:0;margin:0}
   }
 </style>
+<link rel="stylesheet" id="theme-css" href="/assets/theme.css?v=6">
 </head>
 <body>
+<a class="skip-link" id="a11y-skip" href="#main">Skip to content</a>
 
 <!-- ============ PRIMARY NAVIGATION ============ -->
 <header class="masthead">
   <div class="wrap">
     <a href="/" class="brand">
       <span class="b-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5h4v5"/></svg></span>
-      <span class="b-text"><span class="b-name">Carmel Valley Homes</span><span class="b-sub">Single-family &middot; San Diego 92130</span></span>
+      <span class="b-text"><span class="b-name">Carmel Valley Homes</span><span class="b-sub">Sez Sezer &middot; Keller Williams</span></span>
     </a>
     <nav class="primary-nav" id="pnav" aria-label="Main menu">
       <div class="dd"><div class="dd-top"><a href="/">Homes for Sale</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd1" aria-label="Show homes for sale pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd1"><a href="/" class="dd-all">All single-family homes</a><a href="/carmel-country-highlands-homes-for-sale/">Carmel Country Highlands</a><a href="/del-mar-mesa-homes-for-sale/">Del Mar Mesa</a><a href="/north-of-del-mar-heights-road-homes-for-sale/">North of Del Mar Heights Road</a><a href="/pacific-highlands-ranch-homes-for-sale/">Pacific Highlands Ranch</a><a href="/south-of-del-mar-heights-road-homes-for-sale/">South of Del Mar Heights Road</a><a href="/torrey-highlands-homes-for-sale/">Torrey Highlands</a><a href="/torrey-hills-homes-for-sale/">Torrey Hills</a><a href="/carmel-valley-luxury-homes-for-sale/">Luxury homes $3M+</a></div></div>
-      <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/">Lexington</a><a href="/palacio-del-mar-carmel-valley/">Palacio Del Mar</a><a href="/santa-fe-summit-carmel-valley/">Santa Fe Summit</a><a href="/trilogy-carmel-valley/">Trilogy</a></div></div>
+      <div class="dd"><div class="dd-top"><a href="/carmel-valley-neighborhoods/">Neighborhoods</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2" aria-label="Show neighborhoods pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd2"><a href="/carmel-valley-neighborhoods/" class="dd-all">Neighborhoods map</a><a href="/lexington-carmel-valley-homes-for-sale/">Lexington</a><a href="/palacio-del-mar-carmel-valley/">Palacio Del Mar</a><a href="/santa-fe-summit-carmel-valley/">Santa Fe Summit</a><a href="/trilogy-carmel-valley/" aria-current="page">Trilogy</a></div></div>
       <div class="dd"><div class="dd-top"><a href="/carmel-valley-schools/">Homes by School</a><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd3" aria-label="Show homes by school pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="dd-panel" id="dd3"><a href="/carmel-valley-schools/" class="dd-all">Schools map</a><a href="/sage-canyon-elementary-homes-for-sale/">Sage Canyon Elementary area</a><a href="/pacific-sky-elementary-homes-for-sale/">Pacific Sky Elementary area</a><a href="/ocean-air-elementary-homes-for-sale/">Ocean Air Elementary area</a><a href="/ashley-falls-elementary-homes-for-sale/">Ashley Falls Elementary area</a><a href="/sycamore-ridge-elementary-homes-for-sale/">Sycamore Ridge Elementary area</a><a href="/torrey-hills-elementary-homes-for-sale/">Torrey Hills Elementary area</a></div></div>
       <a href="#contact" class="nav-cta">Contact</a>
       <div class="nav-group">
@@ -748,6 +757,7 @@
     </nav>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <!-- ============ BREADCRUMB ============ -->
 <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -1100,7 +1110,7 @@
     <div class="px-panel" role="tabpanel" id="px-sold" aria-labelledby="tab-sold" hidden>
       <p class="px-intro">The most recent closed sales, grouped by bedroom count.</p>
       <div id="soldWrap">
-        <div id="soldState"><div class="sold-group"><div class="sold-group-head"><h3>2 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">11247 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,871</td><td class="num">1998</td><td class="price">$1,600,667</td><td class="num">Apr 8, 2026</td></tr><tr><td class="addr">11377 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,410</td><td class="num">1999</td><td class="price">$1,400,000</td><td class="num">Jul 31, 2025</td></tr><tr><td class="addr">11241 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,871</td><td class="num">1998</td><td class="price">$1,425,000</td><td class="num">Jun 20, 2025</td></tr><tr><td class="addr">11261 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,410</td><td class="num">1996</td><td class="price">$1,400,000</td><td class="num">Feb 7, 2024</td></tr><tr><td class="addr">11243 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,410</td><td class="num">1998</td><td class="price">$1,300,000</td><td class="num">Feb 2, 2024</td></tr><tr><td class="addr">11311 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,410</td><td class="num">1998</td><td class="price">$1,305,000</td><td class="num">Jul 15, 2022</td></tr><tr><td class="addr">11281 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,410</td><td class="num">1998</td><td class="price">$1,175,000</td><td class="num">Nov 15, 2021</td></tr><tr><td class="addr">11210 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,348</td><td class="num">1998</td><td class="price">$1,000,000</td><td class="num">Sep 2, 2021</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>3 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">11325 Carmel Creek Rd</td><td class="num">3 / 3</td><td class="num">1,871</td><td class="num">1998</td><td class="price">$1,500,000</td><td class="num">Nov 10, 2025</td></tr><tr><td class="addr">11280 Carmel Creek Rd</td><td class="num">3 / 3</td><td class="num">1,621</td><td class="num">1999</td><td class="price">$1,470,000</td><td class="num">Oct 10, 2025</td></tr><tr><td class="addr">11229 Carmel Creek 4</td><td class="num">3 / 3</td><td class="num">1,628</td><td class="num">1998</td><td class="price">$1,320,000</td><td class="num">Aug 28, 2025</td></tr><tr><td class="addr">11249 Carmel Creek Rd</td><td class="num">3 / 3</td><td class="num">1,410</td><td class="num">1998</td><td class="price">$1,535,000</td><td class="num">Dec 17, 2024</td></tr><tr><td class="addr">11203 Carmel Creek Rd 2</td><td class="num">3 / 3</td><td class="num">1,409</td><td class="num">1998</td><td class="price">$1,485,000</td><td class="num">Nov 7, 2024</td></tr><tr><td class="addr">11259 Carmel Creek Rd</td><td class="num">3 / 3</td><td class="num">1,818</td><td class="num">1999</td><td class="price">$1,480,000</td><td class="num">Sep 9, 2024</td></tr><tr><td class="addr">11373 Carmel Creek Rd</td><td class="num">3 / 3</td><td class="num">1,944</td><td class="num">1999</td><td class="price">$1,668,888</td><td class="num">Aug 22, 2024</td></tr><tr><td class="addr">11274 Carmel Creek Rd</td><td class="num">3 / 3</td><td class="num">1,409</td><td class="num">1999</td><td class="price">$1,320,000</td><td class="num">Mar 17, 2022</td></tr></tbody></table></div></div></div>
+        <div id="soldState"><div class="sold-group"><div class="sold-group-head"><h3>2 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">11247 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,871</td><td class="num">1998</td><td class="price">$1,600,667</td><td class="num">Apr 8, 2026</td></tr><tr><td class="addr">11377 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,410</td><td class="num">1999</td><td class="price">$1,400,000</td><td class="num">Jul 31, 2025</td></tr><tr><td class="addr">11241 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,871</td><td class="num">1998</td><td class="price">$1,425,000</td><td class="num">Jun 20, 2025</td></tr><tr><td class="addr">11261 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,410</td><td class="num">1996</td><td class="price">$1,400,000</td><td class="num">Feb 7, 2024</td></tr><tr><td class="addr">11243 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,410</td><td class="num">1998</td><td class="price">$1,300,000</td><td class="num">Feb 2, 2024</td></tr><tr><td class="addr">11311 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,410</td><td class="num">1998</td><td class="price">$1,305,000</td><td class="num">Jul 15, 2022</td></tr><tr><td class="addr">11281 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,410</td><td class="num">1998</td><td class="price">$1,175,000</td><td class="num">Nov 15, 2021</td></tr><tr><td class="addr">11210 Carmel Creek Rd</td><td class="num">2 / 3</td><td class="num">1,348</td><td class="num">1998</td><td class="price">$1,000,000</td><td class="num">Sep 2, 2021</td></tr></tbody></table></div></div><div class="sold-group"><div class="sold-group-head"><h3>3 Bedroom</h3><span class="cnt">8 most recent</span></div><div class="sold-table-wrap" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="sold-table"><thead><tr><th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th></tr></thead><tbody><tr><td class="addr">11325 Carmel Creek Rd</td><td class="num">3 / 3</td><td class="num">1,871</td><td class="num">1998</td><td class="price">$1,500,000</td><td class="num">Nov 10, 2025</td></tr><tr><td class="addr">11280 Carmel Creek Rd</td><td class="num">3 / 3</td><td class="num">1,621</td><td class="num">1999</td><td class="price">$1,470,000</td><td class="num">Oct 10, 2025</td></tr><tr><td class="addr">11229 Carmel Creek 4</td><td class="num">3 / 3</td><td class="num">1,628</td><td class="num">1998</td><td class="price">$1,320,000</td><td class="num">Aug 28, 2025</td></tr><tr><td class="addr">11249 Carmel Creek Rd</td><td class="num">3 / 3</td><td class="num">1,410</td><td class="num">1998</td><td class="price">$1,535,000</td><td class="num">Dec 17, 2024</td></tr><tr><td class="addr">11203 Carmel Creek Rd 2</td><td class="num">3 / 3</td><td class="num">1,409</td><td class="num">1998</td><td class="price">$1,485,000</td><td class="num">Nov 7, 2024</td></tr><tr><td class="addr">11259 Carmel Creek Rd</td><td class="num">3 / 3</td><td class="num">1,818</td><td class="num">1999</td><td class="price">$1,480,000</td><td class="num">Sep 9, 2024</td></tr><tr><td class="addr">11373 Carmel Creek Rd</td><td class="num">3 / 3</td><td class="num">1,944</td><td class="num">1999</td><td class="price">$1,668,888</td><td class="num">Aug 22, 2024</td></tr><tr><td class="addr">11274 Carmel Creek Rd</td><td class="num">3 / 3</td><td class="num">1,409</td><td class="num">1999</td><td class="price">$1,320,000</td><td class="num">Mar 17, 2022</td></tr></tbody></table></div></div></div>
       </div>
       <p class="sold-note" id="soldNote" style="display:none"></p>
     </div>
@@ -1351,7 +1361,7 @@
       var rows = allRows.toSorted(function(a,b){ return new Date(b.close_date) - new Date(a.close_date); });
 
       function tableFor(groupRows){
-        var html = '<div class="sold-table-wrap"><table class="sold-table"><thead><tr>' +
+        var html = '<div class="sold-table-wrap" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="sold-table"><thead><tr>' +
           '<th>Address</th><th>Beds / Baths</th><th>Sq Ft</th><th>Year Built</th><th>Sold Price</th><th>Close Date</th>' +
           '</tr></thead><tbody>';
         groupRows.forEach(function(r){
@@ -1464,7 +1474,7 @@
       var maxYrMedian = Math.max.apply(null, years.map(function(yr){ return median(byYear[yr].map(function(r){ return r.close_price; })); }));
 
       var tableHtml = '<p class="snap-caption">Price by Year, last 5 years (' + years[years.length - 1] + ' and ' + currentYear + ' are partial years)</p>' +
-        '<div class="hist-table-wrap"><table class="hist"><thead><tr>' +
+        '<div class="hist-table-wrap" tabindex="0" role="region" aria-label="Table (scrolls sideways)"><table class="hist"><thead><tr>' +
         '<th>Year</th><th>Median</th><th>Sales</th><th>$/Sq Ft</th><th>Avg. DOM</th>' +
         '</tr></thead><tbody>';
       years.toReversed().forEach(function(yr){
@@ -1617,6 +1627,8 @@
     </div>
   </div>
 </section>
+
+</main><!-- /main -->
 
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
@@ -1849,12 +1861,11 @@
 </script>
 
 <!-- ============ MOBILE BOTTOM NAV ============ -->
-<nav class="bottom-nav" aria-label="Jump to section">
-  <a href="#expand-map"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>Find Homes</a>
-  <a href="#glance"><svg viewBox="0 0 24 24"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-8h6v8"/></svg>Home Types</a>
-  <a href="#location"><svg viewBox="0 0 24 24"><path d="M12 21s7-7.1 7-12a7 7 0 0 0-14 0c0 4.9 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Location</a>
-  <a href="#similar"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Similar</a>
-  <a href="#faq"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.8-2.5 2-2.5 4"/><circle cx="12" cy="16.5" r=".6"/></svg>FAQ</a>
+<nav class="bottom-nav" aria-label="Site menu">
+  <a href="#expand-map"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5"/><circle cx="16" cy="16" r="3.2"/><path d="m18.4 18.4 2.6 2.6"/></svg>Homes for sale</a>
+  <a href="/carmel-valley-neighborhoods/"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Neighborhoods</a>
+  <a href="/carmel-valley-schools/"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>Schools</a>
+  <a href="#sold-data"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Home prices</a>
   <a href="#" class="bn-menu" onclick="event.preventDefault();window.__showMasthead&&window.__showMasthead();document.getElementById('pnav').classList.toggle('open')"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</a>
 </nav>
 <script>
@@ -1963,6 +1974,13 @@
   window.__showMasthead = function(){ setHidden(false); };
 })();
 </script>
+<script id="bn-script">
+(function(){var n=document.getElementById('pnav');if(!n)return;
+  function shut(){n.classList.remove('open');}
+  document.addEventListener('click',function(e){if(!n.classList.contains('open'))return;
+    if(e.target.closest('.bn-menu'))return;if(n.contains(e.target)&&!e.target.closest('a'))return;shut();},true);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});})();
+</script>
 <script id="tn-script">
 (function(){var dds=document.querySelectorAll('#pnav .dd');
   function shut(x){dds.forEach(function(d){if(d!==x){d.classList.remove('open');d.querySelector('.dd-btn').setAttribute('aria-expanded','false');}});}
@@ -1973,5 +1991,6 @@
   document.addEventListener('click',function(e){if(!e.target.closest('#pnav .dd'))shut(null);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut(null);});})();
 </script>
+<script id="theme-js">(function(){var h=document.querySelector(".masthead");if(!h)return;function f(){h.classList.toggle("scrolled",window.scrollY>8);}f();window.addEventListener("scroll",f,{passive:true});})();</script>
 </body>
 </html>

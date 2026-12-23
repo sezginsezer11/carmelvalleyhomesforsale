@@ -1,6 +1,6 @@
 # Pacific Highlands Ranch, Carmel Valley: Neighborhoods & Sold Prices
 
-> Pacific Highlands Ranch single-family homes in Carmel Valley: 12-month median $2.44M, 36 neighborhoods, sold prices, schools and a map.
+> Pacific Highlands Ranch single-family homes in Carmel Valley: 12-month median $2.44M, 37 neighborhoods, sold prices, schools and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/
 
@@ -18,7 +18,7 @@ By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2
 
 - **Median sale, last 12 mo:** $2.44M
 - **Sold, last 12 mo:** 50
-- **Neighborhoods:** 36
+- **Neighborhoods:** 37
 - **On market, last 12 mo:** 12 days
 
 ## Lots of homes, and the newest ones
@@ -141,6 +141,7 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 | Casabella Collection — built 2017 | — | — |
 | Alta Del Mar-Coastal | — | — |
 | Sandy Lane | — | — |
+| Watermark | — | — |
 
 ## Prices by home size
 

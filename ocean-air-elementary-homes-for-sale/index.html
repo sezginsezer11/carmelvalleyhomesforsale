@@ -85,6 +85,7 @@
   .page-hero-img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px;background:var(--mist)}
   /* Sez's own photographs of the place, at their own proportions */
   .cphotos{margin:26px 0 4px;display:grid;gap:16px}
+  .life-wrap .cphotos{grid-area:pics;margin-top:34px}
   .cphotos-pair{grid-template-columns:1fr 1fr}
   .cfig{margin:0}
   .cfig img{width:100%;height:auto;display:block;border-radius:14px;background:var(--mist)}
@@ -320,7 +321,7 @@
   .fit-list p{font-size:14px;color:var(--label);margin:0;line-height:1.55}
   @media(max-width:860px){.fit-cols{grid-template-columns:1fr;gap:12px}}
   @media(min-width:861px){
-    .life-wrap{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;grid-template-areas:"h sub" "lead list";align-items:start}
+    .life-wrap{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;grid-template-areas:"h sub" "lead list" "pics pics";align-items:start}
     .life-wrap h2{grid-area:h}
     .life-wrap .lead{grid-area:lead}
     .life-wrap .life-sub{grid-area:sub;margin-top:10px!important}
