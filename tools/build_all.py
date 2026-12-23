@@ -13,7 +13,8 @@ import sys
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 ORDER = ["build_communities", "build_communities_hub", "build_school", "build_schools_hub", "build_area",
-         "build_luxury", "build_home", "build_legal", "build_llm_files"]  # llm files last: menus, .md copies, sitemap
+         "build_luxury", "build_home", "build_legal", "build_llm_files",  # llm files: menus, .md copies, sitemap
+         "check_urls"]  # last: every address the site gives for itself must be https://www
 
 for step in ORDER:
     print(f"== {step}")
