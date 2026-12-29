@@ -21,7 +21,7 @@ By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2
 
 With 45 single-family sales in the last 12 months, buyers have a lot to choose from, across a wide range of sizes. Three, four and five bedrooms all sell in good numbers, from about 2,000 to 4,100 sq ft.
 
-That range shows in prices. The median was $2,360,000, below the $2,608,400 Carmel Valley median, with sales from $1,490,000 for an original 1985 home in the Pines to $3,835,000 for a large late-1990s home. For buyers, this is often the best place to find a first Carmel Valley house; for move-up buyers, Sonoma, Amador and Private Collection have the larger plans.
+That range shows in prices. The median was $2,360,000, below the $2,617,500 Carmel Valley median, with sales from $1,490,000 for an original 1985 home in the Pines to $3,835,000 for a large late-1990s home. For buyers, this is often the best place to find a first Carmel Valley house; for move-up buyers, Sonoma, Amador and Private Collection have the larger plans.
 
 ## Parks, paths and shopping
 
@@ -101,7 +101,7 @@ This search shows all of 92130. Zoom the map to South of Del Mar Heights Road, o
 
 6 sales · about $799/sq ft · last sold $3.44M, Sep 2026
 
-45 single-family sales inside South of Del Mar Heights Road, last 12 months, as of December 23, 2026.
+45 single-family sales inside South of Del Mar Heights Road, last 12 months, as of December 28, 2026.
 
 ## Elementary schools
 

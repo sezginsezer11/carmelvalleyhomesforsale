@@ -1,0 +1,332 @@
+{
+  "slug": "sands",
+  "name": "Sands",
+  "path": "/sands-torrey-hills/",
+  "type": "sfr",
+  "parent_name": "Neighborhoods",
+  "parent_url": "/carmel-valley-neighborhoods/",
+  "api_community": "Sands",
+  "seo": {
+    "title": "Sands Torrey Hills Homes for Sale | Sez Sezer",
+    "description": "Sands homes for sale in Torrey Hills, San Diego: listings, Quick Facts, schools and recent sales from Sez Sezer, Keller Williams Realty.",
+    "jsonld_description": "Sands, 107 single-family homes built 1998–2000 in Torrey Hills, Carmel Valley, San Diego. Four sold in the last 12 months, at a median of $1.93M."
+  },
+  "geo": {
+    "lat": 32.921335,
+    "lng": -117.223824
+  },
+  "boundary": [
+    [
+      [
+        32.92247,
+        -117.22484
+      ],
+      [
+        32.92189,
+        -117.22584
+      ],
+      [
+        32.92123,
+        -117.22675
+      ],
+      [
+        32.92068,
+        -117.22583
+      ],
+      [
+        32.92035,
+        -117.22497
+      ],
+      [
+        32.92012,
+        -117.22374
+      ],
+      [
+        32.92013,
+        -117.22256
+      ],
+      [
+        32.92031,
+        -117.22158
+      ],
+      [
+        32.92178,
+        -117.22177
+      ],
+      [
+        32.92168,
+        -117.22205
+      ],
+      [
+        32.92151,
+        -117.22244
+      ],
+      [
+        32.92145,
+        -117.2228
+      ],
+      [
+        32.92148,
+        -117.22324
+      ],
+      [
+        32.9215,
+        -117.22338
+      ],
+      [
+        32.92166,
+        -117.2239
+      ],
+      [
+        32.92199,
+        -117.22447
+      ],
+      [
+        32.92247,
+        -117.22484
+      ]
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Torrey Hills &middot; Single-family",
+    "h1": "Sands Homes for Sale in Torrey Hills",
+    "lead": "107 single-family homes built 1998&ndash;2000 on Calle Isabelino, Calle Mar de Ballenas and Corte Isabelino, in the Ocean Air Elementary area. Mostly four-bedroom houses a little over 2,000 sq ft, and about three a year change hands.",
+    "img": "https://photos.liveincarmelvalley.com/cdn-cgi/image/width=1600,format=auto,quality=78,metadata=keep/torrey-hills/the-sands/the-sands-torrey-hills-05.jpg",
+    "alt": "A street of two-story homes in Sands, Torrey Hills, with sidewalks and mature trees"
+  },
+  "facts": [
+    {
+      "icon": "price",
+      "value": "$1.84M&ndash;$2.22M",
+      "label": "Sold, last 12 mo"
+    },
+    {
+      "icon": "price",
+      "value": "$1.93M",
+      "label": "Median, last 12 mo"
+    },
+    {
+      "icon": "units",
+      "value": "107",
+      "label": "Homes"
+    },
+    {
+      "icon": "built",
+      "value": "1998&ndash;2000",
+      "label": "Built"
+    },
+    {
+      "icon": "sqft",
+      "value": "1,954&ndash;2,806",
+      "label": "Sq ft sold"
+    },
+    {
+      "icon": "time",
+      "value": "15 days",
+      "label": "On market, last 12 mo"
+    }
+  ],
+  "location_intro": "Sands is in <a href=\"/torrey-hills-homes-for-sale/\">Torrey Hills</a>, on three streets: Calle Isabelino, Calle Mar de Ballenas and Corte Isabelino. Trilogy and Sansonnet are next door, and Sea Country, Torrey Point, Coves and Greenbriar are all within about a tenth of a mile.",
+  "schools": [
+    {
+      "level": "Elementary",
+      "name": "Ocean Air Elementary",
+      "district": "Del Mar Union School District"
+    },
+    {
+      "level": "Middle School",
+      "name": "Depends on the address",
+      "district": "San Dieguito Union High School District"
+    },
+    {
+      "level": "High School",
+      "name": "Torrey Pines High",
+      "district": "San Dieguito Union High School District (Canyon Crest Academy and San Dieguito Academy by lottery)"
+    }
+  ],
+  "nearby": [
+    [
+      "Trilogy",
+      "next door"
+    ],
+    [
+      "Sansonnet",
+      "next door"
+    ],
+    [
+      "Sea Country",
+      "next door"
+    ],
+    [
+      "Torrey Point",
+      "next door"
+    ],
+    [
+      "Coves",
+      "next door"
+    ],
+    [
+      "Greenbriar",
+      "0.1 mi"
+    ]
+  ],
+  "glance": {
+    "mode": "auto",
+    "h2": "",
+    "lede": "",
+    "cards": [],
+    "ratio": ""
+  },
+  "life": {
+    "lead": "Sands is 107 detached houses built between 1998 and 2000 on three streets off the top of Torrey Hills. The homes that have sold here ran 1,954 to 2,806 sq ft, most of them three or four bedrooms at 2,182 or 2,286 sq ft, on lots with a median near 4,200 sq ft. The monument at the entrance reads The Sands, and the entrance is open — no gate.",
+    "photos": [
+      {
+        "img": "torrey-hills/the-sands/the-sands-torrey-hills-01.jpg",
+        "wh": [
+          2400,
+          1800
+        ],
+        "alt": "A low stucco monument sign reading The Sands on a planted bank at the edge of the community",
+        "caption": "The monument at the entrance, in October."
+      },
+      {
+        "img": "torrey-hills/the-sands/the-sands-torrey-hills-04.jpg",
+        "wh": [
+          2400,
+          1800
+        ],
+        "alt": "The street-corner entrance to Sands, with the community monument on the bank behind the sidewalk and a stop sign at the curb",
+        "caption": "No gate: the entrance is an ordinary street corner."
+      }
+    ],
+    "reasons": [
+      [
+        "Four bedrooms without a Carmel Valley price.",
+        "Fifteen of the twenty-six recorded sales were four-bedroom homes. Over the last twelve months Sands ran $1.84M to $2.22M at a median of $1.93M, against $2.62M for Carmel Valley houses as a whole."
+      ],
+      [
+        "Dues of $26 to $28 a month.",
+        "Every Sands home sold since April 2024 reported HOA dues in that range — a fraction of what most Carmel Valley communities charge. What the dues cover is not in the sales data, so ask for the HOA budget."
+      ],
+      [
+        "Three floor plans, all two stories.",
+        "The original sales release offered plans of about 1,883, 2,025&ndash;2,182 and 2,229 sq ft. Homes have since sold as large as 2,806 sq ft, so check the plan and any additions on the one you are looking at."
+      ],
+      [
+        "School area.",
+        "Homes here are in the <a href=\"/ocean-air-elementary-homes-for-sale/\">Ocean Air Elementary</a> attendance area, and Torrey Pines High for high school."
+      ],
+      [
+        "They don&rsquo;t sit.",
+        "Twelve homes have sold in the last five years and the median one went into escrow in about a week. Four came up in the last twelve months, a busier year than usual."
+      ]
+    ]
+  },
+  "floor_plans": {
+    "h2": "Sands Floor Plans",
+    "intro": "Sands was released with three two-story plans, of about 1,883, 2,025&ndash;2,182 and 2,229 sq ft. Homes have sold on the MLS between 1,954 and 2,806 sq ft, so some are larger than any plan on the sheets — additions and remodels since 2000, or plans the sheets do not cover.",
+    "note": "<strong>Estimates only.</strong> Sizes and bedroom counts are read from the original builder plan sheets in the Cal Title floor-plan library, not measured from the homes, and the bedroom count is the most each plan allowed. Bathroom counts aren&rsquo;t listed because they haven&rsquo;t been confirmed. Check the listing for the home you&rsquo;re considering.",
+    "plans": [
+      {
+        "plan": "Plan 1",
+        "beds": 3,
+        "sqft_min": 1883,
+        "sqft_max": 1883,
+        "stories": 2
+      },
+      {
+        "plan": "Plan 2",
+        "beds": 4,
+        "sqft_min": 2025,
+        "sqft_max": 2182,
+        "stories": 2
+      },
+      {
+        "plan": "Plan 3",
+        "beds": 3,
+        "sqft_min": 2229,
+        "sqft_max": 2229,
+        "stories": 2
+      }
+    ]
+  },
+  "similar": {
+    "auto": true,
+    "h2": "Neighborhoods Near Sands",
+    "intro": "Worth comparing if you like where Sands sits.",
+    "cards": []
+  },
+  "fit": {
+    "good": [
+      [
+        "Buyers who want four bedrooms in Torrey Hills",
+        "Fifteen of the twenty-six recorded sales were four-bedroom homes, at a 12-month median of $1.93M against $2.62M for Carmel Valley houses as a whole."
+      ],
+      [
+        "Families in the Ocean Air area",
+        "Ocean Air Elementary for elementary, Torrey Pines High for high school."
+      ],
+      [
+        "Buyers who don&rsquo;t want big dues",
+        "Every home sold since April 2024 reported HOA dues of $26 to $28 a month."
+      ]
+    ],
+    "weigh": [
+      [
+        "Only about three a year come up",
+        "Twelve sales in five years, and the median home went into escrow in about a week. Be ready before you tour."
+      ],
+      [
+        "Small lots",
+        "The homes sold in the last five years sat on lots with a median near 4,200 sq ft, against about 7,000 sq ft for Carmel Valley houses generally."
+      ],
+      [
+        "The homes are twenty-five years old or more",
+        "Built 1998 to 2000. Check roofs, windows and HVAC, and budget for updates in homes that haven&rsquo;t been remodeled."
+      ],
+      [
+        "Mello-Roos on the tax bill",
+        "Recent sales reported roughly $1,744 to $2,191 a year, and the amount differs by home."
+      ]
+    ]
+  },
+  "faq_h2": "Sands Homes: Common Questions",
+  "faq": [
+    {
+      "q": "How much do homes in Sands cost?",
+      "a": "<p>Four homes sold in the last twelve months, between $1,840,000 and $2,220,000, at a median of $1,932,500. Over five years, twelve sales ran $1,580,000 to $2,250,000, at the same $1,932,500 median. The most recent closed in November 2026 at $1,865,000, a three-bedroom of 2,167 sq ft. The price cards and the price history on this page break that down by home size.</p>"
+    },
+    {
+      "q": "How many homes are in Sands, and when were they built?",
+      "a": "<p>107 detached single-family houses, built between 1998 and 2000. Of the twenty-six recorded sales, fifteen were four-bedroom homes and eleven were three-bedroom, and the two most common sizes are 2,182 and 2,286 sq ft.</p>"
+    },
+    {
+      "q": "Is Sands gated, and what are the dues?",
+      "a": "<p>No, it is not gated: the entrance is an ordinary street corner with the community monument on the bank beside the sidewalk. The ten homes sold between April 2024 and November 2026 all reported HOA dues of $26 to $28 a month. What the dues cover is not recorded in the sales data, so ask for the HOA budget and the CC&amp;Rs on any home you are serious about.</p>"
+    },
+    {
+      "q": "How much is Mello-Roos in Sands?",
+      "a": "<p>Nine of the ten homes sold between April 2024 and November 2026 reported a Mello-Roos assessment of about $1,744 to $2,191 a year on the property tax bill, most of them right at $1,744. The tenth listed none, which may mean the figure was left blank rather than that the home has no assessment. The amount differs by home, so check the tax bill for the one you are buying.</p>"
+    },
+    {
+      "q": "What school area is Sands in?",
+      "a": "<p>The Del Mar Union School District attendance map puts Sands in the Ocean Air Elementary area &mdash; every point on its boundary and every home that has sold here falls inside it. Torrey Pines High serves it for high school, with Canyon Crest Academy and San Dieguito Academy by lottery. Middle school depends on the address. Check the address in the district&rsquo;s own school locator before you buy.</p>"
+    },
+    {
+      "q": "How often do homes come up in Sands?",
+      "a": "<p>About three a year: twelve single-family sales in the last five years, twenty-six since May 2018. Four came up in the last twelve months, which is busier than usual, and over five years the median home went into escrow in about a week. It is worth being on an alert rather than watching for a sign.</p>"
+    }
+  ],
+  "contact_lead": "Thinking about Sands? Only a handful come up each year and the median one over the last five years was in escrow in about a week, so the useful thing is a call before the sign goes up. Tell me which plan and which street you want and I&rsquo;ll watch for it.",
+  "hoa": {
+    "status": "yes",
+    "fee_low": 26,
+    "fee_high": 28,
+    "mello": "yes",
+    "source": "amounts reported by the ten Sands homes sold between April 2024 and November 2026",
+    "intro": "What Sands owners reported paying each month in HOA dues.",
+    "note": "The ten homes sold between April 2024 and November 2026 all reported dues of $26 to $28 a month, which is low for Carmel Valley. What the dues cover is not recorded in the sales data, so ask for the HOA budget and the CC&amp;Rs on any home you are serious about.",
+    "mello_note": "Nine of those ten sales also reported Mello-Roos of about $1,744 to $2,191 a year, billed on the property tax bill; the tenth listed none, which may mean the figure was left blank. The amount differs by home, so check the bill for the one you are buying."
+  },
+  "publish_on": "2026-12-26"
+}

@@ -22,6 +22,7 @@ The single-family neighborhoods inside the Ocean Air Elementary attendance bound
 
 ### Torrey Hills9
 
+- [Guide to Sands →](https://www.carmelvalleyhomesforsale.com/sands-torrey-hills/)
 - [Guide to Trilogy →](https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/)
 
 [Torrey Hills area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
@@ -37,7 +38,7 @@ Dashed line: the Ocean Air Elementary attendance boundary from the Del Mar Union
 
 The bulk of recent sales came from Torrey Hills tracts such as Trilogy, Sands, Torrey Woods Estates, Sansonnet and Greenbriar, along with Derby Hill. The typical home sold in the last year had about 2,900 sq ft and four bedrooms on a lot of roughly 7,000 sq ft.
 
-Over the last 12 months, 18 houses sold here at a median of $2,723,000, against $2,608,400 for Carmel Valley as a whole. The range ran from $1,600,667 to $4,800,000, with the top sales coming from the few larger homes on bigger lots.
+Over the last 12 months, 18 houses sold here at a median of $2,723,000, against $2,617,500 for Carmel Valley as a whole. The range ran from $1,600,667 to $4,800,000, with the top sales coming from the few larger homes on bigger lots.
 
 ## Parks, shopping and getting around
 
@@ -61,7 +62,7 @@ This search shows all of 92130. Ask me which listings are inside the Ocean Air b
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| Sands | 4 | $1.84M–$2.22M |
+| [Sands](https://www.carmelvalleyhomesforsale.com/sands-torrey-hills/) | 4 | $1.84M–$2.22M |
 | Gables | 2 | $2.7M–$2.83M |
 | Monte Claire | 2 | $2.97M–$3.14M |
 | Sansonnet | 2 | $2.56M–$2.96M |
@@ -87,7 +88,7 @@ From where homes sold in the last 12 months. 2 more sales had no neighborhood na
 
 7 sales · about $855/sq ft · last sold $2.97M, Oct 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 23, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 28, 2026.
 
 ## Recently sold in the Ocean Air area
 
@@ -101,8 +102,8 @@ What single-family homes inside the boundary sold for in the last 12 months. As 
 | 4511 Calle Mar De Armonia — Coves | 4 / 3 | 2,244 | $2,095,000 | Aug 28, 2026 |
 | 4308 Calle Mar De Ballenas — Sands | 3 / 3 | 2,177 | $1,840,000 | Aug 24, 2026 |
 | 4200 Shorepointe Way — Sansonnet | 4 / 4 | 3,055 | $2,960,000 | Jul 6, 2026 |
-| 3811 Via Del Mar | 4 / 2 | 3,600 | $4,800,000 | Jun 12, 2026 |
 | 4443 Shorepointe Way — Sansonnet | 5 / 4 | 2,980 | $2,560,000 | Jun 12, 2026 |
+| 3811 Via Del Mar | 4 / 2 | 3,600 | $4,800,000 | Jun 12, 2026 |
 
 ## School path
 

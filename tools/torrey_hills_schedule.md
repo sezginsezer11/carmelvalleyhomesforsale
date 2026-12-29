@@ -61,6 +61,7 @@ history below it.
 | Date | Neighborhood | URL | Notes |
 |---|---|---|---|
 | 2026-12-23 | Trilogy | /trilogy-carmel-valley/ | 189 homes, gated, 1996–1999, pool and spa. Three phases and their address ranges taken from the directory board inside the gate in Sez's own photograph. Builder name left off: only other agents' sites give one. |
+| 2026-12-26 | Sands | /sands-torrey-hills/ | Built 2026-12-28, two days late. 107 homes, not gated, 1998–2000, on Calle Isabelino, Calle Mar de Ballenas and Corte Isabelino. HOA $26–$28 a month and Mello-Roos about $1,744–$2,191 a year, from the ten sales since April 2024. Three two-story floor plans from the Cal Title sheets via content-brain, flagged as estimates: homes have sold at 2,806 sq ft, above the largest plan. The "The Sands" monument and the open, ungated entrance come from Sez's own photographs (GPS inside the boundary, 2026-10-18). What the HOA dues cover is not recorded anywhere, so the page does not say. |
 
 ## One thing to settle
 
@@ -69,3 +70,12 @@ of the 17: the area map has no boundary for it, so it never reaches the hub, and
 recorded under that community name. Worth asking him whether it is a Torrey Hills neighborhood
 in its own right, part of one of the 17, or outside the area. If it needs its own page the run
 goes to 2027-02-12.
+
+## The URL pattern
+
+The SEO plan gives every Torrey Hills community a `<name>-torrey-hills` URL (`/sands-torrey-hills/`,
+`/torrey-view-torrey-hills/`, and so on), and `-carmel-valley` only for communities outside the area.
+`make_neighborhood.py` used to hard-code `-carmel-valley` for everything, which is how page 1 shipped at
+`/trilogy-carmel-valley/` instead of the planned `/trilogy-torrey-hills/`. The script now follows the plan,
+so pages 2 to 17 draft at the right address. Trilogy was left where it is; moving it needs a redirect and
+is Sez's call.

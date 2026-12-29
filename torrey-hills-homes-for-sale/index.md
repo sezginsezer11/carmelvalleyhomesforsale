@@ -1,6 +1,6 @@
 # Torrey Hills Homes for Sale | Carmel Valley, San Diego 92130
 
-> Torrey Hills single-family homes in Carmel Valley: 12-month median $2.58M, 17 neighborhoods, sold prices, schools and a map.
+> Torrey Hills single-family homes in Carmel Valley: 12-month median $2.6M, 17 neighborhoods, sold prices, schools and a map.
 
 Source page: https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/
 
@@ -12,10 +12,10 @@ Torrey Hills sits on its own south of the SR-56, between Carmel Valley and Sorre
 
 By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2026
 
-- **Median sale, last 12 mo:** $2.58M
-- **Sold, last 12 mo:** 24
+- **Median sale, last 12 mo:** $2.6M
+- **Sold, last 12 mo:** 23
 - **Neighborhoods:** 17
-- **On market, last 12 mo:** 9 days
+- **On market, last 12 mo:** 8 days
 
 ## What daily life looks like in Torrey Hills
 
@@ -27,7 +27,7 @@ The location is the other draw. The I-5 and SR-56 junction is minutes away, whic
 
 ## The homes: what you get for the money
 
-Over the last 12 months, 24 houses in Torrey Hills sold, at a median of $2,580,000, close to the $2,608,400 median for Carmel Valley as a whole. You get less house than in the five-bedroom parts of Carmel Valley, but a newer build than most of the 1980s tracts, and a shorter drive to the I-5.
+Over the last 12 months, 23 houses in Torrey Hills sold, at a median of $2,600,000, close to the $2,617,500 median for Carmel Valley as a whole. You get less house than in the five-bedroom parts of Carmel Valley, but a newer build than most of the 1980s tracts, and a shorter drive to the I-5.
 
 The tracts were built close together in time, so floor plans repeat and comparable sales are easy to find. That helps both sides of a deal: buyers can check a price against a near-identical house down the street, and sellers can price with confidence. The flip side is that a home that has been remodeled needs to show it clearly, because the market will compare it to the original version of the same plan.
 
@@ -53,7 +53,7 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| Sands — 107 homes · built 1999–2000 | 4 | $1.84M–$2.22M |
+| [Sands](https://www.carmelvalleyhomesforsale.com/sands-torrey-hills/) — 107 homes · built 1999–2000 | 4 | $1.84M–$2.22M |
 | Torrey View — 121 homes · built 1997–1999 | 2 | $2.44M–$2.6M |
 | Torrey Woods Estates — 93 homes · built 2001–2003 | 2 | $2.75M–$2.84M |
 | Sansonnet — 183 homes · built 2000 | 2 | $2.56M–$2.96M |
@@ -66,9 +66,9 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 | Torrey Point — 81 homes · built 1999–2000 | 1 | $2.45M |
 | Coves — 108 homes · built 2000 | 1 | $2.1M |
 | La Strada — 69 homes · built 2002–2004 | 1 | $3.1M |
-| Vantage Point — 24 homes · built 2001–2003 | 1 | $2.3M |
 | Shores — 111 homes · built 1998–2000 | — | — |
 | Searidge — 57 homes · built 2001 | — | — |
+| Vantage Point — 24 homes · built 2001–2003 | — | — |
 | Sea Country — 53 homes · built 2000–2001 | — | — |
 
 ## Prices by home size
@@ -81,11 +81,11 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 
 ### 3,000–4,000 sq ft
 
-**$2.3M–$4.8M**
+**$2.7M–$4.8M**
 
-9 sales · about $804/sq ft · last sold $2.97M, Oct 2026
+8 sales · about $855/sq ft · last sold $2.97M, Oct 2026
 
-24 single-family sales inside Torrey Hills, last 12 months, as of December 23, 2026.
+23 single-family sales inside Torrey Hills, last 12 months, as of December 28, 2026.
 
 ## Elementary schools
 
@@ -113,7 +113,7 @@ Share of the last 5 years of sales inside each attendance area. High school is T
 
 ### What do houses in Torrey Hills sell for?
 
-In the last 12 months, 24 single-family homes in Torrey Hills sold, at a median of $2,580,000 and about $870 per square foot. The lowest sale was $1,600,667 and the highest $4,800,000.
+In the last 12 months, 23 single-family homes in Torrey Hills sold, at a median of $2,600,000 and about $872 per square foot. The lowest sale was $1,600,667 and the highest $4,800,000.
 
 ### Is Torrey Hills the same as Torrey Highlands?
 
@@ -125,7 +125,7 @@ Either Ocean Air Elementary or Torrey Hills Elementary, both in the Del Mar Unio
 
 ### How quickly do Torrey Hills homes sell?
 
-The median home in the last 12 months went under contract in 9 days. Well-priced four-bedroom homes in the popular tracts often go faster.
+The median home in the last 12 months went under contract in 8 days. Well-priced four-bedroom homes in the popular tracts often go faster.
 
 ### Do Torrey Hills homes have HOA fees or Mello-Roos?
 

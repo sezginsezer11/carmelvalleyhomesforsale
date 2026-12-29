@@ -1,6 +1,6 @@
 # Carmel Valley Homes for Sale | Single-Family Houses, San Diego 92130
 
-> Single-family homes for sale in Carmel Valley, San Diego 92130. Median $2.61M over the last 12 months. Search by price, neighborhood and school area.
+> Single-family homes for sale in Carmel Valley, San Diego 92130. Median $2.62M over the last 12 months. Search by price, neighborhood and school area.
 
 Source page: https://www.carmelvalleyhomesforsale.com/
 
@@ -88,11 +88,11 @@ How the last 12 months of single-family sales break down by price. Most homes se
 
 ## Carmel Valley houses, last 12 months
 
-$2.61M
+$2.62M
 
 Median sale price
 
-208
+206
 
 Homes sold
 
@@ -104,7 +104,7 @@ Median per sq ft
 
 Median on market
 
-Single-family closed sales, ZIP 92130, as of December 23, 2026.
+Single-family closed sales, ZIP 92130, as of December 28, 2026.
 
 ### Under $2M
 
@@ -114,9 +114,9 @@ Single-family closed sales, ZIP 92130, as of December 23, 2026.
 
 ### $2M to $3M
 
-114 sold
+112 sold
 
-55% of sales · median $2.37M
+54% of sales · median $2.39M
 
 ### $3M to $4M
 
@@ -141,11 +141,11 @@ Each part of Carmel Valley has its own age of homes, lot sizes and price range. 
 | Area | Sold, 12 mo | Median price |
 |---|---|---|
 | North of Del Mar Heights Road [Area guide →](https://www.carmelvalleyhomesforsale.com/north-of-del-mar-heights-road-homes-for-sale/) | 34 | $2.63M |
-| South of Del Mar Heights Road [Area guide →](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/) | 50 | $2.34M |
+| South of Del Mar Heights Road [Area guide →](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/) | 49 | $2.34M |
 | Carmel Country Highlands [Area guide →](https://www.carmelvalleyhomesforsale.com/carmel-country-highlands-homes-for-sale/) | 20 | $3.17M |
-| Pacific Highlands Ranch [Area guide →](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/) | 20 | $2.17M |
+| Pacific Highlands Ranch [Area guide →](https://www.carmelvalleyhomesforsale.com/pacific-highlands-ranch-homes-for-sale/) | 19 | $2.15M |
 | Torrey Highlands [Area guide →](https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/) | 4 | $2.08M |
-| Torrey Hills [Area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) | 22 | $2.53M |
+| Torrey Hills [Area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) | 21 | $2.56M |
 | Del Mar Mesa [Area guide →](https://www.carmelvalleyhomesforsale.com/del-mar-mesa-homes-for-sale/) | 9 | $4.28M |
 | Rancho Pacifica | 3 | $6.35M |
 
@@ -169,11 +169,11 @@ Every property type for sale in Carmel Valley in one search.
 
 ### What is the median price of a single-family home in Carmel Valley?
 
-$2,608,400, based on 208 single-family homes that closed in the last 12 months in ZIP 92130 (about $882 per square foot). Condos and townhomes are not included.
+$2,617,500, based on 206 single-family homes that closed in the last 12 months in ZIP 92130 (about $882 per square foot). Condos and townhomes are not included.
 
 ### Can you still buy a house in Carmel Valley for under $2 million?
 
-Yes, but there are few of them. 24 of 208 single-family sales in the last 12 months closed under $2M, mostly smaller or older homes and newer homes on compact lots. They tend to sell quickly, so set up alerts and be ready to act.
+Yes, but there are few of them. 24 of 206 single-family sales in the last 12 months closed under $2M, mostly smaller or older homes and newer homes on compact lots. They tend to sell quickly, so set up alerts and be ready to act.
 
 ### How fast do Carmel Valley houses sell?
 
@@ -181,7 +181,7 @@ The median single-family home sold in 9 days on market over the last 12 months. 
 
 ### Which part of Carmel Valley has the most home sales?
 
-South of Del Mar Heights Road had the most single-family sales in the last 12 months (50). Among areas with at least five sales, Del Mar Mesa had the highest median at $4,275,000.
+South of Del Mar Heights Road had the most single-family sales in the last 12 months (49). Among areas with at least five sales, Del Mar Mesa had the highest median at $4,275,000.
 
 ### Is this site for condos and townhomes too?
 

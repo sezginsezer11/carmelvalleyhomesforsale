@@ -21,7 +21,7 @@ By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2
 
 The median lot for homes sold here in the last five years was about 21,500 sq ft, roughly three times the Carmel Valley norm, and one in ten sat on well over an acre. Homes are large too, with a typical size near 5,600 sq ft and five or six bedrooms.
 
-That shows in the price. The 10 homes sold in the last 12 months had a median of $4,387,500, from $3,625,000 to $5,250,000, far above the $2,608,400 Carmel Valley median.
+That shows in the price. The 10 homes sold in the last 12 months had a median of $4,387,500, from $3,625,000 to $5,250,000, far above the $2,617,500 Carmel Valley median.
 
 ## A slower, more individual market
 
@@ -78,7 +78,7 @@ This search shows all of 92130. Zoom the map to Del Mar Mesa, or ask me for ever
 
 5 sales · about $742/sq ft · last sold $5.25M, Aug 2026
 
-10 single-family sales inside Del Mar Mesa, last 12 months, as of December 23, 2026.
+10 single-family sales inside Del Mar Mesa, last 12 months, as of December 28, 2026.
 
 ## Every community in Del Mar Mesa: HOA, sizes and last sale
 

@@ -38,6 +38,7 @@ Every single-family neighborhood in Carmel Valley, grouped by area. Open an area
 
 ### Torrey Hills17
 
+- [Guide to Sands →](https://www.carmelvalleyhomesforsale.com/sands-torrey-hills/)
 - [Guide to Trilogy →](https://www.carmelvalleyhomesforsale.com/trilogy-carmel-valley/)
 
 [Torrey Hills area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)

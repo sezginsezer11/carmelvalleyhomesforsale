@@ -34,7 +34,7 @@ Elementary areas from the Del Mar Union School District map and the Solana Beach
 | School | Neighborhoods | Median, 12 mo | Sold, 12 mo |
 |---|---|---|---|
 | Del Mar Union School District |  |  |  |
-| [Sage Canyon Elementary](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) | 16 | $3.1M | 37 |
+| [Sage Canyon Elementary](https://www.carmelvalleyhomesforsale.com/sage-canyon-elementary-homes-for-sale/) | 16 | $3.11M | 36 |
 | Alta Del Mar, Belmont, Breakers, Bridle Ridge, Carriage Run, Derby Hill, Lexington, Meadows Del Mar, and more |  |  |  |
 | [Pacific Sky Elementary](https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) | 13 | $2.18M | 16 |
 | Canterra, Casabella, Cassavia, Costa Del Sol, Costa Del Sol West, Elms, Ivy, Portofino, and more |  |  |  |
@@ -44,7 +44,7 @@ Elementary areas from the Del Mar Union School District map and the Solana Beach
 | Amador, Carmel Village, Estates, Huntington Heights, Palisades, Palma Del Mar, Private Collection, Promontory, and more |  |  |  |
 | [Sycamore Ridge Elementary](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) | 13 | $3.04M | 9 |
 | Arabella, Bordeaux, Bougainvillea, Del Mar Mesa Estates, Duck Pond Ranch, Hunt Club, Paso Fino, Soleil at Bordeaux, and more |  |  |  |
-| [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) | 8 | $2.47M | 6 |
+| [Torrey Hills Elementary](https://www.carmelvalleyhomesforsale.com/torrey-hills-elementary-homes-for-sale/) | 8 | $2.5M | 5 |
 | La Strada, Sea Country, Searidge, Shores, St. Augustine, Torrey Point, Torrey View, Vantage Point |  |  |  |
 | Carmel Del Mar Elementary | 6 | $2.15M | 10 |
 | Bayshore, Cantamar, Creek Park, Pines, Seabridge, Verona |  |  |  |
@@ -58,14 +58,14 @@ Elementary areas from the Del Mar Union School District map and the Solana Beach
 | Carmel Creek Elementary | 10 | $2.33M | 21 |
 | Bayshore, Cantamar, Carmel, Del Mar Bluffs, Del Mar Place, Granada, Heights, San Remo, and more |  |  |  |
 | Middle schools |  |  |  |
-| Carmel Valley Middle | 107 | $2.6M | 174 |
+| Carmel Valley Middle | 107 | $2.6M | 172 |
 | 4x4 Construction, Almeria, Alta Del Mar, Alta Mar, Amador, Arabella, Bayshore, Belmont, and more |  |  |  |
 | Earl Warren Middle | 13 | $3.59M | 22 |
 | Alta Del Mar-Coastal, Artesana, Carmel, Olvera, Palomar, Rancho Pacifica, Senterra, Stallions Crossing, and more |  |  |  |
 | Pacific Trails Middle | 55 | $2.8M | 69 |
 | Almeria, Amador, Arabella, Artesana, Bordeaux, Bougainvillea, Brightwater, Canterra, and more |  |  |  |
 | High school |  |  |  |
-| Torrey Pines High | 119 | $2.64M | 196 |
+| Torrey Pines High | 119 | $2.65M | 194 |
 | 4x4 Construction, Almeria, Alta Del Mar, Alta Del Mar-Coastal, Alta Mar, Amador, Arabella, Artesana, and more |  |  |  |
 
 Single-family homes inside each attendance boundary. Confirm any address with [Del Mar Union School District](https://www.dmusd.org/Page/191) or the [Solana Beach SD locator](https://www.schoolsitelocator.com/apps/solanabeach/).

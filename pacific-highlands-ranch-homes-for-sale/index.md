@@ -23,7 +23,7 @@ By Sez Sezer, Keller Williams Realty · DRE #01988197 · Reviewed December 14, 2
 
 ## Lots of homes, and the newest ones
 
-Plenty of homes come up here: 50 single-family sales in the last 12 months. The median was $2,437,500, a little below the $2,608,400 Carmel Valley median, because most homes are four-bedroom plans of about 3,000 sq ft on lots near 5,700 sq ft.
+Plenty of homes come up here: 50 single-family sales in the last 12 months. The median was $2,437,500, a little below the $2,617,500 Carmel Valley median, because most homes are four-bedroom plans of about 3,000 sq ft on lots near 5,700 sq ft.
 
 The range is wide. Older 2003 homes in Villa Andalucia and Costa Del Sol sold near the bottom at $1,550,000, while the newest large homes in Vista Santa Fe, built around 2019 and 2020 on lots of a third of an acre, reached $5,380,000.
 
@@ -114,7 +114,6 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 | Carmel — built 2018–2023 | 2 | $3.75M–$3.8M |
 | Cassavia — built 2017–2018 | 2 | $2.2M–$2.25M |
 | Verana — built 2015–2016 | 2 | $2.43M–$2.45M |
-| Brightwater — 77 homes · built 2012–2015 | 2 | $2.63M–$2.9M |
 | Hampton Lane — 118 homes · built 2012–2013 | 2 | $2.11M–$2.14M |
 | Olvera — built 2015–2018 | 2 | $3.37M–$3.45M |
 | Bordeaux — 106 homes · built 2003–2004 | 2 | $2.18M–$2.49M |
@@ -126,9 +125,11 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 | Elms — built 2015–2017 | 1 | $2.39M |
 | Soleil at Bordeaux — 163 homes · built 2004–2006 | 1 | $2.34M |
 | Canterra — built 2015–2016 | 1 | $1.76M |
+| Watermark — built 2013–2015 | 1 | $2.9M |
 | Costa Del Sol — 165 homes · built 2003–2004 | 1 | $1.69M |
 | Costa Del Sol West — built 2003 | 1 | $1.71M |
 | Manzanita Trail — 148 homes · built 2009–2011 | 1 | $2.2M |
+| Brightwater — 77 homes · built 2012 | 1 | $2.63M |
 | Artesana — built 2018 | 1 | $3.73M |
 | Villa Andalucia — built 2003 | 1 | $1.55M |
 | Santa Rosa — 124 homes · built 2005–2007 | — | — |
@@ -141,7 +142,6 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 | Casabella Collection — built 2017 | — | — |
 | Alta Del Mar-Coastal | — | — |
 | Sandy Lane | — | — |
-| Watermark | — | — |
 
 ## Prices by home size
 
@@ -169,13 +169,13 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 
 2 sales · about $1,059/sq ft · last sold $4.15M, Oct 2026
 
-50 single-family sales inside Pacific Highlands Ranch, last 12 months, as of December 23, 2026.
+50 single-family sales inside Pacific Highlands Ranch, last 12 months, as of December 28, 2026.
 
 ## Elementary schools
 
 - [Pacific Sky Elementary](https://www.carmelvalleyhomesforsale.com/pacific-sky-elementary-homes-for-sale/) — 32% of sales
 - [Sycamore Ridge Elementary](https://www.carmelvalleyhomesforsale.com/sycamore-ridge-elementary-homes-for-sale/) — 8% of sales
-- Other schools, mostly Solana Beach School District — 60% of sales
+- Other schools, mostly Solana Beach School District — 59% of sales
 
 Share of the last 5 years of sales inside each attendance area. High school is Torrey Pines High; Canyon Crest Academy and San Dieguito Academy by lottery. Confirm any address with [Del Mar Union](https://www.dmusd.org/Page/191), Solana Beach SD or [San Dieguito Union HSD](https://www.sduhsd.net/Our-District/About-Us-History/Boundaries-Map-/).
 

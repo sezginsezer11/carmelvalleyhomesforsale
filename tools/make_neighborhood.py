@@ -102,7 +102,8 @@ def draft(name, name_focus=False):
     homes = c.get("homes")
     yb_txt = (f"{min(yb)}&ndash;{max(yb)}" if max(yb) > min(yb) else str(min(yb))) if yb else None
     sq_txt = f"{min(sqft):,}&ndash;{max(sqft):,}" if sqft else None
-    path = f"/{slug(name)}-carmel-valley/"  # SEO plan pattern for community pages
+    # SEO plan slugs: Torrey Hills communities are "<name>-torrey-hills", the rest "<name>-carmel-valley"
+    path = f"/{slug(name)}-torrey-hills/" if c["sub"] == "th" else f"/{slug(name)}-carmel-valley/"
 
     facts = [{"icon": "price", "value": f"{short(min(p12))}&ndash;{short(max(p12))}", "label": "Sold, last 12 mo"}] if p12 else []
     if m12:

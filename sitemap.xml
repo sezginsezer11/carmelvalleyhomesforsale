@@ -115,6 +115,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.carmelvalleyhomesforsale.com/sands-torrey-hills/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.carmelvalleyhomesforsale.com/santa-fe-summit-carmel-valley/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -237,6 +243,12 @@
   <url>
     <loc>https://www.carmelvalleyhomesforsale.com/palacio-del-mar-carmel-valley/index.md</loc>
     <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.carmelvalleyhomesforsale.com/sands-torrey-hills/index.md</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>

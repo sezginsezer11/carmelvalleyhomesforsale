@@ -33,7 +33,7 @@ Live single-family listings in 92130. Set **Price Min** to $3,000,000 to see onl
 | [Torrey Hills](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/) — 17% of its sales | 4 | $3.1M–$4.8M |
 | [Torrey Highlands](https://www.carmelvalleyhomesforsale.com/torrey-highlands-homes-for-sale/) — 25% of its sales | 1 | $4.2M |
 
-Single-family sales of $3 million or more in the last 12 months, and their share of each area’s sales, as of December 23, 2026. 5 more were in parts of 92130 outside these areas.
+Single-family sales of $3 million or more in the last 12 months, and their share of each area’s sales, as of December 28, 2026. 5 more were in parts of 92130 outside these areas.
 
 ## Neighborhoods with the most $3M+ sales
 
@@ -116,7 +116,7 @@ Closed single-family MLS sales in 92130. Information deemed reliable but not gua
 
 ## Carmel Valley homes over $3 million: the market now
 
-In the last 12 months, 70 of 208 single-family homes in Carmel Valley sold for $3 million or more. That is about 34% of all house sales, up from 32% in the 12 months before. 21 sold for $4 million or more and 6 for $5 million or more.
+In the last 12 months, 70 of 206 single-family homes in Carmel Valley sold for $3 million or more. That is about 34% of all house sales, up from 32% in the 12 months before. 21 sold for $4 million or more and 6 for $5 million or more.
 
 The typical luxury home here has 5 bedrooms (34 of the 70 sales), about 4,192 sq ft of living space and a lot of about 10,507 sq ft. They were built between 1978 and 2023, with a median year of 2003.
 
@@ -145,7 +145,7 @@ Most $3M+ buyers here are choosing between a school area and a lot size. Compare
 
 ### What counts as a luxury home in Carmel Valley?
 
-On this page, a luxury home is a single-family house that sells for $3 million or more. In the last 12 months 70 of the 208 single-family sales in Carmel Valley (92130) reached that mark, about 34% of them.
+On this page, a luxury home is a single-family house that sells for $3 million or more. In the last 12 months 70 of the 206 single-family sales in Carmel Valley (92130) reached that mark, about 34% of them.
 
 ### What is the most expensive home sold in Carmel Valley recently?
 
