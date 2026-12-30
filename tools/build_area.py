@@ -44,9 +44,24 @@ GUIDE_AREAS = {"dmm"}
 # Another network site owns "<area> homes for sale" here, so this page leads with the area name.
 NAME_FOCUS = {"dmm": ("Del Mar Mesa, Carmel Valley: Communities, Prices &amp; HOA", "Del Mar Mesa, Carmel Valley"),
               # pacifichighlandsranchhomes.com owns "pacific highlands ranch homes for sale" (SEO plan, _network.md)
-              "phr": ("Pacific Highlands Ranch, Carmel Valley: Neighborhoods &amp; Sold Prices", "Pacific Highlands Ranch, Carmel Valley"),
+              "phr": ("Pacific Highlands Ranch Single-Family Neighborhoods &amp; Sold Prices", "Pacific Highlands Ranch Single-Family Neighborhoods"),
               # carmelvalley.com owns "torrey highlands homes for sale"
               "tdm": ("Torrey Highlands, Carmel Valley: Neighborhoods &amp; Sold Prices", "Torrey Highlands, Carmel Valley")}
+# carmelvalley.com's own neighborhood pages, linked from this page's table where this site has no page of its
+# own. Each address was read off carmelvalley.com's Pacific Highlands Ranch page and answered 200 (Dec 30, 2026).
+CV = "https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/"
+CV_PAGES = {"phr": {n: CV + s + "/" for n, s in {
+    "Arabella": "arabella", "Vista Del Mar": "vista-del-mar", "Portico": "portico", "Casabella": "casabella",
+    "Sendero Collection": "sendero-collection", "Almeria": "almeria", "Carmel": "carmel-community", "Cassavia": "casavia",
+    "Verana": "verana", "Hampton Lane": "hampton-lane", "Olvera": "olvera", "Bordeaux": "bordeaux",
+    "Santa Barbara": "santa-barbara", "Ivy": "elms-ivy", "Elms": "elms-ivy", "Vista Santa Fe": "vista-santa-fe",
+    "Rancho Glens Estates": "rancho-glens-estates", "Soleil at Bordeaux": "soleil-bordeaux", "Canterra": "canterra",
+    "Watermark": "watermark", "Brightwater": "brightwater", "Costa Del Sol": "costa-del-sol",
+    "Manzanita Trail": "manzanita-trail", "Artesana": "artesana", "Santa Rosa": "santa-rosa", "Palomar": "palomar",
+    "Sterling": "sterling", "Terraza": "terraza", "Portofino": "portofino", "Meadowood": "meadowood",
+    "Sendero": "sendero"}.items()}}
+# Live listings for just this area, on a network site (RealScout's own neighborhood outlines miss most of PHR).
+AREA_LISTINGS = {"phr": CV}
 NOTES = {
     "dmm": ["Some Del Mar Mesa neighborhoods pay Mello-Roos (a special tax, such as a school or facilities CFD) on top of regular "
             "property tax, and others don't. It shows as a separate line on the property tax bill, so check the bill on every listing."],
@@ -175,7 +190,7 @@ def build(key, shapes, hub_comms, all_rows):
                    "med": med(g12), "n12": len(g12), "p12": g12,
                    "built": (f"{min(ybs)}" if min(ybs) == max(ybs) else f"{min(ybs)}&ndash;{max(ybs)}") if ybs else "",
                    "yrs": [min(ybs), max(ybs)] if ybs else None,
-                   "url": NEIGHBORHOOD_PAGES.get(c["n"]), "p": c["p"]})
+                   "url": NEIGHBORHOOD_PAGES.get(c["n"]) or CV_PAGES.get(key, {}).get(c["n"]), "p": c["p"]})
     nb.sort(key=lambda x: (-x["n12"], -x["sales"], x["n"]))
     nb_rows = ""
     for x in nb:
@@ -448,7 +463,7 @@ def build(key, shapes, hub_comms, all_rows):
 <section class="listings" id="listings" style="padding-top:12px;padding-bottom:16px">
   <div class="wrap">
     <div class="listings-head"><h2 class="listings-title">Carmel Valley houses for sale now</h2><span class="listings-tag">Live MLS</span></div>
-    <p class="note" style="margin:-6px 0 12px">This search shows all of 92130. Zoom the map to {e(label)}, or ask me for every listing inside it.</p>
+    <p class="note" style="margin:-6px 0 12px">This search shows all of 92130. {f'For {e(label)} only, see the <a href="{AREA_LISTINGS[key]}">current {e(label)} listings</a> on carmelvalley.com, or ask me for every listing inside it.' if key in AREA_LISTINGS else f'Zoom the map to {e(label)}, or ask me for every listing inside it.'}</p>
     <div class="rs-embed" style="max-width:1100px;margin:0 auto">
       <iframe data-src="https://sezsezer.realscout.com/homesearch/map?ptype=SFR&amp;geo_type=zipcode&amp;geo_id=92130&amp;for_sale=1&amp;for_rent=0" title="Carmel Valley Single-Family Homes for Sale"></iframe>
     </div>

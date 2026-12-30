@@ -313,7 +313,7 @@ Sez Sezer, California DRE #01988197, Keller Williams Realty. Each office is inde
 
 ---
 
-## Pacific Highlands Ranch, Carmel Valley: Neighborhoods & Sold Prices
+## Pacific Highlands Ranch Single-Family Neighborhoods & Sold Prices
 
 > Pacific Highlands Ranch single-family homes in Carmel Valley: 12-month median $2.44M, 37 neighborhoods, sold prices, schools and a map.
 
@@ -325,7 +325,7 @@ The Village at Pacific Highlands Ranch, from the air.
 
 *Carmel Valley · San Diego 92130*
 
-### Pacific Highlands Ranch, Carmel Valley
+### Pacific Highlands Ranch Single-Family Neighborhoods
 
 Pacific Highlands Ranch is the newest part of Carmel Valley and one of the busiest for single-family homes. Most of what sells here was built after 2010, in dozens of small tracts like Sendero Collection, Portico, Arabella, Elms and Almeria, around The Village at Pacific Highlands Ranch.
 
@@ -412,7 +412,7 @@ Short drone clips Sez shot around Pacific Highlands Ranch. Tap one to watch full
 
 ### Carmel Valley houses for sale now
 
-This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask me for every listing inside it.
+This search shows all of 92130. For Pacific Highlands Ranch only, see the [current Pacific Highlands Ranch listings](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/) on carmelvalley.com, or ask me for every listing inside it.
 
 [Carmel Valley Single-Family Homes for Sale](https://sezsezer.realscout.com/homesearch/map?ptype=SFR&geo_type=zipcode&geo_id=92130&for_sale=1&for_rent=0)
 
@@ -420,40 +420,40 @@ This search shows all of 92130. Zoom the map to Pacific Highlands Ranch, or ask 
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| Arabella — 140 homes · built 2005–2008 | 4 | $1.88M–$2.15M |
-| Vista Del Mar — built 2019–2020 | 4 | $3.9M–$4.49M |
-| Portico — 186 homes · built 2005–2009 | 3 | $1.95M–$2.14M |
-| Casabella — built 2015–2017 | 3 | $2.15M–$2.27M |
-| Sendero Collection — built 2021–2023 | 2 | $2.95M–$3.39M |
-| Almeria — built 2017–2018 | 2 | $3.7M–$4.2M |
-| Carmel — built 2018–2023 | 2 | $3.75M–$3.8M |
-| Cassavia — built 2017–2018 | 2 | $2.2M–$2.25M |
-| Verana — built 2015–2016 | 2 | $2.43M–$2.45M |
-| Hampton Lane — 118 homes · built 2012–2013 | 2 | $2.11M–$2.14M |
-| Olvera — built 2015–2018 | 2 | $3.37M–$3.45M |
-| Bordeaux — 106 homes · built 2003–2004 | 2 | $2.18M–$2.49M |
-| Santa Barbara — 98 homes · built 2003 | 2 | $2.89M–$3.1M |
-| Ivy — built 2016–2017 | 2 | $1.78M–$2M |
-| Vista Santa Fe — built 2019–2020 | 2 | $5.3M–$5.38M |
-| Rancho Glens Estates — 33 homes · built 1996–2003 | 2 | $3.25M–$4.15M |
+| [Arabella](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/arabella/) — 140 homes · built 2005–2008 | 4 | $1.88M–$2.15M |
+| [Vista Del Mar](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/vista-del-mar/) — built 2019–2020 | 4 | $3.9M–$4.49M |
+| [Portico](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/portico/) — 186 homes · built 2005–2009 | 3 | $1.95M–$2.14M |
+| [Casabella](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/casabella/) — built 2015–2017 | 3 | $2.15M–$2.27M |
+| [Sendero Collection](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/sendero-collection/) — built 2021–2023 | 2 | $2.95M–$3.39M |
+| [Almeria](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/almeria/) — built 2017–2018 | 2 | $3.7M–$4.2M |
+| [Carmel](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/carmel-community/) — built 2018–2023 | 2 | $3.75M–$3.8M |
+| [Cassavia](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/casavia/) — built 2017–2018 | 2 | $2.2M–$2.25M |
+| [Verana](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/verana/) — built 2015–2016 | 2 | $2.43M–$2.45M |
+| [Hampton Lane](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/hampton-lane/) — 118 homes · built 2012–2013 | 2 | $2.11M–$2.14M |
+| [Olvera](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/olvera/) — built 2015–2018 | 2 | $3.37M–$3.45M |
+| [Bordeaux](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/bordeaux/) — 106 homes · built 2003–2004 | 2 | $2.18M–$2.49M |
+| [Santa Barbara](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/santa-barbara/) — 98 homes · built 2003 | 2 | $2.89M–$3.1M |
+| [Ivy](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/elms-ivy/) — built 2016–2017 | 2 | $1.78M–$2M |
+| [Vista Santa Fe](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/vista-santa-fe/) — built 2019–2020 | 2 | $5.3M–$5.38M |
+| [Rancho Glens Estates](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/rancho-glens-estates/) — 33 homes · built 1996–2003 | 2 | $3.25M–$4.15M |
 | The Highlands — built 2020–2023 | 2 | $4.4M–$4.55M |
-| Elms — built 2015–2017 | 1 | $2.39M |
-| Soleil at Bordeaux — 163 homes · built 2004–2006 | 1 | $2.34M |
-| Canterra — built 2015–2016 | 1 | $1.76M |
-| Watermark — built 2013–2015 | 1 | $2.9M |
-| Costa Del Sol — 165 homes · built 2003–2004 | 1 | $1.69M |
+| [Elms](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/elms-ivy/) — built 2015–2017 | 1 | $2.39M |
+| [Soleil at Bordeaux](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/soleil-bordeaux/) — 163 homes · built 2004–2006 | 1 | $2.34M |
+| [Canterra](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/canterra/) — built 2015–2016 | 1 | $1.76M |
+| [Watermark](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/watermark/) — built 2013–2015 | 1 | $2.9M |
+| [Costa Del Sol](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/costa-del-sol/) — 165 homes · built 2003–2004 | 1 | $1.69M |
 | Costa Del Sol West — built 2003 | 1 | $1.71M |
-| Manzanita Trail — 148 homes · built 2009–2011 | 1 | $2.2M |
-| Brightwater — 77 homes · built 2012 | 1 | $2.63M |
-| Artesana — built 2018 | 1 | $3.73M |
+| [Manzanita Trail](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/manzanita-trail/) — 148 homes · built 2009–2011 | 1 | $2.2M |
+| [Brightwater](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/brightwater/) — 77 homes · built 2012 | 1 | $2.63M |
+| [Artesana](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/artesana/) — built 2018 | 1 | $3.73M |
 | Villa Andalucia — built 2003 | 1 | $1.55M |
-| Santa Rosa — 124 homes · built 2005–2007 | — | — |
-| Palomar — built 2019–2020 | — | — |
-| Sterling — built 2017 | — | — |
-| Terraza — built 2019–2020 | — | — |
-| Portofino — built 2017–2018 | — | — |
-| Meadowood — built 2016–2018 | — | — |
-| Sendero — built 2019–2020 | — | — |
+| [Santa Rosa](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/santa-rosa/) — 124 homes · built 2005–2007 | — | — |
+| [Palomar](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/palomar/) — built 2019–2020 | — | — |
+| [Sterling](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/sterling/) — built 2017 | — | — |
+| [Terraza](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/terraza/) — built 2019–2020 | — | — |
+| [Portofino](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/portofino/) — built 2017–2018 | — | — |
+| [Meadowood](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/meadowood/) — built 2016–2018 | — | — |
+| [Sendero](https://www.carmelvalley.com/homes-for-sale/pacific-highlands-ranch/sendero/) — built 2019–2020 | — | — |
 | Casabella Collection — built 2017 | — | — |
 | Alta Del Mar-Coastal | — | — |
 | Sandy Lane | — | — |
