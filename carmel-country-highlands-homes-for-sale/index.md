@@ -78,7 +78,7 @@ This search shows all of 92130. Zoom the map to Carmel Country Highlands, or ask
 
 7 sales · about $740/sq ft · last sold $3.5M, Oct 2026
 
-20 single-family sales inside Carmel Country Highlands, last 12 months, as of December 28, 2026.
+20 single-family sales inside Carmel Country Highlands, last 12 months, as of December 30, 2026.
 
 ## Elementary schools
 

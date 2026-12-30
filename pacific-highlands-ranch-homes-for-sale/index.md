@@ -169,7 +169,7 @@ This search shows all of 92130. For Pacific Highlands Ranch only, see the [curre
 
 2 sales · about $1,059/sq ft · last sold $4.15M, Oct 2026
 
-50 single-family sales inside Pacific Highlands Ranch, last 12 months, as of December 28, 2026.
+50 single-family sales inside Pacific Highlands Ranch, last 12 months, as of December 30, 2026.
 
 ## Elementary schools
 

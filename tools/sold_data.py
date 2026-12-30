@@ -81,11 +81,18 @@ def _fetch_all():
 
 def load_raw(refresh=False):
     today = datetime.date.today().isoformat()
-    if not refresh and os.path.exists(CACHE):
-        c = json.load(open(CACHE, encoding="utf-8"))
-        if c.get("date") == today:
-            return c["rows"]
-    rows = _fetch_all()
+    cached = json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else None
+    if cached and not refresh and cached.get("date") == today:
+        return cached["rows"]
+    try:
+        rows = _fetch_all()
+    except Exception as e:
+        # The feed has gone down mid-series before, serving only its first page. Yesterday's
+        # complete cache beats half the rows: say which day it is from and carry on.
+        if cached:
+            print(f"! sold feed unavailable ({e}); using the cache from {cached.get('date')}", file=sys.stderr)
+            return cached["rows"]
+        raise
     os.makedirs(os.path.dirname(CACHE), exist_ok=True)
     json.dump({"date": today, "rows": rows}, open(CACHE, "w", encoding="utf-8"))
     return rows

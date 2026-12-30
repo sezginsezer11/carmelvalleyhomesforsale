@@ -129,7 +129,7 @@ Palacio Del Mar homes come in a few floor-plan sizes. Each card shows the most r
 
 2 most recent sales, last 2 years
 
-Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 28, 2026.
+Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 30, 2026.
 
 ## Life at Palacio Del Mar
 
@@ -203,7 +203,7 @@ Next door in South of Del Mar Heights Road. Homes about 2,449–3,020 sq ft, bui
 
 12-mo median $3M
 
-0.1 miles away in South of Del Mar Heights Road. Homes about 3,020–4,130 sq ft, built 1990–1997.
+0.1 miles away in South of Del Mar Heights Road. Homes about 3,221–4,130 sq ft, built 1990–1997.
 
 [South of Del Mar Heights Road guide →](https://www.carmelvalleyhomesforsale.com/south-of-del-mar-heights-road-homes-for-sale/)
 
@@ -211,7 +211,7 @@ Next door in South of Del Mar Heights Road. Homes about 2,449–3,020 sq ft, bui
 
 ## Palacio Del Mar Prices & Sales
 
-In the last 12 months, 9 Palacio Del Mar homes sold, at a median of $2,180,000 ($961/sq ft). They sold for between $1,980,000 and $2,425,000. The most recent sale was a 5-bedroom, 2,991 sq ft home that closed at $2,425,000 on Nov 9, 2026. MLS closed sales as of Dec 28, 2026.
+In the last 12 months, 9 Palacio Del Mar homes sold, at a median of $2,180,000 ($961/sq ft). They sold for between $1,980,000 and $2,425,000. The most recent sale was a 5-bedroom, 2,991 sq ft home that closed at $2,425,000 on Nov 9, 2026. MLS closed sales as of Dec 30, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 

@@ -54,7 +54,7 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
 | [Sands](https://www.carmelvalleyhomesforsale.com/sands-torrey-hills/) — 107 homes · built 1999–2000 | 4 | $1.84M–$2.22M |
-| Torrey View — 121 homes · built 1997–1999 | 2 | $2.44M–$2.6M |
+| [Torrey View](https://www.carmelvalleyhomesforsale.com/torrey-view-torrey-hills/) — 121 homes · built 1997–1999 | 2 | $2.44M–$2.6M |
 | Torrey Woods Estates — 93 homes · built 2001–2003 | 2 | $2.75M–$2.84M |
 | Sansonnet — 183 homes · built 2000 | 2 | $2.56M–$2.96M |
 | Gables — 44 homes · built 2001–2003 | 2 | $2.7M–$2.83M |
@@ -85,7 +85,7 @@ This search shows all of 92130. Zoom the map to Torrey Hills, or ask me for ever
 
 8 sales · about $855/sq ft · last sold $2.97M, Oct 2026
 
-23 single-family sales inside Torrey Hills, last 12 months, as of December 28, 2026.
+23 single-family sales inside Torrey Hills, last 12 months, as of December 30, 2026.
 
 ## Elementary schools
 

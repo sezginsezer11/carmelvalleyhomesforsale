@@ -1,0 +1,363 @@
+{
+ "slug": "torrey-view",
+ "name": "Torrey View",
+ "path": "/torrey-view-torrey-hills/",
+ "type": "sfr",
+ "parent_name": "Neighborhoods",
+ "parent_url": "/carmel-valley-neighborhoods/",
+ "api_community": "Torrey View",
+ "seo": {
+  "title": "Torrey View Torrey Hills Homes for Sale | Sez Sezer",
+  "description": "Torrey View homes for sale in Torrey Hills, San Diego: what homes sell for by size, HOA dues, Mello-Roos, schools and every recorded sale, from Sez Sezer, Keller Williams Realty.",
+  "jsonld_description": "Torrey View, 121 single-family homes built 1997–1999 in Torrey Hills, Carmel Valley, San Diego. Two sold in the last 12 months, at $2.44M and $2.6M."
+ },
+ "geo": {
+  "lat": 32.922152,
+  "lng": -117.235201
+ },
+ "boundary": [
+  [
+   [
+    32.92004,
+    -117.23519
+   ],
+   [
+    32.92015,
+    -117.23166
+   ],
+   [
+    32.92081,
+    -117.23106
+   ],
+   [
+    32.92106,
+    -117.23178
+   ],
+   [
+    32.92106,
+    -117.23394
+   ],
+   [
+    32.92108,
+    -117.23417
+   ],
+   [
+    32.92313,
+    -117.23422
+   ],
+   [
+    32.92342,
+    -117.23447
+   ],
+   [
+    32.92333,
+    -117.2347
+   ],
+   [
+    32.9239,
+    -117.2351
+   ],
+   [
+    32.92457,
+    -117.23676
+   ],
+   [
+    32.92444,
+    -117.23694
+   ],
+   [
+    32.92351,
+    -117.23708
+   ],
+   [
+    32.92341,
+    -117.2368
+   ],
+   [
+    32.92343,
+    -117.23648
+   ],
+   [
+    32.92309,
+    -117.23657
+   ],
+   [
+    32.92254,
+    -117.23647
+   ],
+   [
+    32.92181,
+    -117.23674
+   ],
+   [
+    32.92136,
+    -117.23649
+   ],
+   [
+    32.92135,
+    -117.23609
+   ],
+   [
+    32.92117,
+    -117.23575
+   ],
+   [
+    32.9208,
+    -117.23597
+   ],
+   [
+    32.92004,
+    -117.23519
+   ]
+  ]
+ ],
+ "hero": {
+  "eyebrow": "Torrey Hills &middot; Single-family",
+  "h1": "Torrey View Homes for Sale in Torrey Hills",
+  "lead": "121 single-family homes built 1997&ndash;1999 at the west end of Torrey Hills, in the Torrey Hills Elementary area. Mostly four-bedroom houses between 2,100 and 3,200 sq ft, and only about two a year change hands.",
+  "img": "",
+  "alt": ""
+ },
+ "facts": [
+  {
+   "icon": "price",
+   "value": "$2.44M&ndash;$2.6M",
+   "label": "Sold, last 12 mo"
+  },
+  {
+   "icon": "price",
+   "value": "$2.33M",
+   "label": "Median, last 2 yr"
+  },
+  {
+   "icon": "units",
+   "value": "121",
+   "label": "Homes"
+  },
+  {
+   "icon": "built",
+   "value": "1997&ndash;1999",
+   "label": "Built"
+  },
+  {
+   "icon": "sqft",
+   "value": "2,145&ndash;3,152",
+   "label": "Sq ft sold"
+  },
+  {
+   "icon": "time",
+   "value": "27 days",
+   "label": "On market, last 2 yr"
+  }
+ ],
+ "location_intro": "Torrey View is in <a href=\"/torrey-hills-homes-for-sale/\">Torrey Hills</a>, the westernmost of its communities &mdash; every other Torrey Hills neighborhood sits east of it. Every home that has sold here is on Torrey View Court. Torrey Point and San Raphael are about a tenth of a mile away, with Trilogy, Monte Claire and Sands all within a quarter of a mile.",
+ "schools": [
+  {
+   "level": "Elementary",
+   "name": "Torrey Hills Elementary",
+   "district": "Del Mar Union School District"
+  },
+  {
+   "level": "Middle School",
+   "name": "Depends on the address",
+   "district": "San Dieguito Union High School District"
+  },
+  {
+   "level": "High School",
+   "name": "Torrey Pines High",
+   "district": "San Dieguito Union High School District (Canyon Crest Academy and San Dieguito Academy by lottery)"
+  }
+ ],
+ "nearby": [
+  [
+   "Torrey Point",
+   "0.1 mi"
+  ],
+  [
+   "San Raphael",
+   "0.1 mi"
+  ],
+  [
+   "Trilogy",
+   "0.2 mi"
+  ],
+  [
+   "Monte Claire",
+   "0.2 mi"
+  ],
+  [
+   "Sands",
+   "0.2 mi"
+  ],
+  [
+   "Sea Country",
+   "0.3 mi"
+  ]
+ ],
+ "glance": {
+  "mode": "auto",
+  "h2": "",
+  "lede": "",
+  "cards": [],
+  "ratio": ""
+ },
+ "life": {
+  "lead": "Torrey View is 121 detached houses built between 1997 and 1999, and every one of the thirty homes that has sold on the MLS here is on Torrey View Court, between number 3596 and number 3791. Those sales ran 2,145 to 3,152 sq ft, sixteen of the thirty with four bedrooms, on lots with a median close to 5,100 sq ft.",
+  "reasons": [
+   [
+    "Four bedrooms, and often five.",
+    "Sixteen of the thirty recorded sales were four-bedroom homes and nine were five-bedroom, in a community where the houses run from 2,145 to 3,152 sq ft."
+   ],
+   [
+    "You pay the Carmel Valley rate per square foot, not the Carmel Valley price.",
+    "The four homes sold here in the last two years worked out at a median of about $869 a sq ft, against $863 across Carmel Valley. The totals are lower because the houses are smaller, not because the address is."
+   ],
+   [
+    "Torrey Hills Elementary.",
+    "Homes here are in the <a href=\"/torrey-hills-elementary-homes-for-sale/\">Torrey Hills Elementary</a> attendance area."
+   ],
+   [
+    "Low dues for a Carmel Valley community.",
+    "The seven homes sold since February 2024 reported HOA dues of $210 to $245 a month."
+   ]
+  ]
+ },
+ "similar": {
+  "auto": true,
+  "h2": "Neighborhoods Near Torrey View",
+  "intro": "Worth comparing if you like Torrey View's location.",
+  "cards": [
+   {
+    "href": "/torrey-hills-homes-for-sale/",
+    "img": "",
+    "alt": "",
+    "name": "Torrey Point",
+    "meta": "4 sales in 5 yrs &middot; 12-mo median $2.45M",
+    "desc": "0.1 miles away in Torrey Hills.",
+    "cta": "Torrey Hills guide"
+   },
+   {
+    "href": "/trilogy-carmel-valley/",
+    "img": "",
+    "alt": "",
+    "name": "Trilogy",
+    "meta": "14 sales in 5 yrs &middot; 12-mo median $1.6M",
+    "desc": "0.2 miles away in Torrey Hills.",
+    "cta": "Neighborhood guide"
+   },
+   {
+    "href": "/torrey-hills-homes-for-sale/",
+    "img": "",
+    "alt": "",
+    "name": "Monte Claire",
+    "meta": "4 sales in 5 yrs &middot; 12-mo median $3.06M",
+    "desc": "0.2 miles away in Torrey Hills.",
+    "cta": "Torrey Hills guide"
+   }
+  ]
+ },
+ "fit": {
+  "good": [
+   [
+    "Buyers who want a four- or five-bedroom house in Torrey Hills",
+    "Twenty-five of the thirty recorded sales had four or five bedrooms, at 2,145 to 3,152 sq ft."
+   ],
+   [
+    "Families in the Torrey Hills Elementary area",
+    "Torrey Hills Elementary for elementary, Torrey Pines High for high school."
+   ],
+   [
+    "Buyers who want one quiet street",
+    "Every recorded sale is on Torrey View Court, so there is no through traffic to compare street by street."
+   ]
+  ],
+  "weigh": [
+   [
+    "Only about two a year come up",
+    "Eleven sales in five years, two of them in the last twelve months. If you want a particular size, expect to wait."
+   ],
+   [
+    "Small lots",
+    "The lots behind these homes run about 4,200 to 8,900 sq ft, with a median near 5,100, against about 7,000 sq ft for Carmel Valley houses generally."
+   ],
+   [
+    "The homes are twenty-five years old or more",
+    "Built 1997 to 1999. Check roofs, windows and HVAC, and budget for updates in anything that has not been remodeled."
+   ],
+   [
+    "Mello-Roos on some homes and not others",
+    "Of the seven recent sales that reported it, four carried about $855 a year and three reported none. Check the tax bill for the address you are buying."
+   ]
+  ]
+ },
+ "faq_h2": "Torrey View Homes: Common Questions",
+ "faq": [
+  {
+   "q": "How much do homes in Torrey View cost?",
+   "a": "<p>Two Torrey View homes sold in the last 12 months: a 2,996 sq ft house at $2,600,000 in January 2026 and a 2,721 sq ft house at $2,440,000 in August 2026. Across the last two years the four sales had a median of $2,325,000. Two sales are not a market, so use the price-by-size cards and the full sales list on this page rather than a single average.</p>"
+  },
+  {
+   "q": "How many homes are in Torrey View?",
+   "a": "<p>Torrey View has about 121 homes, built 1997 to 1999. Thirty of them have sold on the MLS since 2015, all on Torrey View Court.</p>"
+  },
+  {
+   "q": "Does Torrey View have an HOA and Mello-Roos?",
+   "a": "<p>Yes to the HOA: the seven homes sold since February 2024 reported dues of $210 to $245 a month. What the dues cover is not recorded in the sales data. Mello-Roos is mixed &mdash; four of those seven reported about $855 a year and three reported none, so check the tax bill for the home you are buying.</p>"
+  },
+  {
+   "q": "What school area is Torrey View in?",
+   "a": "<p>Torrey View is in the Torrey Hills Elementary attendance area (Del Mar Union School District). High school is Torrey Pines High (San Dieguito Union HSD), with Canyon Crest Academy and San Dieguito Academy available by lottery. School boundaries change, so confirm any address with the district before you buy.</p>"
+  },
+  {
+   "q": "How fast do homes sell in Torrey View?",
+   "a": "<p>There are too few sales for a reliable average. The four homes sold in the last two years took 15, 26, 28 and 110 days on market; over five years the median was 11 days. Well-priced homes here go quickly, but one that is priced wrong can sit for months.</p>"
+  },
+  {
+   "q": "Where is Torrey View in Torrey Hills?",
+   "a": "<p>Torrey View sits at the western edge of Torrey Hills; every other community in the area is east of it. Torrey Point and San Raphael are about a tenth of a mile away, and Trilogy, Monte Claire and Sands are within a quarter of a mile. See the map on this page for its boundary.</p>"
+  }
+ ],
+ "contact_lead": "Thinking about Torrey View? About two homes a year come up on one street, so the useful move is a call before one is listed. Tell me the size and the bedroom count you want and I will watch for it, and I can tell you what a particular house on that street is really worth.",
+ "floor_plans": {
+  "h2": "Torrey View Floor Plans",
+  "intro": "Torrey View went on sale as four plans, Residence 1 to Residence 4, of roughly 2,112, 2,321, 2,459 and 2,707 sq ft. Homes here have sold on the MLS anywhere from 2,145 to 3,152 sq ft, so the larger ones are bigger than any plan on the original sheets &mdash; rooms added or finished since 1999, or plans the sheets leave out.",
+  "note": "<strong>Estimates only.</strong> These sizes and bedroom counts are estimated from the original floor plans rather than measured in the homes, and the bedroom figure is the most a plan offered with its optional rooms. A home as built, or as measured for its MLS listing, can come out larger or smaller. Go by the listing for the house you are looking at.",
+  "plans": [
+   {
+    "plan": "Residence 1",
+    "beds": 3,
+    "sqft_min": 2112,
+    "sqft_max": 2112
+   },
+   {
+    "plan": "Residence 2 / 2X",
+    "beds": 4,
+    "sqft_min": 2321,
+    "sqft_max": 2321
+   },
+   {
+    "plan": "Residence 3",
+    "beds": 4,
+    "sqft_min": 2459,
+    "sqft_max": 2459
+   },
+   {
+    "plan": "Residence 4",
+    "beds": 5,
+    "sqft_min": 2707,
+    "sqft_max": 2707
+   }
+  ]
+ },
+ "hoa": {
+  "status": "yes",
+  "fee_low": 210,
+  "fee_high": 245,
+  "mello": "some",
+  "source": "amounts reported by the seven Torrey View homes sold between February 2024 and August 2026",
+  "intro": "What Torrey View owners reported paying each month, and what is still unconfirmed.",
+  "note": "The seven homes sold between February 2024 and August 2026 reported dues of $210 to $245 a month, the higher figures on the more recent sales. What those dues pay for is not recorded in the sales data, so ask for the HOA budget and the CC&amp;Rs on any home you are serious about.",
+  "mello_note": "Of the seven recent sales that reported it, four carried about $855 a year and three reported none, so it is not safe to assume either way. Pull the property tax bill for the specific address: special taxes show as separate lines on it."
+ },
+ "publish_on": "2026-12-29"
+}

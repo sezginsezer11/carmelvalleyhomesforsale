@@ -84,7 +84,7 @@ Sands homes come in a few floor-plan sizes. Each card shows the most recent sale
 
 4 most recent sales, last 2 years
 
-Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 28, 2026.
+Closed MLS sales: up to 4 most recent per size from the last 2 years (5 years when a size has fewer than 2 recent sales). As of Dec 30, 2026.
 
 *Floor Plans*
 
@@ -182,7 +182,7 @@ Next door in Torrey Hills. Homes about 2,227–2,455 sq ft, built 2000.
 
 ## Sands Prices & Sales
 
-In the last 12 months, 4 Sands homes sold, at a median of $1,932,500 ($898/sq ft). They sold for between $1,840,000 and $2,220,000. The most recent sale was a 3-bedroom, 2,167 sq ft home that closed at $1,865,000 on Nov 16, 2026. MLS closed sales as of Dec 28, 2026.
+In the last 12 months, 4 Sands homes sold, at a median of $1,932,500 ($898/sq ft). They sold for between $1,840,000 and $2,220,000. The most recent sale was a 3-bedroom, 2,167 sq ft home that closed at $1,865,000 on Nov 16, 2026. MLS closed sales as of Dec 30, 2026.
 
 The stats reflect the trailing 12 months; the table breaks the same data out by calendar year.
 

@@ -18,6 +18,8 @@ The single-family neighborhoods inside the Torrey Hills Elementary attendance bo
 
 ### Torrey Hills8
 
+- [Guide to Torrey View →](https://www.carmelvalleyhomesforsale.com/torrey-view-torrey-hills/)
+
 [Torrey Hills area guide →](https://www.carmelvalleyhomesforsale.com/torrey-hills-homes-for-sale/)
 
 Dashed line: the Torrey Hills Elementary attendance boundary from the Del Mar Union School District map. Neighborhood outlines are approximate. Boundaries change, so confirm any address with [the district](https://www.dmusd.org/Page/191).
@@ -55,7 +57,7 @@ This search shows all of 92130. Ask me which listings are inside the Torrey Hill
 
 | Neighborhood | Sales, 12 mo | Sold for, 12 mo |
 |---|---|---|
-| Torrey View | 2 | $2.44M–$2.6M |
+| [Torrey View](https://www.carmelvalleyhomesforsale.com/torrey-view-torrey-hills/) | 2 | $2.44M–$2.6M |
 | La Strada | 1 | $3.1M |
 | St. Augustine | 1 | $2.5M |
 | Torrey Point | 1 | $2.45M |
@@ -70,7 +72,7 @@ From where homes sold in the last 12 months.
 
 4 sales · about $897/sq ft · last sold $2.5M, Aug 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 28, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 30, 2026.
 
 ## Recently sold in the Torrey Hills area
 

@@ -107,7 +107,7 @@ From where homes sold in the last 12 months. 1 more sales had no neighborhood na
 
 5 sales · about $742/sq ft · last sold $5.25M, Aug 2026
 
-What single-family homes inside the boundary sold for in the last 12 months. As of December 28, 2026.
+What single-family homes inside the boundary sold for in the last 12 months. As of December 30, 2026.
 
 ## Recently sold in the Sage Canyon area
 

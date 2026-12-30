@@ -491,6 +491,35 @@ SFR = "Single Family Residence"
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
+def _keep_sales(raw, community=None):
+    """Dedupe and filter raw feed rows the way the page's own script does."""
+    want = (community or "").strip().lower()
+    seen, rows = set(), []
+    for r in raw:
+        if want and (r.get("community_name") or "").strip().lower() != want:
+            continue
+        if r.get("group_key") in seen:
+            continue
+        seen.add(r.get("group_key"))
+        if r.get("close_price") is not None and r.get("close_date") and r.get("property_sub_type") == SFR:
+            r["_d"] = datetime.date.fromisoformat(r["close_date"][:10])
+            rows.append(r)
+    rows.sort(key=lambda r: r["_d"], reverse=True)
+    return rows
+
+
+def sales_from_cache(c):
+    """This community's sales out of the shared 92130 cache (tools/.cache), or None.
+    Used when the community endpoint is down: the same MLS rows, just not fetched today."""
+    try:
+        from sold_data import load_raw
+        rows = _keep_sales(load_raw(), c["api_community"])
+    except Exception as e:
+        print(f"  ! sold cache unusable ({e})")
+        return None
+    return rows or None
+
+
 def fetch_sales(c):
     """Closed sales for the community (deduped), or None if the feed is unreachable.
     Same rules as the page's own script: first row per group_key wins."""
@@ -498,7 +527,13 @@ def fetch_sales(c):
         url = API.format(urllib.request.quote(c["api_community"]))
         with urllib.request.urlopen(url, timeout=25) as r:
             d = json.load(r)
-    except Exception as e:  # build still works with the JSON fallback values
+    except Exception as e:
+        # Dropping to the JSON fallback values silently strips the price summary and the
+        # static sold list off every page it rebuilds, so try the shared cache first.
+        cached = sales_from_cache(c)
+        if cached:
+            print(f"  ! sales feed unavailable ({e}); using {len(cached)} sales from the shared cache")
+            return cached
         print(f"  ! sales feed unavailable ({e}); using fallback values")
         return None
     seen, rows = set(), []

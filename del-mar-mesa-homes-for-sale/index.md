@@ -78,7 +78,7 @@ This search shows all of 92130. Zoom the map to Del Mar Mesa, or ask me for ever
 
 5 sales · about $742/sq ft · last sold $5.25M, Aug 2026
 
-10 single-family sales inside Del Mar Mesa, last 12 months, as of December 28, 2026.
+10 single-family sales inside Del Mar Mesa, last 12 months, as of December 30, 2026.
 
 ## Every community in Del Mar Mesa: HOA, sizes and last sale
 

@@ -32,7 +32,7 @@ closed single-family MLS sales by `community_name`; "12 mo" and "5 yr" count bac
 |---|---|---|---|---|---|---|---|---|
 | 1 | 2026-12-23 | Trilogy | 56 | 14 | 1 | 1,174–1,944 | 1996–1999 | 18 photos + 17 drone, 2026-10-18 |
 | 2 | 2026-12-26 | Sands | 26 | 12 | 4 | 1,954–2,806 | 1998–2000 | 5 photos |
-| 3 | 2026-12-29 | Torrey View | 30 | 11 | 2 | 2,145–3,152 | 1997–1999 | 3 drone photos |
+| 3 | 2026-12-29 | Torrey View | 30 | 11 | 2 | 2,145–3,152 | 1997–1999 | none (see the Built log) |
 | 4 | 2027-01-01 | Torrey Woods Estates | 24 | 8 | 2 | 3,810–4,579 | 2001–2003 | — |
 | 5 | 2027-01-04 | Sansonnet | 28 | 7 | 2 | 2,468–3,893 | 2000–2001 | — |
 | 6 | 2027-01-07 | Shores | 24 | 7 | 0 | 2,480–3,504 | 1998–2000 | — |
@@ -62,6 +62,7 @@ history below it.
 |---|---|---|---|
 | 2026-12-23 | Trilogy | /trilogy-carmel-valley/ | 189 homes, gated, 1996–1999, pool and spa. Three phases and their address ranges taken from the directory board inside the gate in Sez's own photograph. Builder name left off: only other agents' sites give one. |
 | 2026-12-26 | Sands | /sands-torrey-hills/ | Built 2026-12-28, two days late. 107 homes, not gated, 1998–2000, on Calle Isabelino, Calle Mar de Ballenas and Corte Isabelino. HOA $26–$28 a month and Mello-Roos about $1,744–$2,191 a year, from the ten sales since April 2024. Three two-story floor plans from the Cal Title sheets via content-brain, flagged as estimates: homes have sold at 2,806 sq ft, above the largest plan. The "The Sands" monument and the open, ungated entrance come from Sez's own photographs (GPS inside the boundary, 2026-10-18). What the HOA dues cover is not recorded anywhere, so the page does not say. |
+| 2026-12-30 | Torrey View | /torrey-view-torrey-hills/ | Built 2026-12-30, one day late. 121 homes, 1997&ndash;1999, the westernmost community in Torrey Hills &mdash; every other one sits east of it. All 30 recorded MLS sales are on Torrey View Court, numbers 3596 to 3791; two sold in the last 12 months ($2.44M and $2.6M), four in two years (median $2.33M, about $869/sq ft against $863 for Carmel Valley). HOA $210&ndash;$245 a month from the seven sales since February 2024; what it covers is not recorded, so the page does not say. Mello-Roos set to "Some homes": four of those seven reported about $855 a year and three reported none. Four floor plans from the content-brain record, flagged as estimates; homes have sold at 3,152 sq ft, well above the largest plan. **No photo:** the three drone frames filed under Torrey View were shot about 40 m east of the boundary at gimbal headings 0&deg;, 50&deg; and 135&deg;, while the community lies at 276&deg; &mdash; they face San Raphael, Monte Claire and Torrey Point, not Torrey View. No photograph of Sez's, anywhere in the library, has GPS inside the boundary, so the page ships without one. The sold-listings feed was returning HTTP 500 on every page but its first all morning, so the build ran off the shared cache (complete, and identical to the live feed where the two overlap); both builders now fall back to it instead of silently dropping price sections. |
 
 ## One thing to settle
 
